@@ -1,0 +1,3853 @@
+{
+  "capturedAt": "2026-12-16T08:50:56.178488+00:00",
+  "baseUrl": "http://127.0.0.1:42591",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/mortgage/payoff-calculator/",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "mindmap-2026-12-16-autocomplete"
+  },
+  "routes": [
+    {
+      "path": "/mortgage/payoff-calculator/",
+      "status": 200,
+      "fingerprint": "a394bf6c900b913e05a32df8e558edc024c543787dbcf5712bee73357905709a",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax HSA Save Our Homes Home Office Deduction Student Loan APY × ModernWallet / Mortgage / Mortgage Payoff Calculator Mortgage Payoff Calculator By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated December 16, 2026 · How we review Publisher's Take — Jonathan Teplitsky, MBA · December 16, 2026 Extra payments only save interest if your servicer applies them to principal, so confirm that before you send money. Check your loan for a prepayment penalty first, and keep an emergency fund ahead of any extra mortgage payments. A mortgage payoff calculator shows when you'll pay off your loan and how much interest you can save with extra payments. Enter your balance, rate, term, and any extra monthly amount in the calculator above to instantly see your new payoff date. On a $300,000 loan at 6.5%, an extra $200 a month ends the loan 83 months early and saves $103,449 in interest. Paying extra principal early in a 30-year loan saves far more than paying the same amount near the end. That's because interest is charged on your remaining balance, so reducing it sooner prevents more interest from ever accruing. $1,896 monthly payment $279,185 total interest $103,449 saved with extra payments Share Interactive — edit any field Financial provider or lender? Update your rates Sponsor this tool How Much Sooner Will Extra Payments Pay Off Your Mortgage? On a $300,000 mortgage at 6.5% over 30 years, an extra $200 a month, one $10,000 lump sum or biweekly payments each shorten the payoff by a different amount. In our internal calculation, we ran the amortization for each scenario on the same loan, the $300,000 at 6.5% used in the worked example below. The scheduled payment is $1,896.20 for 360 months, with $382,633.47 in total interest. Comparison of Mortgage Payoff Strategies on a $300,000 Loan at 6.5% Payment Strategy New Payoff Timeline Time Saved Total Interest Paid Total Interest Saved Extra $200 each month (applied to principal) 277 months (about 23.1 years) 83 months (about 6.9 years) $279,184.67 $103,448.79 One $10,000 lump sum at first payment 327 months (about 27.3 years) 33 months (about 2.8 years) $328,716.78 $53,916.69 Biweekly half payments (26 half payments a year, interest credited each half payment) 290 months (about 24.2 years) 70 months (about 5.8 years) $294,511.68 $88,121.78 Extra money saves the interest above only if your servicer applies it to principal instead of holding it or crediting a future payment. Skip prepaying if your mortgage has a prepayment penalty, or if you carry higher-rate debt or lack an emergency fund. Skip third-party biweekly programs that charge enrollment or processing fees, because the fees cut your savings. The biweekly row assumes 26 half payments a year with interest credited at each half payment, and some servicers hold half payments until a full installment arrives, which removes most of that saving. Test your own numbers with our extra payment calculator , see timeline reductions in our early payoff calculator , check every-two-week schedules in our biweekly mortgage calculator , or see how a lower payment on the same term works in our mortgage recast calculator . Your payoff quote also exceeds your statement balance because interest accrues daily: on this loan after 60 payments, the $280,832.93 balance adds $50.01 a day, and the questions below explain the payoff statement and quote. Our takeaway: on this loan a steady extra $200 a month beats a one-time $10,000 payment and a biweekly plan, but only if the money goes to principal. Before you send extra money, confirm the servicer applies it to principal and check your loan for a prepayment penalty. A worked example Say you owe $300,000 at 6.5% on a 30-year loan. Your scheduled principal and interest payment is $1,896.20. With no extra payments, you pay it off in 360 months and pay about $382,634 in interest. Now add $200 a month toward principal. In month 1, $1,625.00 goes to interest. The scheduled payment covers $271.20 of principal, and your extra $200 lifts the total principal reduction to $471.20. That small change pays the loan off in 277 months, about 23 years and 1 month. Total interest drops to $279,185. You save $103,449 in interest and 83 months, nearly 7 years. Common mistakes to avoid Not telling your servicer to apply extra money to principal. Mark each extra payment as 'principal only' or it may be held or counted as an early next-month payment. Assuming a prepayment penalty applies. Many mortgages have none, and per the CFPB penalties usually apply only if you pay off the whole loan within the first three to five years. Waiting until late in the loan to add extra payments. Extra principal in year 2 saves far more interest than the same amount in year 25. Confusing recasting with prepaying. Recasting re-amortizes your balance to lower the monthly payment; prepaying keeps the payment but shortens the term and cuts interest. Ignoring opportunity cost. Before overpaying, weigh higher-return uses like an employer 401(k) match, high-interest debt, or an emergency fund. Frequently asked questions How does a mortgage payoff calculator work? A mortgage payoff calculator builds your amortization schedule and shows your payoff date with and without extra payments. You enter your balance, rate, term, and any extra monthly amount. It then calculates total interest and months saved so you can compare both paths. Do extra payments really go toward principal? Extra payments go toward principal only if you direct them that way. Mark each extra payment as 'principal' and confirm your servicer applied it. Freddie Mac advises checking that the bank credited the extra amount to your balance rather than future interest. Will I owe a penalty for paying off my mortgage early? Usually no, but it depends on your loan terms. The CFPB notes that not all mortgages have a prepayment penalty, and when one exists it typically applies only if you pay off the full balance within the first three to five years. Check your loan documents to be sure. How much can extra payments save me? Extra payments can save tens of thousands in interest and years off your loan. In our example, adding $200 a month to a $300,000 loan at 6.5% saves $103,449 in interest and pays it off 83 months early. Use the calculator above with your own numbers. What is the difference between prepaying and recasting a mortgage? Prepaying means paying extra principal to shorten your term and cut interest while keeping the same monthly payment. Recasting re-amortizes your remaining balance over the original term to lower the monthly payment. Recasting does not save as much interest as prepaying the same amount. Why is my mortgage payoff amount higher than my last statement balance? A mortgage payoff amount is higher than your statement balance because it adds interest and fees your statement doesn't yet show. It includes per-diem interest built up since your last statement, plus any recording or administrative fee your loan allows. Escrow adds another wrinkle. Some servicers apply your remaining escrow balance to lower the payoff number. Others refund escrow separately after your loan closes. Ask your servicer how they will handle yours before sending your final payment. What does a mortgage payoff statement include, and how fast must my servicer send one? A mortgage payoff statement lists the exact amount that fully satisfies your loan. It shows your remaining principal, interest accrued through a stated payoff date, and any fees the payoff includes. Federal mortgage servicing rules set a deadline for this response: your servicer must send an accurate payoff statement within seven business days of your written request, per the CFPB . If you have an escrow account, that balance is typically handled separately — federal rules require your servicer to refund any leftover escrow within 20 days of your full payoff, not counting weekends or holidays. How long is a mortgage payoff quote good for, and what happens if I pay the wrong amount? A mortgage payoff quote is only accurate through the specific date printed on the statement, because interest keeps accruing every day after that date. If you won't send payment by that date, ask your servicer for an updated payoff statement rather than guessing at the new total. Paying your last statement balance instead of the official payoff amount is a common mistake, since the payoff figure includes interest and fees the statement balance does not. That shortfall leaves a small balance still open on your loan, which can trigger continued interest, a late fee, or a delay in your lien being released. Always pay the exact figure from your payoff statement, sent the way your servicer specifies. Should I use extra money to pay off my mortgage or invest it instead? Paying off a mortgage early earns a guaranteed return equal to your interest rate, while investing the same money offers a higher potential return with real market risk attached. On the $300,000-at-6.5% example above, the $200 extra payment saves $103,449 in guaranteed interest; invested instead for the full 30-year term, that same $200 a month grows to roughly $221,236 to $243,994 at a 6.5% to 7% return, before taxes. See the full mortgage payoff vs. investing comparison for the complete numbers and how to weigh the guaranteed savings against the uncertain upside. How do biweekly payments accelerate a 30-year mortgage payoff? Biweekly schedules accelerate loan repayment by submitting half of your monthly payment every 14 days, resulting in 26 half payments or 13 full monthly payments each year. In our internal calculation for a $300,000 loan at 6.5%, making 628 biweekly half payments, with interest credited at each half payment, retires the balance in 290 months instead of 360 months, eliminating 70 months of payments and saving $88,121.78 in total interest. Confirm how your servicer handles the funds, because some servicers hold partial payments until a full installment accumulates. Does a one-time lump sum save more interest than recurring extra payments? A one-time lump sum provides immediate interest relief, but consistent monthly prepayments yield greater total interest savings over the life of the loan. On a $300,000 mortgage at 6.5%, applying a single $10,000 lump sum to principal before the first payment saves $53,916.69 and cuts 33 months off the schedule. In contrast, paying an extra $200 every month cuts 83 months and saves $103,448.79 in interest, assuming the servicer applies all excess cash to principal. Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . CFPB — How does paying down a mortgage work? CFPB — Can I be charged a penalty for paying off my mortgage early? Freddie Mac — Is there a faster way to be mortgage-free? Related mortgage calculators Mortgage Extra Payment Calculator Free · instant Mortgage Refinance Calculator Free · instant Pay Off Mortgage Early Calculator Free · instant See all mortgage calculators , or browse every ModernWallet calculator . Plan the bigger picture Should you rent or buy? Find the break-even year → How to calculate your debt-to-income ratio → Buying commercial property? Model the balloon and DSCR → Borrowing against your equity? Model a HELOC → How much house can I afford? → Build a monthly budget → Check if you're financially ready → Stay on track for retirement → What actually sets your rate → What the 2008 crash still teaches buyers → Considering a 40-year term? → ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax HSA Save Our Homes Home Office Deduction Student Loan APY Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Advertise · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links, including our Robinhood and American Express referral links — we may earn a reward or commission at no cost to you. This never affects our rankings or editorial coverage.",
+        "h1": "Mortgage Payoff Calculator",
+        "title": "Mortgage Payoff Calculator: See Your Early Payoff Date",
+        "canonical": "https://www.themodernwallet.com/mortgage/payoff-calculator/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "Mortgage Payoff Calculator: See Your Early Payoff Date",
+          "og:description": "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
+          "og:url": "https://www.themodernwallet.com/mortgage/payoff-calculator/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Mortgage Payoff Calculator: See Your Early Payoff Date",
+          "twitter:description": "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/hsa-calculator/",
+          "/save-our-homes-cap-calculator/",
+          "/home-office-deduction-calculator/",
+          "/student-loan-calculator/",
+          "/apy-calculator/",
+          "/",
+          "/mortgage/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/update-listing/?src=tool_update_rates_pill&from=%2Fmortgage%2Fpayoff-calculator%2F",
+          "/sponsor/?intent=sponsor&src=tool_sponsor_pill&from=%2Fmortgage%2Fpayoff-calculator%2F",
+          "/mortgage/extra-payment-calculator/",
+          "/mortgage/early-payoff-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/mortgage-recast-calculator/",
+          "https://www.consumerfinance.gov/consumer-tools/mortgages/your-mortgage-servicer-must-comply-with-federal-rules/",
+          "/guides/pay-off-debt-or-invest/",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+          "https://www.consumerfinance.gov/ask-cfpb/can-i-be-charged-a-penalty-for-paying-off-my-mortgage-early-en-204/",
+          "https://myhome.freddiemac.com/blog/homeownership/pay-off-mortgage-faster",
+          "/mortgage/extra-payment-calculator/",
+          "/mortgage/refinance-calculator/",
+          "/mortgage/early-payoff-calculator/",
+          "/mortgage/",
+          "/calculators/",
+          "/rent-vs-buy-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/commercial-mortgage-calculator/",
+          "/heloc-calculator/",
+          "/mortgage/home-affordability-calculator/",
+          "/budget/",
+          "/net-worth/",
+          "/retirement/",
+          "/guides/current-mortgage-rates-guide/",
+          "/guides/lessons-from-2008-housing-crash/",
+          "/guides/40-year-mortgage-explained/",
+          "/",
+          "/advertise/?src=footer_advertise",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/hsa-calculator/",
+          "/save-our-homes-cap-calculator/",
+          "/home-office-deduction-calculator/",
+          "/student-loan-calculator/",
+          "/apy-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/advertise/?src=footer_advertise",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does a mortgage payoff calculator work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A mortgage payoff calculator builds your amortization schedule and shows your payoff date with and without extra payments. You enter your balance, rate, term, and any extra monthly amount. It then calculates total interest and months saved so you can compare both paths."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do extra payments really go toward principal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Extra payments go toward principal only if you direct them that way. Mark each extra payment as 'principal' and confirm your servicer applied it. Freddie Mac advises checking that the bank credited the extra amount to your balance rather than future interest."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will I owe a penalty for paying off my mortgage early?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usually no, but it depends on your loan terms. The CFPB notes that not all mortgages have a prepayment penalty, and when one exists it typically applies only if you pay off the full balance within the first three to five years. Check your loan documents to be sure."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much can extra payments save me?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Extra payments can save tens of thousands in interest and years off your loan. In our example, adding $200 a month to a $300,000 loan at 6.5% saves $103,449 in interest and pays it off 83 months early. Use the calculator above with your own numbers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between prepaying and recasting a mortgage?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Prepaying means paying extra principal to shorten your term and cut interest while keeping the same monthly payment. Recasting re-amortizes your remaining balance over the original term to lower the monthly payment. Recasting does not save as much interest as prepaying the same amount."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why is my mortgage payoff amount higher than my last statement balance?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A mortgage payoff amount is higher than your statement balance because it adds interest and fees your statement doesn't yet show. It includes per-diem interest built up since your last statement, plus any recording or administrative fee your loan allows. Escrow adds another wrinkle. Some servicers apply your remaining escrow balance to lower the payoff number. Others refund escrow separately after your loan closes. Ask your servicer how they will handle yours before sending your final payment."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does a mortgage payoff statement include, and how fast must my servicer send one?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A mortgage payoff statement lists the exact amount that fully satisfies your loan. It shows your remaining principal, interest accrued through a stated payoff date, and any fees the payoff includes. Federal mortgage servicing rules set a deadline for this response: your servicer must send an accurate payoff statement within seven business days of your written request, per the CFPB. If you have an escrow account, that balance is typically handled separately — federal rules require your servicer to refund any leftover escrow within 20 days of your full payoff, not counting weekends or holidays."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long is a mortgage payoff quote good for, and what happens if I pay the wrong amount?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A mortgage payoff quote is only accurate through the specific date printed on the statement, because interest keeps accruing every day after that date. If you won't send payment by that date, ask your servicer for an updated payoff statement rather than guessing at the new total. Paying your last statement balance instead of the official payoff amount is a common mistake, since the payoff figure includes interest and fees the statement balance does not. That shortfall leaves a small balance still open on your loan, which can trigger continued interest, a late fee, or a delay in your lien being released. Always pay the exact figure from your payoff statement, sent the way your servicer specifies."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Should I use extra money to pay off my mortgage or invest it instead?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Paying off a mortgage early earns a guaranteed return equal to your interest rate, while investing the same money offers a higher potential return with real market risk attached. On the $300,000-at-6.5% example above, the $200 extra payment saves $103,449 in guaranteed interest; invested instead for the full 30-year term, that same $200 a month grows to roughly $221,236 to $243,994 at a 6.5% to 7% return, before taxes. See the full mortgage payoff vs. investing comparison for the complete numbers and how to weigh the guaranteed savings against the uncertain upside."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do biweekly payments accelerate a 30-year mortgage payoff?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Biweekly schedules accelerate loan repayment by submitting half of your monthly payment every 14 days, resulting in 26 half payments or 13 full monthly payments each year. In our internal calculation for a $300,000 loan at 6.5%, making 628 biweekly half payments, with interest credited at each half payment, retires the balance in 290 months instead of 360 months, eliminating 70 months of payments and saving $88,121.78 in total interest. Confirm how your servicer handles the funds, because some servicers hold partial payments until a full installment accumulates."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does a one-time lump sum save more interest than recurring extra payments?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A one-time lump sum provides immediate interest relief, but consistent monthly prepayments yield greater total interest savings over the life of the loan. On a $300,000 mortgage at 6.5%, applying a single $10,000 lump sum to principal before the first payment saves $53,916.69 and cuts 33 months off the schedule. In contrast, paying an extra $200 every month cuts 83 months and saves $103,448.79 in interest, assuming the servicer applies all excess cash to principal."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Mortgage",
+                "item": "https://www.themodernwallet.com/mortgage/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "mortgage payoff calculator",
+                "item": "https://www.themodernwallet.com/mortgage/payoff-calculator/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Mortgage Payoff Calculator: See Your Early Payoff Date",
+            "description": "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web)",
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            },
+            "url": "https://www.themodernwallet.com/mortgage/payoff-calculator/"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Mortgage Payoff Calculator",
+            "description": "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
+            "url": "https://www.themodernwallet.com/mortgage/payoff-calculator/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-12-16",
+            "dateModified": "2026-12-16",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "CFPB — How does paying down a mortgage work?",
+                "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "CFPB — Can I be charged a penalty for paying off my mortgage early?",
+                "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-charged-a-penalty-for-paying-off-my-mortgage-early-en-204/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Freddie Mac — Is there a faster way to be mortgage-free?",
+                "url": "https://myhome.freddiemac.com/blog/homeownership/pay-off-mortgage-faster"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger active"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": "active"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hsa-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/save-our-homes-cap-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-office-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "aside",
+            {
+              "class": "reviewer-note",
+              "aria-label": "Editorial reviewer note"
+            }
+          ],
+          [
+            "img",
+            {
+              "src": "/images/jonathan-teplitsky.png",
+              "alt": "Jonathan Teplitsky, MBA",
+              "width": "44",
+              "height": "44",
+              "class": "rn-avatar"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "rn-body"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-head"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rn-date"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-text"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "proof"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "tool-wrap"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "share-btn",
+              "aria-label": "Share this tool"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 3v12M7.5 7.5 12 3l4.5 4.5",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-label"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-status",
+              "role": "status"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "tool-section",
+              "aria-label": "Interactive calculator"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-badge"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "astro-island",
+            {}
+          ],
+          [
+            "aside",
+            {
+              "class": "vpb vpb--compact",
+              "aria-label": "Vendor and sponsorship options"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "vpb__prompt"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "vpb__actions"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/update-listing/?src=tool_update_rates_pill&from=%2Fmortgage%2Fpayoff-calculator%2F",
+              "rel": "nofollow",
+              "class": "vpb__pill vpb__pill--outline"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sponsor/?intent=sponsor&src=tool_sponsor_pill&from=%2Fmortgage%2Fpayoff-calculator%2F",
+              "rel": "nofollow",
+              "class": "vpb__pill vpb__pill--primary"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "prose-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/extra-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/early-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "ul",
+            {
+              "class": "mistakes"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/consumer-tools/mortgages/your-mortgage-servicer-must-comply-with-federal-rules/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/pay-off-debt-or-invest/"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-charged-a-penalty-for-paying-off-my-mortgage-early-en-204/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://myhome.freddiemac.com/blog/homeownership/pay-off-mortgage-faster",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "related-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/extra-payment-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12",
+              "cy": "12",
+              "r": "8.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 8.2v7.6M8.2 12h7.6"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/refinance-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 11l9-7 9 7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 20v-5h5v5"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/early-payoff-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 6l7 6-7 6V6z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 6l7 6-7 6V6z"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "related-all"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "cross"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pills"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/mortgage/home-affordability-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/budget/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/current-mortgage-rates-guide/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/lessons-from-2008-housing-crash/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/40-year-mortgage-explained/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/advertise/?src=footer_advertise",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hsa-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/save-our-homes-cap-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-office-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apy-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/advertise/?src=footer_advertise"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "f61bc8659ff475d34c0a1432be068303e0a780080b8850084657178a9a575885",
+      "htmlFile": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/preview-snapshot-b2r2/fe6d5ae4d1141ea90c27.html",
+      "textFile": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/preview-snapshot-b2r2/fe6d5ae4d1141ea90c27.txt",
+      "textSha256": "7fde8ef70584d540aaf1d18dd8b8f5eb5e1ffeba849611ebbe73bd499ae1a383"
+    }
+  ],
+  "previewProvenance": {
+    "runId": "a8e81088a69344b4ae99d6f18f067d91",
+    "baseUrl": "http://127.0.0.1:42591",
+    "framework": "astro",
+    "buildId": "03a4142bd91f9d5c91230f16c61b5e92b1c3ed624473844ebd256883f6fdf6c2",
+    "sourceSha256": "d1a9ba5057dae27b642936e1f2f91bf1f4456cf186846a9544eedb6670f5e3af",
+    "pid": 15254,
+    "processStart": "Wed Dec 16 08:50:54 2026"
+  },
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "c31fa46445b77eb35e1a32851674d2c86ea3fbfde121c10a793ed7919ca1bfdc"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/preview-snapshot-b2r2/correction-boundary.json",
+    "sha256": "593ec288019829ce903e5e1450c693276de22fd00a072de3a012da85c0bffbd6",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "b8ec40cbf8ee5326367eb99530e32b2b42c2b4c0d68f09285a708cbe2adc4d65"
+}
