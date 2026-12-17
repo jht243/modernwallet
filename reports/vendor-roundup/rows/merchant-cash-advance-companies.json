@@ -1,10 +1,55 @@
 {
  "slug": "best-merchant-cash-advance-companies",
- "rows": [],
+ "rows": [
+  {
+   "name": "Uncapped",
+   "domain": "weareuncapped.com",
+   "url": "https://www.weareuncapped.com/",
+   "values": [
+    "Revenue-based working capital advance for online businesses",
+    "$100K to $2M",
+    "Decision in 48 hours",
+    "6+ months trading; $100K+ monthly revenue"
+   ]
+  },
+  {
+   "name": "Fundshop",
+   "domain": "gofundshop.com",
+   "url": "https://www.gofundshop.com/",
+   "values": [
+    "MCA, working capital, equipment, line of credit, SBA",
+    "Up to $3,000,000",
+    "Approval in as little as 24 hours; funds in 24-48 hours",
+    "3+ months in business; regular bank deposits"
+   ]
+  },
+  {
+   "name": "SVP Funding Group",
+   "domain": "svpfundinggroup.com",
+   "url": "https://www.svpfundinggroup.com/",
+   "values": [
+    "Revenue advance, term loan, line of credit, SBA",
+    "Revenue advance up to $500,000",
+    "Same or next-day disbursement on advances",
+    "Not published"
+   ]
+  },
+  {
+   "name": "Bluerock Options",
+   "domain": "bluerockoptions.com",
+   "url": "https://www.bluerockoptions.com/",
+   "values": [
+    "MCA, invoice factoring, lines of credit, collateral loans",
+    "$3,000 to $500,000",
+    "Approval in 2-5 business hours; funding in 1 business day",
+    "Not published"
+   ]
+  }
+ ],
  "cut": [
   {
    "domain": "topcreditcardprocessors.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

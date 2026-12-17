@@ -9,6 +9,10 @@
   {
    "domain": "meruaccounting.com",
    "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "taxslayerpro.com",
+   "why": "category 4 \u2014 software sold to tax preparers, not a filing service for freelancers (consumer product is taxslayer.com)"
   }
  ]
 }

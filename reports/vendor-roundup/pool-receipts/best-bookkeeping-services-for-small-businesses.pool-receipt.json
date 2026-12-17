@@ -7,7 +7,7 @@
   "legitimateExemption": false,
   "isCalculatorPage": false,
   "poolPresented": true,
-  "poolCount": 5,
+  "poolCount": 6,
   "pool": [
     {
       "id": "live_free_tier_or_workflow_probe",
@@ -18,6 +18,11 @@
       "id": "client_and_operator_experience",
       "label": "Client / Operator / Fleet Implementation Experience",
       "whenUseful": "Think wide and deep across our full anonymized client and founder catalog (over 50 small business founders across medical practices, law firms, finance, hospitality, construction, HOA, retail, and tech; plus over 7 small medical practices / 10+ years working with doctors). Surface real operational, cash-flow, bandwidth, or career/age-stage tradeoffs across business types (always anonymous, never inventing survey percentages or clinical/investment advice, and staying within stated `limits`)."
+    },
+    {
+      "id": "proprietary_reader_survey",
+      "label": "Completed First-Party & Sister-Site Reader Survey / Poll Data",
+      "whenUseful": "Use when an approved completed reader survey from this site or an overlapping sister portfolio site provides real respondent aggregates (N >= 25) relevant to this route."
     },
     {
       "id": "practical_workload_and_unit_translation",
@@ -42,6 +47,7 @@
     }
   ],
   "matchedCalculators": [],
+  "matchedReaderSurveys": [],
   "requiresPublishersTake": true,
   "reviewerVoiceProfile": {
     "reviewer": "Jonathan Teplitsky",
@@ -60,21 +66,53 @@
       "Published Author & Contributor: 'What is Blockchain?' (Amazon), Nasdaq ('Ukraine's Crypto Donation Triumph'), Toolbox B2B, LinkedIn AI cost-math posts ($10,000 agency packaging vs. $12/mo AI prototyping)"
     ],
     "voiceRules": [
-      "Write exactly 2 crisp sentences (roughly 30-55 words total) tailored specifically to THIS new page's topic, rules, pricing thresholds, or operational tradeoffs.",
-      "Use Jonathan's blunt, practical practitioner voice with natural contractions (don't, it's, you're, that's) and concrete specifics from this page's verified SOURCE facts.",
-      "NEVER use em-dashes, en-dashes, spaced hyphens, 'not X, but Y' closers, or banned AI words (leverage, robust, seamless, crucial, pivotal, landscape, game-changer, unlock, delve, comprehensive, streamline, holistic).",
-      "NEVER copy a sample quote verbatim. Sample quotes are style and tone references only.",
-      "Only reference career background explicitly listed in verifiedCareerHistory above. Never invent fake clients, fake personal anecdotes, or unverified legal/medical advice."
+      "Write 2 to 3 short, clean sentences (10-22 words per sentence; roughly 22-55 words total) in calm, direct executive business English, as a founder advising another business owner or buyer across a table.",
+      "Focus on ONE clear high-level takeaway and explain why the owner or buyer actually cares (e.g., customer-facing output quality, impacting the entire organization, paying more across 3 or 4 subscriptions, losing search rankings, or surprise post-closing assessments). Do NOT cram multiple pricing tiers or technical table specs into a run-on sentence.",
+      "Use plain conditionals and natural transitions ('If your organization has more than...', 'If you're looking to...', 'However,...') with natural contractions (don't, it's, you're, can't).",
+      "NEVER use try-hard copywriter slang or AI Mad-Libs formulas: never write 'The friction after month one is...', 'After month one, the trap...', 'The biggest trap in...', 'Don't let a sticker price fool you', 'walk away', 'blow past your base seat', 'eat the whole group's allowance', or 'on paper'.",
+      "NEVER use em-dashes, en-dashes, spaced hyphens, 'not X, but Y' constructions, academic phrasing ('Mathematical modeling shows...', 'cannot be discounted for individuals seeking'), or banned AI buzzwords (leverage, robust, seamless, crucial, pivotal, landscape, game-changer, unlock, delve, comprehensive, streamline, holistic).",
+      "Only use 'we' when speaking naturally about real work your team runs (e.g., 'Getting off WordPress is one of the first sprints we complete with new clients.'). Never paste stiff boilerplate ('Based on our work optimizing operations across over 7...'), never invent anecdotes, never cite Dapper Labs, and never copy a sample quote verbatim."
     ],
     "sampleQuotes": [
       {
-        "note": "Once your self-employed profit grows past side-hustle territory, picking between a Solo 401(k) and a SEP IRA can swing your annual tax-advantaged contribution room by tens of thousands of dollars. Run both numbers against your actual net business income before year-end deadlines lock you out."
+        "topic": "ChatGPT Pricing",
+        "note": "Business owners need to be careful when usage is almost at its limit. When ChatGPT hits its rolling cap, it will switch to a weaker model mid-conversation without warning, reducing the quality of output. This can cause issues if the content created is customer-facing."
       },
       {
-        "note": "Parents hesitate to fund 529 plans because they worry about locking money up if their kid skips college or gets a scholarship. With the newer Roth IRA rollover rules and beneficiary-transfer options, unused balances have far more flexibility than most families realize, so check the holding-period rules before paying a penalty."
+        "topic": "Cursor Team Pricing",
+        "note": "One complicated prompt using a frontier model can easily wipe out pooled usage across an entire team. Admins need to create per-user spend caps to avoid a single user impacting the entire organization."
       },
       {
-        "note": "In Florida condo transactions right now, warrantability and unfunded reserves kill more deals at lender underwriting than mortgage rates do. Always check the association's reserve funding, insurance deductibles, and litigation disclosures before you waive financing contingencies."
+        "topic": "Wrike Alternatives",
+        "note": "Wrike makes you buy seats in blocks of five, and if your organization has more than 15 users, you're pushed into a much more expensive plan. If you have a smaller team with basic task tracking, a simple per-seat tool like ClickUp or Trello makes much more financial sense."
+      },
+      {
+        "topic": "Semrush Alternatives",
+        "note": "If you're looking to escape an expensive all-encompassing tool like Semrush, ensure you've done the proper financial calculations. Other tools may not cover the entire Semrush suite, so you may end up paying more after purchasing 3 or 4 new tool subscriptions."
+      },
+      {
+        "topic": "How to Get Off WordPress",
+        "note": "Getting off WordPress is one of the first sprints we complete with new clients. However, this requires a strict supervised process to ensure we don't lose hard-won search rankings."
+      },
+      {
+        "topic": "Mac Mini M6 for Local AI",
+        "note": "If you're buying a Mac mini to run local AI models, avoid the base memory configuration. Apple's memory can't be upgraded later, so you'll run out of capacity fast once you run larger models alongside everyday work."
+      },
+      {
+        "topic": "Stripe Alternatives",
+        "note": "Most business owners only compare Stripe's base swipe rate and overlook international card fees and chargeback costs. If a big share of your customers are overseas, run the numbers on those extra fees before switching processors."
+      },
+      {
+        "topic": "Debt Payoff Strategy",
+        "note": "Paying off your highest-interest debt first saves the most money, but may not have the biggest motivational impact. Knocking out a couple of smaller balances early gives people the momentum they need to actually stick with the plan."
+      },
+      {
+        "topic": "HOA Amenities & Due Diligence",
+        "note": "Resort-style pools and clubhouses look great on a tour, but aging equipment often leads to surprise special assessments after closing. Always review the reserve study and operating budget upfront before committing to a purchase."
+      },
+      {
+        "topic": "Skedda Alternatives for HOAs",
+        "note": "Skedda is built and priced for large corporate offices managing dozens of rooms, not an HOA booking a clubhouse and two pickleball courts. Most associations can handle amenity reservations for free inside their existing HOA portal."
       }
     ]
   }

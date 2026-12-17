@@ -3554,6 +3554,19 @@
       "One application across partner lenders"
      ],
      "added": "2026-10-15"
+    },
+    {
+     "name": "University Federal Credit Union",
+     "domain": "universityfederalcu.studentchoice.org",
+     "url": "https://universityfederalcu.studentchoice.org/",
+     "values": [
+      "Borrowers refinancing student loans through a credit union",
+      "From 4.00% APR (advertised starting rate)",
+      "Not published",
+      "Not published",
+      "$300 refinance offer advertised; also offers private student loans"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -3901,6 +3914,28 @@
       "Self-directed investors, FIRE planners, advisors and finance students"
      ],
      "added": "2026-10-29"
+    },
+    {
+     "name": "LazyPortfolioETF",
+     "domain": "lazyportfolioetf.com",
+     "url": "https://www.lazyportfolioetf.com/",
+     "values": [
+      "Yes, historical returns of popular passive ETF portfolios",
+      "Not published",
+      "Comparing lazy ETF portfolios; Monte Carlo and seasonality tools"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "ETFreplay",
+     "domain": "etfreplay.com",
+     "url": "https://www.etfreplay.com/",
+     "values": [
+      "Yes, ETF allocation, moving average and ratio backtests",
+      "Login or subscribe offered; plan terms not published",
+      "Testing ETF strategies and tracking trends"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -4206,6 +4241,54 @@
       "Bridge: $4-$100M+ annual sales; time in business not published"
      ],
      "added": "2026-11-10"
+    },
+    {
+     "name": "Uncapped",
+     "domain": "weareuncapped.com",
+     "url": "https://www.weareuncapped.com/",
+     "values": [
+      "Revenue-based working capital advance for online businesses",
+      "$100K to $2M",
+      "Decision in 48 hours",
+      "6+ months trading; $100K+ monthly revenue"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "Fundshop",
+     "domain": "gofundshop.com",
+     "url": "https://www.gofundshop.com/",
+     "values": [
+      "MCA, working capital, equipment, line of credit, SBA",
+      "Up to $3,000,000",
+      "Approval in as little as 24 hours; funds in 24-48 hours",
+      "3+ months in business; regular bank deposits"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "SVP Funding Group",
+     "domain": "svpfundinggroup.com",
+     "url": "https://www.svpfundinggroup.com/",
+     "values": [
+      "Revenue advance, term loan, line of credit, SBA",
+      "Revenue advance up to $500,000",
+      "Same or next-day disbursement on advances",
+      "1+ year in business; business checking account; no minimum revenue"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "Bluerock Options",
+     "domain": "bluerockoptions.com",
+     "url": "https://www.bluerockoptions.com/",
+     "values": [
+      "MCA, invoice factoring, lines of credit, collateral loans",
+      "$3,000 to $500,000",
+      "Approval in 2-5 business hours; funding in 1 business day",
+      "$10,000+ monthly revenue; 5+ months in business (Michigan 1+ year)"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -4540,6 +4623,19 @@
       "Discount on invoices; rates and minimums not published; quote required"
      ],
      "added": "2026-11-24"
+    },
+    {
+     "name": "Fast A/R Funding",
+     "domain": "fastarfunding.com",
+     "url": "https://www.fastarfunding.com/",
+     "values": [
+      "Fast A/R Funding",
+      "Invoice factoring across business-services, construction, IT and other industries",
+      "Not published",
+      "Advertises a fast approval process using paperless factoring software",
+      "Single all-in OneFee rate; paperless factoring software"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -4833,6 +4929,18 @@
       "Weekly or monthly (line of credit); terms 6–24 months"
      ],
      "added": "2026-12-16"
+    },
+    {
+     "name": "SBG Funding",
+     "domain": "sbgfunding.com",
+     "url": "https://sbgfunding.com/business-financing/emergency-business-loans/",
+     "values": [
+      "$5,000 to $10,000,000 across products",
+      "Same-day decisions; funding in as little as 24 hours",
+      "500+ FICO; $150K+ annual revenue, 6+ months in business",
+      "Not published"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -6063,6 +6171,30 @@
       "Freelancers managing clients, proposals, time tracking and invoices in one workspace"
      ],
      "added": "2026-10-29"
+    },
+    {
+     "name": "ZarMoney",
+     "domain": "zarmoney.com",
+     "url": "https://www.zarmoney.com/",
+     "values": [
+      "$20/month with 2 users; 15-day free trial",
+      "Not published",
+      "Not published; Stripe listed as a payment integration",
+      "Small businesses wanting invoicing, accounting and inventory together"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "SolidInvoice",
+     "domain": "solidinvoice.co",
+     "url": "https://solidinvoice.co/",
+     "values": [
+      "Free plan; paid plans from $9/month",
+      "Yes, on Pro ($19/month) and up",
+      "Not published; clients pay through Stripe or PayPal",
+      "Freelancers who want a free plan or a self-hosted option"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -6442,6 +6574,30 @@
       "Small businesses wanting a dedicated accountant plus tax prep at one firm"
      ],
      "added": "2026-12-08"
+    },
+    {
+     "name": "Aenten",
+     "domain": "aenten.com",
+     "url": "https://aenten.com/",
+     "values": [
+      "Not published; 50% off first 3 months promotion",
+      "Not published",
+      "Yes, tax preparation and planning offered",
+      "Small businesses wanting a dedicated outsourced bookkeeping team"
+     ],
+     "added": "2026-12-17"
+    },
+    {
+     "name": "Invedus",
+     "domain": "invedus.com",
+     "url": "https://invedus.com/",
+     "values": [
+      "Part-time from $7.99/hour; full-time from $999/month",
+      "Not published",
+      "Tax preparer staff offered; no filed-return package listed",
+      "Businesses hiring offshore bookkeepers on an hourly or monthly basis"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },
@@ -6744,6 +6900,18 @@
       "Owner-run professional service firms around Naperville, Illinois"
      ],
      "added": "2026-10-28"
+    },
+    {
+     "name": "Focus CPA Group",
+     "domain": "focuscpa.com",
+     "url": "https://focuscpa.com/",
+     "values": [
+      "CPA firm (Brea, California)",
+      "Not published; lists tax resolution services",
+      "Not published; consultation offered",
+      "California small business accounting, tax and CFO work"
+     ],
+     "added": "2026-12-17"
     }
    ]
   },

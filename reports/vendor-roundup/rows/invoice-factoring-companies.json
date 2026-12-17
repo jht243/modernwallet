@@ -12,6 +12,18 @@
     "Typically 4\u20137 working days to fund; 24-hour funding advertised",
     "Purchase of receivables, no debt created; start-ups to $2M monthly sales"
    ]
+  },
+  {
+   "name": "Fast A/R Funding",
+   "domain": "fastarfunding.com",
+   "url": "https://www.fastarfunding.com/",
+   "values": [
+    "Fast A/R Funding",
+    "Invoice factoring across business-services, construction, IT and other industries",
+    "Not published",
+    "Fast approval through paperless software",
+    "Single all-in OneFee rate; paperless factoring software"
+   ]
   }
  ],
  "cut": [
@@ -22,6 +34,14 @@
   {
    "domain": "tigernix.com",
    "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "learn.tai-software.com",
+   "why": "category 1 \u2014 trucking-software help site for TAI Software (integration page for Triumph Business Capital); not a factor itself, and Triumph is already covered"
+  },
+  {
+   "domain": "info.rivierafinance.com",
+   "why": "duplicate \u2014 same company as existing row rivierafinance.com (Riviera Finance)"
   }
  ]
 }

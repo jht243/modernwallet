@@ -1,10 +1,23 @@
 {
  "slug": "best-student-loan-refinance",
- "rows": [],
+ "rows": [
+  {
+   "name": "University Federal Credit Union",
+   "domain": "universityfederalcu.studentchoice.org",
+   "url": "https://universityfederalcu.studentchoice.org/",
+   "values": [
+    "Borrowers refinancing student loans through a credit union",
+    "From 4.00% APR as of Dec 2026",
+    "Not published",
+    "Not published",
+    "$300 refinance offer advertised; also offers private student loans"
+   ]
+  }
+ ],
  "cut": [
   {
    "domain": "studentloansherpa.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

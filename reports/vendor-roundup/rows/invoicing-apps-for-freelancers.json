@@ -1,34 +1,57 @@
 {
  "slug": "best-invoicing-apps-for-freelancers",
- "rows": [],
+ "rows": [
+  {
+   "name": "ZarMoney",
+   "domain": "zarmoney.com",
+   "url": "https://www.zarmoney.com/",
+   "values": [
+    "$20/month with 2 users; 15-day free trial",
+    "Not published",
+    "Not published; accepts cards through Stripe and PayPal",
+    "Small businesses wanting invoicing, accounting and inventory together"
+   ]
+  },
+  {
+   "name": "SolidInvoice",
+   "domain": "solidinvoice.co",
+   "url": "https://solidinvoice.co/",
+   "values": [
+    "Free plan; paid plans from $9/month",
+    "Yes, on Pro ($19/month) and up",
+    "Not published; clients pay through Stripe or PayPal",
+    "Freelancers who want a free plan or a self-hosted option"
+   ]
+  }
+ ],
  "cut": [
   {
    "domain": "appvizer.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "fluidwave.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "jobbers.io",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "spotsaas.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "softwareworld.co",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "gentletap.co",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
    "domain": "codester.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

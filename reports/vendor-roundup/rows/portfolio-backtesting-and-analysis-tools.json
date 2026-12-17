@@ -1,6 +1,27 @@
 {
  "slug": "best-portfolio-backtesting-and-analysis-tools",
- "rows": [],
+ "rows": [
+  {
+   "name": "LazyPortfolioETF",
+   "domain": "lazyportfolioetf.com",
+   "url": "https://www.lazyportfolioetf.com/",
+   "values": [
+    "Yes, historical returns of popular passive ETF portfolios",
+    "Not published",
+    "Comparing lazy ETF portfolios; Monte Carlo and seasonality tools"
+   ]
+  },
+  {
+   "name": "ETFreplay",
+   "domain": "etfreplay.com",
+   "url": "https://www.etfreplay.com/",
+   "values": [
+    "Yes, ETF allocation, moving average and ratio backtests",
+    "Login or subscribe offered; plan terms not published",
+    "Testing ETF strategies and tracking trends"
+   ]
+  }
+ ],
  "cut": [
   {
    "domain": "finmasters.com",
@@ -9,6 +30,10 @@
   {
    "domain": "bogleheads.org",
    "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "tradewell.app",
+   "why": "category 2 \u2014 domain redirects to an unrelated news portal (simcast.com)"
   }
  ]
 }

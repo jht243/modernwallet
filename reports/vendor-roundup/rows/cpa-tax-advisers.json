@@ -1,10 +1,30 @@
 {
-  "slug": "how-to-choose-a-cpa-or-tax-adviser",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "surgent.com",
-      "why": "category 3 — CPA, EA and CFP exam-prep courses and professional CPE, not a tax service for consumers"
-    }
-  ]
+ "slug": "how-to-choose-a-cpa-or-tax-adviser",
+ "rows": [
+  {
+   "name": "Focus CPA Group",
+   "domain": "focuscpa.com",
+   "url": "https://focuscpa.com/",
+   "values": [
+    "CPA firm (Brea, California)",
+    "Not published; lists tax resolution services",
+    "Not published; consultation offered",
+    "California small business accounting, tax and CFO work"
+   ]
+  }
+ ],
+ "cut": [
+  {
+   "domain": "surgent.com",
+   "why": "category 3 — CPA, EA and CFP exam-prep courses and professional CPE, not a tax service for consumers"
+  },
+  {
+   "domain": "thervo.com",
+   "why": "category 1 — directory ranking local accountants, no service of its own"
+  },
+  {
+   "domain": "natptax.com",
+   "why": "category 3 — membership and continuing-education association for tax professionals, not a service for taxpayers"
+  }
+ ]
 }

@@ -1,10 +1,33 @@
 {
  "slug": "best-bookkeeping-services-for-small-businesses",
- "rows": [],
+ "rows": [
+  {
+   "name": "Aenten",
+   "domain": "aenten.com",
+   "url": "https://aenten.com/",
+   "values": [
+    "Not published; 50% off first 3 months promotion",
+    "Not published",
+    "Yes, tax preparation and planning offered",
+    "Small businesses wanting a dedicated outsourced bookkeeping team"
+   ]
+  },
+  {
+   "name": "Invedus",
+   "domain": "invedus.com",
+   "url": "https://invedus.com/",
+   "values": [
+    "Staff from $7.99/hour; $999/month full-time",
+    "Not published",
+    "Tax preparer staff offered; no filed-return package listed",
+    "Businesses hiring offshore bookkeepers on an hourly or monthly basis"
+   ]
+  }
+ ],
  "cut": [
   {
    "domain": "docs.strategichrinc.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

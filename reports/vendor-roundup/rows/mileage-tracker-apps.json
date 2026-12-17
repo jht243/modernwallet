@@ -1,17 +1,22 @@
 {
-  "slug": "best-mileage-tracker-apps",
-  "rows": [
-    {
-      "name": "Easy Expense",
-      "domain": "easy-expense.com",
-      "url": "https://www.easy-expense.com/",
-      "values": [
-        "Not published",
-        "Not published",
-        "Yes, automatic GPS drive tracking",
-        "Receipt scanning, deduction finder, PDF and Excel reports"
-      ]
-    }
-  ],
-  "cut": []
+ "slug": "best-mileage-tracker-apps",
+ "rows": [
+  {
+   "name": "Easy Expense",
+   "domain": "easy-expense.com",
+   "url": "https://www.easy-expense.com/",
+   "values": [
+    "Not published",
+    "Not published",
+    "Yes, automatic GPS drive tracking",
+    "Receipt scanning, deduction finder, PDF and Excel reports"
+   ]
+  }
+ ],
+ "cut": [
+  {
+   "domain": "godaddy.com",
+   "why": "category 4 — domain, website and hosting company with no mileage tracker; result is a 2019 article ranking other apps"
+  }
+ ]
 }

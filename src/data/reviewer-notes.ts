@@ -1030,6 +1030,36 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 16, 2026",
     note: "Buying a replacement property of equal value does not by itself defer the whole gain. If the new mortgage is smaller than the old one, the debt relief counts as taxable boot unless you add cash to make up the difference.",
   },
+  "/roundup/best-portfolio-backtesting-and-analysis-tools/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "A backtest replays the past; it cannot promise a future result. Use it to compare fee and allocation choices, and keep in mind that the cost of the funds you hold usually matters more than which tool you use.",
+  },
+  "/roundup/best-merchant-cash-advance-companies/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "A merchant cash advance is priced as a flat factor, not an annual rate, so ask for the total repayment amount and the daily or weekly debit before signing. If a bank line or loan can cover the gap, it is usually cheaper.",
+  },
+  "/roundup/best-invoice-factoring-companies/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "Factoring turns unpaid invoices into cash, but the fee clock runs while your customer is slow to pay. Ask each factor for the total fee at 30, 60 and 90 days before you choose.",
+  },
+  "/roundup/best-invoicing-apps-for-freelancers/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "The software price is usually smaller than the card fees on the invoices you collect. Count how many invoices clients will pay by card before you pick a plan.",
+  },
+  "/roundup/how-to-choose-a-cpa-or-tax-adviser/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "Start with the price of your actual situation, not the lowest advertised figure. Simple returns rarely need a CPA, while business income, several states or an IRS notice are good reasons to pay for one.",
+  },
+  "/roundup/best-student-loan-refinance/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "A private refinance can cut your rate, but it permanently ends federal protections like income-driven repayment and forgiveness. If your income could swing, keep the federal loan, because that safety net is worth more than a lower rate.",
+  },
 
 };
 

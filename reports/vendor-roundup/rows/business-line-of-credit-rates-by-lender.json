@@ -1,17 +1,17 @@
 {
-  "slug": "business-line-of-credit-rates-by-lender",
-  "rows": [
-    {
-      "name": "Haven Credit Union",
-      "domain": "amucu.org",
-      "url": "https://www.amucu.org/",
-      "values": [
-        "Revolving line; secured or unsecured; can be secured by accounts receivable",
-        "Rates depend on credit and term; no figure published on page",
-        "Not published",
-        "Business owners wanting local lending; call 877-992-8663 for rates"
-      ]
-    }
-  ],
-  "cut": []
+ "slug": "business-line-of-credit-rates-by-lender",
+ "rows": [
+  {
+   "name": "Haven Credit Union",
+   "domain": "amucu.org",
+   "url": "https://www.amucu.org/",
+   "values": [
+    "Revolving line; secured or unsecured; can be secured by accounts receivable",
+    "Rates depend on credit and term; no figure published on page",
+    "Not published",
+    "Business owners wanting local lending; call 877-992-8663 for rates"
+   ]
+  }
+ ],
+ "cut": []
 }
