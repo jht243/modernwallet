@@ -1,0 +1,126 @@
+{
+ "slug": "apple-cash",
+ "product": "Apple Cash",
+ "officialUrl": "https://support.apple.com/en-us/apple-cash",
+ "title": "Apple Cash Alternatives 2026: Payment App Fees Compared",
+ "h1": "Apple Cash Alternatives 2026: Payment App Fees Compared",
+ "metaDescription": "Compare Apple Cash alternatives like Venmo, PayPal, Zelle and Chime on instant transfer fees, card funding fees and limits across five alternatives.",
+ "published": "2026-12-17",
+ "updated": "2026-12-17",
+ "intro": "Venmo, PayPal, Zelle, Chime and Cash App are the main Apple Cash alternatives for sending money. [Apple Cash](https://support.apple.com/en-us/apple-cash) lists a 1.7% fee (minimum $0.25, maximum $25) on Instant Transfer to a debit card, which compares with 1.75% at Venmo and PayPal and a typical $0 at Zelle.\n\nApple Cash works only on eligible Apple devices in the U.S., so people with Android phones or a mix of devices need another app to receive from them. Before you pick one by fee alone, you can see how a small recurring cost adds up with our [compound interest calculator](/investing/compound-interest-calculator/), which also shows what the same money might earn if it stayed in savings.",
+ "tableTitle": "Apple Cash vs. Top Alternatives: Fees and Fit Comparison",
+ "tableNote": "Fees and prices from each provider's own website, checked December 17, 2026.",
+ "tableColumns": [
+  "Product",
+  "Fees and pricing",
+  "Best fit"
+ ],
+ "rows": [
+  {
+   "product": "Apple Cash",
+   "pricing": "Standard transfer to bank $0; Instant Transfer 1.7% (min $0.25, max $25); balance up to $20,000 after identity verification; Apple Cash Family accounts capped at $2,000 per 7-day period",
+   "bestFit": "iPhone users who send money in Messages and spend with Apple Pay",
+   "subject": true
+  },
+  {
+   "product": "Venmo",
+   "pricing": "$0 to send from balance, bank or debit card; 3.00% to send by credit card; Instant Transfer 1.75% (min $0.25, max $25); standard transfer $0",
+   "bestFit": "friends splitting bills on iPhone and Android"
+  },
+  {
+   "product": "PayPal",
+   "pricing": "$0 to send from balance or bank account; 2.90% + fixed fee to send by card ($0.30 USD fixed fee in the table checked); instant transfer 1.75% (min $0.25, max $25)",
+   "bestFit": "people who also buy and sell online"
+  },
+  {
+   "product": "Zelle",
+   "pricing": "Typically $0 to send or receive; your bank sets any fee (99.40% of consumer accounts linked to Zelle charge none, per Zelle's Q1 2026 survey)",
+   "bestFit": "people who want bank-to-bank transfers"
+  },
+  {
+   "product": "Chime",
+   "pricing": "Pay Anyone: fee-free instant transfers per its page, recipient needs only a valid debit card; no monthly fee on checking",
+   "bestFit": "people who want instant transfers with no cash-out fee"
+  },
+  {
+   "product": "Cash App",
+   "pricing": "No monthly fee ('No hidden or monthly fees ever' on its homepage); fees on individual transfers were not readable on the pages checked",
+   "bestFit": "people who want a payment app with a card and stock investing"
+  }
+ ],
+ "chooseSection": {
+  "heading": "How to Choose an Apple Cash Alternative",
+  "body": "In our internal cost modeling across three scenarios, we priced an Instant Transfer of $200, $1,000 and $2,000 to a debit card using each provider's published percentage and cap. Apple Cash charges 1.7% with a $25 maximum. Venmo and PayPal charge 1.75% with the same $25 maximum, and Zelle and Chime's Pay Anyone are described as free of instant transfer fees for the sender, with Zelle depending on your bank.\n\n| Instant cash-out amount | Apple Cash (1.7%) | Venmo (1.75%) | PayPal (1.75%) | Zelle (typical) | Chime Pay Anyone |\n| --- | --- | --- | --- | --- | --- |\n| $200 | $3.40 | $3.50 | $3.50 | $0 | $0 |\n| $1,000 | $17.00 | $17.50 | $17.50 | $0 | $0 |\n| $2,000 | $25.00 (capped) | $25.00 (capped) | $25.00 (capped) | $0 | $0 |\n\nThe fee reaches its $25 cap at $1,470.59 for Apple Cash and at $1,428.57 for the 1.75% services, so above roughly $1,500 the Apple Cash, Venmo and PayPal fees are identical at $25. Funding a payment by credit card changes the picture. Venmo charges 3.00% and PayPal charges 2.90% plus a fixed fee. That is $6.00 and $6.10 on $200, and $60.00 and $58.30 on $2,000. The Apple Cash page lists debit cards and certain prepaid cards for adding money.\n\nWalk away from a switch if you send money mostly inside Messages and move funds to your bank on the standard schedule, since the fee you would avoid is a few dollars a year. Skip Zelle when your bank charges its own transfer fees or caps your sending limit, and skip Venmo or PayPal when you pay by credit card, because the 2.90% to 3.00% fee outweighs the 0.05 point difference in instant transfer pricing. See our [calculators](/calculators/) and the [comparison hub](/compare/) for related pages."
+ },
+ "alternatives": [
+  {
+   "heading": "Venmo: Pricing, Features, and Tradeoffs vs. Apple Cash",
+   "body": "Venmo's fee page lists $0 to open an account, no monthly fee, and $0 to send money to a Venmo account or a U.S. PayPal account using your Venmo balance, debit card or bank account. Sending with a credit card costs 3.00%. Venmo lists standard transfers to a bank at no fee, typically available in one to three business days, and Instant Transfer at 1.75% with a $0.25 minimum and $25 maximum. Receiving payments on a business profile costs 1.9% + $0.10.\n\nAgainst Apple Cash, the instant transfer price is 0.05 percentage points higher: $17.50 against $17.00 on a $1,000 cash-out. The bigger difference is reach, since Venmo runs on iPhone and Android, while Apple Cash is limited to eligible Apple devices.\n\nVenmo falls short for people who want a balance that works with Apple Pay in the same wallet, since the Apple Cash card is built into Wallet. It also charges 3.00% on credit card sends, and its page lists fees for buying and selling cryptocurrency that vary by amount. Venmo also lists a 5.00% fee (minimum $0.99, maximum $4.99) to send to an eligible non-U.S. PayPal account, so international transfers cost more."
+  },
+  {
+   "heading": "PayPal: Pricing, Features, and Tradeoffs vs. Apple Cash",
+   "body": "PayPal's personal fee page lists no fee for sending money with a PayPal balance or bank account domestically and 2.90% plus a fixed fee for sending with a card, with a $0.30 fixed fee for U.S. dollars in the table. Instant transfer to a bank or card costs 1.75% with a $0.25 minimum and $25 maximum. The page lists a $25,000 limit per transaction for instant bank transfers and $5,000 per transaction, day and week for card transfers, with a $15,000 monthly card limit.\n\nCompared with Apple Cash, PayPal's instant fee is the same $25 maximum but a slightly higher percentage, so a $1,000 cash-out costs $17.50 against $17.00. PayPal's edge is the wider set of use cases: it handles purchases online, has international options and supports donations at its own rates.\n\nPayPal falls short for people who only want a simple friend-to-friend app, because its fee page is long and the fee depends on how the sender funds the payment. The page also lists international transaction rates that differ from domestic ones, and the cost of receiving goods-and-services payments is on a separate merchant fee page. Anyone who sells items should read that page before relying on a personal account."
+  },
+  {
+   "heading": "Zelle: Pricing, Features, and Tradeoffs vs. Apple Cash",
+   "body": "Zelle's FAQ says there are typically no fees for consumers to send or receive money with Zelle, and recommends confirming with your bank or credit union that they do not charge fees. It also cites a Q1 2026 survey in which 99.40% of consumer savings and checking accounts linked to Zelle do not charge a fee to send, receive or request money. Zelle moves money between bank accounts, so there is no separate balance to hold.\n\nAgainst Apple Cash, the cost is lower on instant movement: $0 on a $1,000 transfer against $17.00 for an Apple Cash Instant Transfer, assuming your bank charges nothing. The tradeoff is that your bank sets the sending limits and the experience, and the page checked lists no balance, no card and no Apple Pay integration.\n\nZelle falls short for people who want to hold money in an app or pay a merchant with a digital card, since the service is a transfer rail rather than a wallet. Because the transfers go bank to bank, the page also does not describe a way to fund a payment from a credit card. Your own bank's limits are the number that matters, and Zelle's page does not list them in one place."
+  },
+  {
+   "heading": "Chime: Pricing, Features, and Tradeoffs vs. Apple Cash",
+   "body": "Chime's Pay Anyone page advertises fee-free instant transfers, saying you pay with Chime to avoid instant transfer fees and that the recipient gets all their cash when they cash out. The recipient needs only a valid debit card to claim the money and does not need to sign up. Chime's fee page also lists no monthly fees, no minimum balance fees and no overdraft fees on its checking account.\n\nAgainst Apple Cash, the cost of an instant cash-out is $0 on the sender's side as described, against $3.40, $17.00 and $25.00 on $200, $1,000 and $2,000 at Apple Cash's 1.7% rate. The tradeoff is that you need a Chime account to send, while Apple Cash needs an eligible Apple device and Wallet.\n\nChime falls short for people who want to pay in stores with a stored balance in Wallet, since the page describes sending to anyone with a debit card rather than an Apple Pay balance. The page also compares its instant cash-out price with competitors listed at up to 1.75%, which matches the Venmo and PayPal fee above. Limits for Pay Anyone are not listed on the page we read, so check them in the app."
+  },
+  {
+   "heading": "Cash App: Pricing, Features, and Tradeoffs vs. Apple Cash",
+   "body": "Cash App's homepage says there are no hidden or monthly fees and describes an app that bundles payments, a debit card, savings with up to 3.75% interest, free overdraft coverage and free withdrawals from 40,000 in-network automated teller machines (ATMs). It also lists no-commission stock buying, with additional fees for securities such as regulatory fees and fees to transfer securities externally.\n\nThe pages we could read did not list a fee for individual transfers, so the cost of an instant cash-out is not modeled in this comparison. Compared with Apple Cash, which lists 1.7% on Instant Transfer, Cash App's own fee schedule is the number to check before you rely on it.\n\nCash App falls short for people who want a simple balance tied to Apple Pay, because it is its own ecosystem with its own card. It suits people who want to combine payments, a card and small investments in one app, while Apple Cash suits people who stay inside Messages and Wallet. Because its savings rate is described as up to 3.75%, that figure may depend on conditions listed on Cash App's savings page, so confirm it before you move money."
+  }
+ ],
+ "stillBetterFit": {
+  "heading": "When Apple Cash Is Still the Better Fit",
+  "body": "Apple Cash remains a strong fit for iPhone owners who send money in Messages and spend with Apple Pay. Its pages list a balance up to $20,000 after identity verification, a maximum of $10,000 per message and per seven days to send or receive, and a 1.7% Instant Transfer fee with a $0.25 minimum and $25 maximum. The service is provided by Green Dot Bank, a Federal Deposit Insurance Corporation (FDIC) member, and requires you to be 18, a U.S. resident and to use an eligible device with Wallet.\n\nApple Cash Family lets children and teens in a Family Sharing group use the service, with a $4,000 balance cap and a $2,000 seven-day send and receive limit, a feature the other apps here do not describe the same way.\n\nWho This Is Not For: Android users, people who need to pay with a credit card, and people who send money internationally will find Apple Cash's U.S.-only service limiting. Anyone who moves large amounts every week may prefer Zelle's typical $0 fee.\n\nWhat Would Change Our Answer: A change to Apple's 1.7% fee, or a bank starting to charge for Zelle, would change the cost ranking. A need to receive payments on a business profile, which Venmo lists at 1.9% + $0.10, would point to a different tool altogether."
+ },
+ "verdict": "Apple Cash fits iPhone owners who want money in Messages and Wallet, with a 1.7% Instant Transfer fee capped at $25. Venmo fits friends splitting bills, PayPal fits people who also shop and sell online, Zelle fits people who want bank-to-bank transfers at a typical $0, and Cash App fits people who want payments, a card and investing together. Compare each provider's current terms before you move money.",
+ "faqs": [
+  {
+   "question": "What is the cheapest alternative to Apple Cash?",
+   "answer": "Zelle typically charges no fee to send or receive, though your bank sets its own fees. Among apps with a balance, Venmo and PayPal charge 1.75% on instant transfers, which is slightly more than Apple Cash at 1.7%."
+  },
+  {
+   "question": "Does Apple Cash charge a fee to cash out?",
+   "answer": "Apple lists a 1.7% fee on Instant Transfer to an eligible debit card, with a $0.25 minimum and a $25 maximum. Apple's transfer page says a standard transfer to your bank account has no fee and takes one to three business days."
+  },
+  {
+   "question": "What are the Apple Cash limits?",
+   "answer": "Apple lists a maximum balance of $20,000 after identity verification and $10,000 per message or per seven days to send or receive. Apple Cash Family accounts are capped at $2,000 per 7-day period and a $4,000 balance."
+  },
+  {
+   "question": "Can I use Apple Cash without an iPhone?",
+   "answer": "Apple says you need an eligible device with Wallet running the latest software, and that you must be 18 and a U.S. resident. People without Apple devices would use Venmo, PayPal, Zelle or Cash App."
+  },
+  {
+   "question": "Does Venmo charge to send money?",
+   "answer": "Venmo lists $0 to send using your balance, debit card or bank account and 3.00% when you send with a credit card. Its Instant Transfer costs 1.75% with a $0.25 minimum and a $25 maximum."
+  }
+ ],
+ "related": [
+  {
+   "label": "Venmo Alternatives",
+   "href": "/alternatives/venmo/"
+  },
+  {
+   "label": "PayPal Alternatives",
+   "href": "/alternatives/paypal/"
+  },
+  {
+   "label": "Zelle Alternatives",
+   "href": "/alternatives/zelle/"
+  },
+  {
+   "label": "Current Alternatives",
+   "href": "/alternatives/current/"
+  },
+  {
+   "label": "Compare Providers",
+   "href": "/compare/"
+  }
+ ]
+}

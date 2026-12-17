@@ -1060,6 +1060,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 17, 2026",
     note: "A private refinance can cut your rate, but it permanently ends federal protections like income-driven repayment and forgiveness. If your income could swing, keep the federal loan, because that safety net is worth more than a lower rate.",
   },
+  "/alternatives/self-financial/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "Self's secured card is cheap at $0 in year one, but the $100 deposit is cash you cannot spend while it is held. A subscription product fits people who cannot spare a deposit.",
+  },
+  "/alternatives/tradestation/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "TradeStation pays off only when you trade options at volume, because its lower per-contract tiers start above 500 contracts a month. A flat $0.65 broker fits lighter traders better.",
+  },
+  "/alternatives/apple-cash/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 17, 2026",
+    note: "Apple Cash is fine for friends in Messages, but the 1.7% instant fee, capped at $25, is worth knowing about. If you move big amounts often, a free standard transfer or a bank-to-bank option may fit better.",
+  },
 
 };
 

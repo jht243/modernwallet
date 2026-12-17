@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Among subscription products, Grow Credit Build Starter at $3.99 a month and Kikoff at $5 a month are the lowest published prices.",
+   "problem": "growcredit.com lists a Build Free plan ('ALWAYS FREE'; FAQ: 'The Build plan is completely free, and there is no obligation to upgrade') and calls Build Starter ($3.99/mo) 'an alternative for customers who do not meet the Build underwriting criteria'. The page omits the free plan everywhere (table row, scenario table, Grow section, FAQ), so every 'cheapest' claim is wrong and the Grow section's 'It also charges a membership fee that Self's secured card avoids in its first year' is false for Build Free.",
+   "fix": "Add Build Free ($0/mo, eligibility-based underwriting) to the Grow row, the Grow section, the 3-scenario table (a $0 column or an explicit note) and the FAQ; rewrite the lowest-price sentence to name Grow Build Free at $0, with Build Starter $3.99 as the fallback for applicants who do not meet its criteria; delete the 'membership fee that Self's secured card avoids' sentence or scope it to Starter/Grow/Accelerate.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Skip the secured cards when you cannot tie up $49 to $200 in cash, because the subscription products need no deposit.",
+   "problem": "Same claim in FAQ: 'Kikoff and Grow Credit's subscription plans do not use a card deposit.' growcredit.com says for Build Starter: 'Refundable security deposit of $17 required; returned after the original 12-month term'. The 'no deposit' statement is wrong for Grow Build Starter.",
+   "fix": "Say Kikoff needs no deposit and Grow Build Starter lists a refundable $17 security deposit (returned after the 12-month term or on closure if paid in full); remove 'subscription products need no deposit' as a blanket statement.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Chime's page does not give a single deposit figure, so check the amount in the app before you commit.",
+   "problem": "chime.com/credit-builder states 'no annual fee, no interest, no minimum security deposit, and no credit check needed to apply' (disclosure 5: 'Minimum Security Deposit'). The page does give the figure that matters: no minimum. FAQ repeats it ('Chime's page checked gives no single deposit figure') and the walk-away line 'cannot tie up $49 to $200' lumps Chime in with Self/Discover.",
+   "fix": "Replace with 'Chime's page lists no minimum security deposit; money you add becomes your spending limit'. In the walk-away and the FAQ on deposits, scope the $49 to $200 range to Self ($100) and Discover ($49) and note Chime lists no minimum.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Rhythm run: sentences 41-50 and 52-62 of the body prose are all 15+ words (10 and 11 consecutive long sentences); the page has 83 sentences, median 24 words, only 3 sentences of 1-8 words and 11 of 9-14 (bands L69/M11/S3). First lines of runs: 'Chime falls short for people who do not want a Chime Checking Account...' to 'A refundable deposit as low as $49 is also still cash that cannot be spent...' and 'Its page lists the Green Line Visa for fair-to-good credit...' to 'The Credit Builder Account pays out at the end of the plan minus interest and fees...'.",
+   "problem": "GATE Sentence rhythm: any run of 10 consecutive sentences in one length band is a hard fail (monotone-rhythm: sentences 41-50 [10 L], 52-62 [11 L]); run-wide, 83% of sentences are 15+ words.",
+   "fix": "Vary real sentences in the Chime, Discover, Mission Lane and Self-still-better-fit sections: break at least one long sentence in each run into a short (1-8 word) fact sentence and a medium one. Do not pad or truncate clear sentences.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "[Self Financial](https://www.self.inc/) lists a secured Visa card with a $100 minimum deposit, a $0 annual fee in the first year and $25 a year after that, while Kikoff starts at $5 a month and the Chime and Discover secured cards list $0 annual fees.",
+   "problem": "Overloaded sentences (>30 words, 3+ chained ideas): this 44-word opener; 'Self sells a Credit Builder Account (a loan held in a certificate of deposit), a secured card and Self Cash advances, so the right comparison depends on...' (34); 'Before you pay any monthly fee, you can estimate what the same money could earn...' (35); 'Kikoff plans cost $5, $20 or $35 a month, Grow Credit Build Starter costs $3.99 a month, and the secured cards from Self, Chime and Discover list a $0 annual fee in the first year.' (35). 17 sentences are 34+ words.",
+   "fix": "Split each into two sentences, e.g. 'Self lists a secured Visa card with a $100 minimum deposit. The first-year annual fee is $0, then $25.' Keep the P1 numeric hook and the single [Self Financial] link intact.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "It also lists a $1 million identity theft insurance feature and monthly reports from all three bureaus, which Self's pages checked do not describe in the same way.",
+   "problem": "On kikoff.com the $1M identity theft insurance appears only on the $35 plan, and 'monthly credit reports from all three credit bureaus' is the Credit Monitoring feature (credit reports to the member), not tradeline reporting. FAQ 5 repeats 'Kikoff lists monthly reports from all three' as an answer about reporting to bureaus, mixing the two.",
+   "fix": "Write: 'Kikoff's tradeline reports to Equifax, Experian and TransUnion; the $35 plan adds $1M identity theft insurance; credit monitoring is a separate feature.' Fix FAQ 5 to the tradeline sentence.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Discover falls short for people who want a credit builder loan with no hard inquiry, because Discover's page describes a card application.",
+   "problem": "discover.com secured page says nothing about a hard inquiry, so the implied contrast with Self's 'No credit inquiry' is not supported by the cited source.",
+   "fix": "State only what is on the pages: Self says no hard credit inquiry is required for its card; Discover's page does not say either way.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "falls short for people who",
+   "problem": "Advisory: the 'X falls short for people who...' frame opens the third paragraph of all five alternative sections (parallel template); pool-receipt matchedCalculators (FIRE and 1099 calculators) are not relevant and the compound interest link is used instead, which is acceptable (check_built --data-only reports no issues for this page).",
+   "fix": "Vary the frame in two of the five sections. No action on calculators.",
+   "hard_blocker": false
+  }
+ ]
+}

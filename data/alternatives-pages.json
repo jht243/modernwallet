@@ -685,6 +685,29 @@
         "qapital.com",
         "www.qapital.com"
       ]
+    },
+    {
+      "route": "/alternatives/self-financial/",
+      "vendorHost": "self.inc",
+      "officialHosts": [
+        "self.inc",
+        "www.self.inc"
+      ]
+    },
+    {
+      "route": "/alternatives/apple-cash/",
+      "vendorHost": "support.apple.com",
+      "officialHosts": [
+        "support.apple.com"
+      ]
+    },
+    {
+      "route": "/alternatives/tradestation/",
+      "vendorHost": "tradestation.com",
+      "officialHosts": [
+        "tradestation.com",
+        "www.tradestation.com"
+      ]
     }
   ]
 }

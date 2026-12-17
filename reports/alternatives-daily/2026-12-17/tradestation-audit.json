@@ -1,0 +1,69 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Walk away from a switch if you place more than about 600 options contracts a month, since TradeStation's $0.60 and $0.50 tiers then undercut the $0.65 per-contract flat fees at Schwab and Fidelity.",
+   "problem": "Break-even is wrong. tradestation.com/pricing: single-leg is $0.80 for 0-500 contracts, $0.60 for 501-1,000, $0.50 for 1,001-10,000, $0 above 10,000. TradeStation costs more at every volume up to 500 (500 x $0.80 = $400.00 vs 500 x $0.65 = $325.00) and less from 501 (501 x $0.60 = $300.60 vs $325.65). The crossover is 501 contracts, not 600. 'What Would Change Our Answer' repeats it: 'would change the break-even near 600 contracts a month.' The Publisher's Take says 'above 500', contradicting the body.",
+   "fix": "Change both to 'more than 500 options contracts a month' and the break-even sentence to 'the crossover is 501 contracts, where TradeStation drops to $0.60 and $300.60 undercuts $325.65'. Add that the tier updates mid-month and applies from the next month (tradestation.com note), so a new account starts at $0.80.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Webull falls short for people who want a long-running futures platform, since the page describes a mobile, desktop and web product built around commission-free trading.",
+   "problem": "webull.com/pricing states 'Futures and cleared swaps trading is offered by Webull Futures LLC', so the page does not support a shortfall on futures; the page says nothing about platform age. Similarly 'Fidelity falls short for active traders who want futures and direct routing' asserts an absence that the Fidelity page checked does not state.",
+   "fix": "Rewrite Webull's shortfall around what the page does show (payment for order flow revenue, regulatory fees pass-through, $0.50 index and $0.10 oversized-order fees). Remove the futures/direct-routing absence claims for Fidelity or state only that the page checked lists no futures rates.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Index options at $0.50 per contract also cost more than TradeStation's top volume tier of $0 per contract for single-leg trades, although the two lists cover different contract types.",
+   "problem": "Apples-to-oranges comparison. tradestation.com lists its own index option fee per contract, per side: $0.60 (>10,000), $0.70, $0.80, $1.00. Webull's $0.50 index fee is lower than every TradeStation index tier, the opposite of what the sentence implies.",
+   "fix": "'Webull's $0.50 per contract on certain index options compares with TradeStation's index option fee of $0.60 to $1.00 per contract per side.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Rhythm: sentences 1-14 (14 consecutive 15+ word sentences from 'Charles Schwab, Fidelity, Interactive Brokers, Webull and Robinhood are the main...' to 'It says there are no account or trade minimums...'), 16-31 (16 consecutive, 'At 100 contracts a month Schwab costs $65.00 against $80.00...' to 'Against TradeStation, Interactive Brokers can be cheaper on options at volume...'), 33-42 (10 consecutive).",
+   "problem": "GATE Sentence rhythm hard fail. 73 sentences, median 21 words, 60 of 73 are 15+ words.",
+   "fix": "Introduce short fact sentences in the intro, Schwab, Fidelity, IBKR and Webull sections ('Schwab charges $0.65 per contract. It has no volume tiers.'). Do not pad.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Against TradeStation, Interactive Brokers can be cheaper on options at volume, because its tiered rate starts at USD 0.15 per contract, but the exact rate depends on your monthly volume and the page does not give a single tier table in the text we read.",
+   "problem": "Overloaded sentences: this one (45 words), the P1 opener (40), 'TradeStation's page lists $0.80 per contract per side at 0 to 500... lists $0 commissions' (39), and 'The page also lists a $0.001 per-share charge... so check the ETF list before you buy' (35). 7 sentences are 34+ words.",
+   "fix": "Split each at the 'while'/'but'/'because' joint into two sentences of 12 to 22 words.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "TradeStation lists $0 commissions on stocks and ETFs",
+   "problem": "Undefined acronyms at first use: ETF (meta description, P1, table), IBKR (row 'IBKR Lite'), and 'USD'/'LLC' in IB text. GATE requires definition on first use.",
+   "fix": "Define in P1 or first prose use: 'exchange-traded funds (ETFs)'; 'Interactive Brokers (IBKR)'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F7",
+   "quote": "Interactive Brokers lists $0 commissions on US stocks and ETFs with IBKR Lite, USD 3.64% interest on uninvested cash and margin loans starting at USD 4.64%.",
+   "problem": "Malformed unit copied from the page ('USD 3.64%'); the page says 'Earn USD 3.64% on uninvested cash' and 'Earn interest on cash balance up to USD 3.64%' (an 'up to' rate), and 'as low as 4.64%' for margin.",
+   "fix": "'...pays up to 3.64% on uninvested cash and lists margin loans from 4.64%.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "The pages we could read did not list a per-contract options fee, so the options cost is Quote-based; no public price in this comparison.",
+   "problem": "Robinhood is not a quote-based vendor; the fee page URLs tried (/support/articles/options-trading-fees/, /about/fees/) returned 404, so the price is unconfirmed rather than non-public. Page rule 4 allows the label, so advisory. The row and section also send readers elsewhere ('should be read from Robinhood's own fee page'), and FAQ 5 admits 'We did not confirm wire fees at the other brokerages'.",
+   "fix": "Swap Robinhood for a brokerage whose fee page is readable (or word the cell 'Options fee not on the page checked'); drop the 'We did not confirm' sentence from FAQ 5 and state the three confirmed wire facts.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "At 600 contracts it costs $360.00 against $390.00, and at 2,000 contracts $1,000.00 against $1,300.00.",
+   "problem": "Modeling caveat: tradestation.com says 'Your tier is updated during the month when you surpass a volume threshold and applies to the following month', and prices are per contract per side, so a round trip costs two sides; the table assumes a steady-state month and equates 'per side' with Schwab's per-contract figure. Arithmetic itself replays correctly.",
+   "fix": "Add one sentence: contracts are counted per side and a new account starts at the $0.80 tier until volume qualifies.",
+   "hard_blocker": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "The pages we read did not list a fee for the standard bank transfer.",
+   "problem": "support.apple.com/en-us/120401 states: 'Transfer money directly from your Apple Cash card to your bank account without paying any fees. Most transfers complete within 1-3 business days' and 'There are no fees to transfer money from Apple Cash to your bank account unless you use Instant Transfer'. The draft says no fee was listed (FAQ 2) and omits that Apple's standard transfer is free everywhere else (row, choose section, Apple section).",
+   "fix": "FAQ 2: 'Apple lists a 1.7% fee on Instant Transfer to an eligible debit card (minimum $0.25, maximum $25). Transfers to a bank account in 1 to 3 business days cost $0.' Add '$0 standard bank transfer (1-3 business days)' to the Apple Cash table row and the Apple Cash/still-better-fit text.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "that figure may depend on conditions listed on the provider's page, so confirm it before you move money.",
+   "problem": "Coy abstraction ('the provider's page') on a page that names Cash App; also an unlinked directive (allowed to stay unlinked under the owner override, but the stand-in noun is a hard fail).",
+   "fix": "'...that figure may depend on conditions on Cash App's savings page, so confirm it before you move money.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Rhythm: sentences 35-57 (23 consecutive 15+ word sentences, from 'Against Apple Cash, the cost is lower on instant movement: $0 on a $1,000...' to 'The service is provided by Green Dot Bank, Member FDIC, and requires you to be 18...') and sentences 1-10 (10 consecutive, from the opening sentence to 'Skip Zelle when your bank charges...'). Also sentences 50-54 are within 3 words of each other [28, 25, 25, 27, 28] ('The pages we could read did not list a fee for individual transfers...').",
+   "problem": "GATE Sentence rhythm hard fail: run of 10+ in one band and 5 consecutive sentences within 3 words. 77 sentences, median 23 words; only 4 of 77 are 1-8 words.",
+   "fix": "Rewrite the Zelle, Chime, Cash App and still-better-fit sections with real short sentences (for example 'Zelle costs $0 on a $1,000 transfer. Apple Cash charges $17.00.'). Vary 50-54 in the Cash App section. No padding.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Funding a payment by credit card changes the picture: Venmo charges 3.00% and PayPal 2.90% plus a fixed fee, which is $6.00 and $6.10 on $200 and $60.00 and $58.30 on $2,000, while the Apple Cash page lists debit cards and certain prepaid cards for adding money.",
+   "problem": "Overloaded sentences: this one (47 words, six ideas and a colon-drama opener), 'Apple Cash charges 1.7% with a $25 maximum, while Venmo and PayPal charge 1.75%... with Zelle depending on your bank' (42), the 36-word calculator sentence in the intro, and 'Walk away from a switch if you send money mostly inside Messages...' (34). 11 sentences are 34+ words. Note also the PayPal $58.30 figure is 2.90% x $2,000 + $0.30, which is correct, but the sentence reads as unparseable ('$6.00 and $6.10 on $200 and $60.00 and $58.30 on $2,000').",
+   "fix": "Split into: 'Venmo charges 3.00% to send by credit card, or $6.00 on $200 and $60.00 on $2,000. PayPal charges 2.90% plus $0.30, or $6.10 and $58.30. Apple Cash adds money from debit cards and certain prepaid cards.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "The service is provided by Green Dot Bank, Member FDIC, and requires you to be 18",
+   "problem": "Acronym 'FDIC' (and 'ATMs' in the Cash App section) used without a first-use definition; GATE requires every acronym defined on first use.",
+   "fix": "'Member FDIC (Federal Deposit Insurance Corporation)' or drop 'Member FDIC'; write 'automated teller machines (ATMs)' on first use.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "No monthly fee ('No hidden or monthly fees ever' on its homepage); fees on individual transfers not listed on the pages checked (Quote-based; no public price)",
+   "problem": "Cash App is not a quote-based vendor; the instant-transfer fee exists but was not readable (cash.app help page returned a shell). The cell and the Cash App section ('Cash App's own fee schedule is the number to check before you rely on it') send the reader elsewhere. Page rule 4 allows 'Quote-based; no public price' for an unconfirmed price, so this is advisory, but the Cash App comparison column in the scenario table is absent and the model is thinner for it.",
+   "fix": "Prefer swapping Cash App for a readable alternative in the same category (e.g. Chime is already present; choose another from the sources fetched) or word the cell 'Transfer fees not published on the pages checked'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Apple Cash Family accounts capped at $2,000 per rolling 7 days",
+   "problem": "support.apple.com/en-us/109305 says 'Within a 7-day period, you can send or receive a maximum of $2,000' for Family members; 'rolling' is not on the page. Apple also lists $4,000 per 7 days transferred out to a bank for Family members.",
+   "fix": "'capped at $2,000 per 7-day period to send or receive'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Apple Cash is fine for friends in Messages, but a 1.7% instant fee adds up fast on larger cash-outs. If you move big amounts often, a bank-to-bank transfer is the better tool.",
+   "problem": "Publisher's Take (src/data/reviewer-notes.ts) overstates: the Instant Transfer fee is capped at $25 and the standard bank transfer is free per Apple, so 'adds up fast' misleads; 'the better tool' reads as a recommendation.",
+   "fix": "'Apple Cash is easy for friends in Messages, and the standard bank transfer costs $0. The 1.7% Instant Transfer fee tops out at $25, so it matters mainly if you cash out often and need the money now.' (both sentences 10-22 words).",
+   "hard_blocker": false
+  }
+ ]
+}

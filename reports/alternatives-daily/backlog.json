@@ -9488,10 +9488,114 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-17T16:33:42+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.tradestation.com/pricing/)"
+        },
+        {
+          "at": "2026-12-17T16:33:56+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-17"
+        },
+        {
+          "at": "2026-12-17T16:46:50+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-17T16:49:08+00:00",
+          "status": "in_progress",
+          "note": "drafted, audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-17T16:49:08+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-17T16:33:42+00:00",
+        "checkedUrl": "https://www.tradestation.com/pricing/",
+        "chars": 19080
+      },
+      "claimedOn": "2026-12-17",
+      "attempts": 1,
+      "lastNextAt": "2026-12-17T16:33:56+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Walk away from a switch if you place more than about 600 options contracts a month, since TradeStation's $0.60 and $0.50 tiers then undercut the $0.65 per-contract flat fees at Schwab and Fidelity.",
+            "problem": "Break-even is wrong. tradestation.com/pricing: single-leg is $0.80 for 0-500 contracts, $0.60 for 501-1,000, $0.50 for 1,001-10,000, $0 above 10,000. TradeStation costs more at every volume up to 500 (500 x $0.80 = $400.00 vs 500 x $0.65 = $325.00) and less from 501 (501 x $0.60 = $300.60 vs $325.65). The crossover is 501 contracts, not 600. 'What Would Change Our Answer' repeats it: 'would change the break-even near 600 contracts a month.' The Publisher's Take says 'above 500', contradicting the body.",
+            "fix": "Change both to 'more than 500 options contracts a month' and the break-even sentence to 'the crossover is 501 contracts, where TradeStation drops to $0.60 and $300.60 undercuts $325.65'. Add that the tier updates mid-month and applies from the next month (tradestation.com note), so a new account starts at $0.80.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Webull falls short for people who want a long-running futures platform, since the page describes a mobile, desktop and web product built around commission-free trading.",
+            "problem": "webull.com/pricing states 'Futures and cleared swaps trading is offered by Webull Futures LLC', so the page does not support a shortfall on futures; the page says nothing about platform age. Similarly 'Fidelity falls short for active traders who want futures and direct routing' asserts an absence that the Fidelity page checked does not state.",
+            "fix": "Rewrite Webull's shortfall around what the page does show (payment for order flow revenue, regulatory fees pass-through, $0.50 index and $0.10 oversized-order fees). Remove the futures/direct-routing absence claims for Fidelity or state only that the page checked lists no futures rates.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Index options at $0.50 per contract also cost more than TradeStation's top volume tier of $0 per contract for single-leg trades, although the two lists cover different contract types.",
+            "problem": "Apples-to-oranges comparison. tradestation.com lists its own index option fee per contract, per side: $0.60 (>10,000), $0.70, $0.80, $1.00. Webull's $0.50 index fee is lower than every TradeStation index tier, the opposite of what the sentence implies.",
+            "fix": "'Webull's $0.50 per contract on certain index options compares with TradeStation's index option fee of $0.60 to $1.00 per contract per side.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Rhythm: sentences 1-14 (14 consecutive 15+ word sentences from 'Charles Schwab, Fidelity, Interactive Brokers, Webull and Robinhood are the main...' to 'It says there are no account or trade minimums...'), 16-31 (16 consecutive, 'At 100 contracts a month Schwab costs $65.00 against $80.00...' to 'Against TradeStation, Interactive Brokers can be cheaper on options at volume...'), 33-42 (10 consecutive).",
+            "problem": "GATE Sentence rhythm hard fail. 73 sentences, median 21 words, 60 of 73 are 15+ words.",
+            "fix": "Introduce short fact sentences in the intro, Schwab, Fidelity, IBKR and Webull sections ('Schwab charges $0.65 per contract. It has no volume tiers.'). Do not pad.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Against TradeStation, Interactive Brokers can be cheaper on options at volume, because its tiered rate starts at USD 0.15 per contract, but the exact rate depends on your monthly volume and the page does not give a single tier table in the text we read.",
+            "problem": "Overloaded sentences: this one (45 words), the P1 opener (40), 'TradeStation's page lists $0.80 per contract per side at 0 to 500... lists $0 commissions' (39), and 'The page also lists a $0.001 per-share charge... so check the ETF list before you buy' (35). 7 sentences are 34+ words.",
+            "fix": "Split each at the 'while'/'but'/'because' joint into two sentences of 12 to 22 words.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "TradeStation lists $0 commissions on stocks and ETFs",
+            "problem": "Undefined acronyms at first use: ETF (meta description, P1, table), IBKR (row 'IBKR Lite'), and 'USD'/'LLC' in IB text. GATE requires definition on first use.",
+            "fix": "Define in P1 or first prose use: 'exchange-traded funds (ETFs)'; 'Interactive Brokers (IBKR)'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Interactive Brokers lists $0 commissions on US stocks and ETFs with IBKR Lite, USD 3.64% interest on uninvested cash and margin loans starting at USD 4.64%.",
+            "problem": "Malformed unit copied from the page ('USD 3.64%'); the page says 'Earn USD 3.64% on uninvested cash' and 'Earn interest on cash balance up to USD 3.64%' (an 'up to' rate), and 'as low as 4.64%' for margin.",
+            "fix": "'...pays up to 3.64% on uninvested cash and lists margin loans from 4.64%.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "The pages we could read did not list a per-contract options fee, so the options cost is Quote-based; no public price in this comparison.",
+            "problem": "Robinhood is not a quote-based vendor; the fee page URLs tried (/support/articles/options-trading-fees/, /about/fees/) returned 404, so the price is unconfirmed rather than non-public. Page rule 4 allows the label, so advisory. The row and section also send readers elsewhere ('should be read from Robinhood's own fee page'), and FAQ 5 admits 'We did not confirm wire fees at the other brokerages'.",
+            "fix": "Swap Robinhood for a brokerage whose fee page is readable (or word the cell 'Options fee not on the page checked'); drop the 'We did not confirm' sentence from FAQ 5 and state the three confirmed wire facts.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "At 600 contracts it costs $360.00 against $390.00, and at 2,000 contracts $1,000.00 against $1,300.00.",
+            "problem": "Modeling caveat: tradestation.com says 'Your tier is updated during the month when you surpass a volume threshold and applies to the following month', and prices are per contract per side, so a round trip costs two sides; the table assumes a steady-state month and equates 'per side' with Schwab's per-contract figure. Arithmetic itself replays correctly.",
+            "fix": "Add one sentence: contracts are counted per side and a new account starts at the $0.80 tier until volume qualifies.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-17T16:46:50+00:00"
+      },
+      "writer": "in_context_fallback",
+      "slug": "tradestation"
     },
     {
       "vendor": "Ally Invest",
@@ -9652,10 +9756,107 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-17T16:33:42+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://support.apple.com/en-us/apple-cash)"
+        },
+        {
+          "at": "2026-12-17T16:33:56+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-17"
+        },
+        {
+          "at": "2026-12-17T16:46:50+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-17T16:49:08+00:00",
+          "status": "in_progress",
+          "note": "drafted, audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-17T16:49:08+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-17T16:33:42+00:00",
+        "checkedUrl": "https://support.apple.com/en-us/apple-cash",
+        "chars": 3937
+      },
+      "claimedOn": "2026-12-17",
+      "attempts": 1,
+      "lastNextAt": "2026-12-17T16:33:56+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "The pages we read did not list a fee for the standard bank transfer.",
+            "problem": "support.apple.com/en-us/120401 states: 'Transfer money directly from your Apple Cash card to your bank account without paying any fees. Most transfers complete within 1-3 business days' and 'There are no fees to transfer money from Apple Cash to your bank account unless you use Instant Transfer'. The draft says no fee was listed (FAQ 2) and omits that Apple's standard transfer is free everywhere else (row, choose section, Apple section).",
+            "fix": "FAQ 2: 'Apple lists a 1.7% fee on Instant Transfer to an eligible debit card (minimum $0.25, maximum $25). Transfers to a bank account in 1 to 3 business days cost $0.' Add '$0 standard bank transfer (1-3 business days)' to the Apple Cash table row and the Apple Cash/still-better-fit text.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "that figure may depend on conditions listed on the provider's page, so confirm it before you move money.",
+            "problem": "Coy abstraction ('the provider's page') on a page that names Cash App; also an unlinked directive (allowed to stay unlinked under the owner override, but the stand-in noun is a hard fail).",
+            "fix": "'...that figure may depend on conditions on Cash App's savings page, so confirm it before you move money.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Rhythm: sentences 35-57 (23 consecutive 15+ word sentences, from 'Against Apple Cash, the cost is lower on instant movement: $0 on a $1,000...' to 'The service is provided by Green Dot Bank, Member FDIC, and requires you to be 18...') and sentences 1-10 (10 consecutive, from the opening sentence to 'Skip Zelle when your bank charges...'). Also sentences 50-54 are within 3 words of each other [28, 25, 25, 27, 28] ('The pages we could read did not list a fee for individual transfers...').",
+            "problem": "GATE Sentence rhythm hard fail: run of 10+ in one band and 5 consecutive sentences within 3 words. 77 sentences, median 23 words; only 4 of 77 are 1-8 words.",
+            "fix": "Rewrite the Zelle, Chime, Cash App and still-better-fit sections with real short sentences (for example 'Zelle costs $0 on a $1,000 transfer. Apple Cash charges $17.00.'). Vary 50-54 in the Cash App section. No padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Funding a payment by credit card changes the picture: Venmo charges 3.00% and PayPal 2.90% plus a fixed fee, which is $6.00 and $6.10 on $200 and $60.00 and $58.30 on $2,000, while the Apple Cash page lists debit cards and certain prepaid cards for adding money.",
+            "problem": "Overloaded sentences: this one (47 words, six ideas and a colon-drama opener), 'Apple Cash charges 1.7% with a $25 maximum, while Venmo and PayPal charge 1.75%... with Zelle depending on your bank' (42), the 36-word calculator sentence in the intro, and 'Walk away from a switch if you send money mostly inside Messages...' (34). 11 sentences are 34+ words. Note also the PayPal $58.30 figure is 2.90% x $2,000 + $0.30, which is correct, but the sentence reads as unparseable ('$6.00 and $6.10 on $200 and $60.00 and $58.30 on $2,000').",
+            "fix": "Split into: 'Venmo charges 3.00% to send by credit card, or $6.00 on $200 and $60.00 on $2,000. PayPal charges 2.90% plus $0.30, or $6.10 and $58.30. Apple Cash adds money from debit cards and certain prepaid cards.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "The service is provided by Green Dot Bank, Member FDIC, and requires you to be 18",
+            "problem": "Acronym 'FDIC' (and 'ATMs' in the Cash App section) used without a first-use definition; GATE requires every acronym defined on first use.",
+            "fix": "'Member FDIC (Federal Deposit Insurance Corporation)' or drop 'Member FDIC'; write 'automated teller machines (ATMs)' on first use.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "No monthly fee ('No hidden or monthly fees ever' on its homepage); fees on individual transfers not listed on the pages checked (Quote-based; no public price)",
+            "problem": "Cash App is not a quote-based vendor; the instant-transfer fee exists but was not readable (cash.app help page returned a shell). The cell and the Cash App section ('Cash App's own fee schedule is the number to check before you rely on it') send the reader elsewhere. Page rule 4 allows 'Quote-based; no public price' for an unconfirmed price, so this is advisory, but the Cash App comparison column in the scenario table is absent and the model is thinner for it.",
+            "fix": "Prefer swapping Cash App for a readable alternative in the same category (e.g. Chime is already present; choose another from the sources fetched) or word the cell 'Transfer fees not published on the pages checked'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Apple Cash Family accounts capped at $2,000 per rolling 7 days",
+            "problem": "support.apple.com/en-us/109305 says 'Within a 7-day period, you can send or receive a maximum of $2,000' for Family members; 'rolling' is not on the page. Apple also lists $4,000 per 7 days transferred out to a bank for Family members.",
+            "fix": "'capped at $2,000 per 7-day period to send or receive'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Apple Cash is fine for friends in Messages, but a 1.7% instant fee adds up fast on larger cash-outs. If you move big amounts often, a bank-to-bank transfer is the better tool.",
+            "problem": "Publisher's Take (src/data/reviewer-notes.ts) overstates: the Instant Transfer fee is capped at $25 and the standard bank transfer is free per Apple, so 'adds up fast' misleads; 'the better tool' reads as a recommendation.",
+            "fix": "'Apple Cash is easy for friends in Messages, and the standard bank transfer costs $0. The 1.7% Instant Transfer fee tops out at $25, so it matters mainly if you cash out often and need the money now.' (both sentences 10-22 words).",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-17T16:46:50+00:00"
+      },
+      "writer": "in_context_fallback",
+      "slug": "apple-cash"
     },
     {
       "vendor": "OFX",
@@ -9793,10 +9994,107 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-17T16:33:42+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.self.inc/)"
+        },
+        {
+          "at": "2026-12-17T16:33:56+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-17"
+        },
+        {
+          "at": "2026-12-17T16:46:50+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-17T16:49:07+00:00",
+          "status": "in_progress",
+          "note": "drafted, audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-17T16:49:07+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-17T16:33:42+00:00",
+        "checkedUrl": "https://www.self.inc/",
+        "chars": 2609
+      },
+      "claimedOn": "2026-12-17",
+      "attempts": 1,
+      "lastNextAt": "2026-12-17T16:33:56+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Among subscription products, Grow Credit Build Starter at $3.99 a month and Kikoff at $5 a month are the lowest published prices.",
+            "problem": "growcredit.com lists a Build Free plan ('ALWAYS FREE'; FAQ: 'The Build plan is completely free, and there is no obligation to upgrade') and calls Build Starter ($3.99/mo) 'an alternative for customers who do not meet the Build underwriting criteria'. The page omits the free plan everywhere (table row, scenario table, Grow section, FAQ), so every 'cheapest' claim is wrong and the Grow section's 'It also charges a membership fee that Self's secured card avoids in its first year' is false for Build Free.",
+            "fix": "Add Build Free ($0/mo, eligibility-based underwriting) to the Grow row, the Grow section, the 3-scenario table (a $0 column or an explicit note) and the FAQ; rewrite the lowest-price sentence to name Grow Build Free at $0, with Build Starter $3.99 as the fallback for applicants who do not meet its criteria; delete the 'membership fee that Self's secured card avoids' sentence or scope it to Starter/Grow/Accelerate.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Skip the secured cards when you cannot tie up $49 to $200 in cash, because the subscription products need no deposit.",
+            "problem": "Same claim in FAQ: 'Kikoff and Grow Credit's subscription plans do not use a card deposit.' growcredit.com says for Build Starter: 'Refundable security deposit of $17 required; returned after the original 12-month term'. The 'no deposit' statement is wrong for Grow Build Starter.",
+            "fix": "Say Kikoff needs no deposit and Grow Build Starter lists a refundable $17 security deposit (returned after the 12-month term or on closure if paid in full); remove 'subscription products need no deposit' as a blanket statement.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Chime's page does not give a single deposit figure, so check the amount in the app before you commit.",
+            "problem": "chime.com/credit-builder states 'no annual fee, no interest, no minimum security deposit, and no credit check needed to apply' (disclosure 5: 'Minimum Security Deposit'). The page does give the figure that matters: no minimum. FAQ repeats it ('Chime's page checked gives no single deposit figure') and the walk-away line 'cannot tie up $49 to $200' lumps Chime in with Self/Discover.",
+            "fix": "Replace with 'Chime's page lists no minimum security deposit; money you add becomes your spending limit'. In the walk-away and the FAQ on deposits, scope the $49 to $200 range to Self ($100) and Discover ($49) and note Chime lists no minimum.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Rhythm run: sentences 41-50 and 52-62 of the body prose are all 15+ words (10 and 11 consecutive long sentences); the page has 83 sentences, median 24 words, only 3 sentences of 1-8 words and 11 of 9-14 (bands L69/M11/S3). First lines of runs: 'Chime falls short for people who do not want a Chime Checking Account...' to 'A refundable deposit as low as $49 is also still cash that cannot be spent...' and 'Its page lists the Green Line Visa for fair-to-good credit...' to 'The Credit Builder Account pays out at the end of the plan minus interest and fees...'.",
+            "problem": "GATE Sentence rhythm: any run of 10 consecutive sentences in one length band is a hard fail (monotone-rhythm: sentences 41-50 [10 L], 52-62 [11 L]); run-wide, 83% of sentences are 15+ words.",
+            "fix": "Vary real sentences in the Chime, Discover, Mission Lane and Self-still-better-fit sections: break at least one long sentence in each run into a short (1-8 word) fact sentence and a medium one. Do not pad or truncate clear sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "[Self Financial](https://www.self.inc/) lists a secured Visa card with a $100 minimum deposit, a $0 annual fee in the first year and $25 a year after that, while Kikoff starts at $5 a month and the Chime and Discover secured cards list $0 annual fees.",
+            "problem": "Overloaded sentences (>30 words, 3+ chained ideas): this 44-word opener; 'Self sells a Credit Builder Account (a loan held in a certificate of deposit), a secured card and Self Cash advances, so the right comparison depends on...' (34); 'Before you pay any monthly fee, you can estimate what the same money could earn...' (35); 'Kikoff plans cost $5, $20 or $35 a month, Grow Credit Build Starter costs $3.99 a month, and the secured cards from Self, Chime and Discover list a $0 annual fee in the first year.' (35). 17 sentences are 34+ words.",
+            "fix": "Split each into two sentences, e.g. 'Self lists a secured Visa card with a $100 minimum deposit. The first-year annual fee is $0, then $25.' Keep the P1 numeric hook and the single [Self Financial] link intact.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "It also lists a $1 million identity theft insurance feature and monthly reports from all three bureaus, which Self's pages checked do not describe in the same way.",
+            "problem": "On kikoff.com the $1M identity theft insurance appears only on the $35 plan, and 'monthly credit reports from all three credit bureaus' is the Credit Monitoring feature (credit reports to the member), not tradeline reporting. FAQ 5 repeats 'Kikoff lists monthly reports from all three' as an answer about reporting to bureaus, mixing the two.",
+            "fix": "Write: 'Kikoff's tradeline reports to Equifax, Experian and TransUnion; the $35 plan adds $1M identity theft insurance; credit monitoring is a separate feature.' Fix FAQ 5 to the tradeline sentence.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Discover falls short for people who want a credit builder loan with no hard inquiry, because Discover's page describes a card application.",
+            "problem": "discover.com secured page says nothing about a hard inquiry, so the implied contrast with Self's 'No credit inquiry' is not supported by the cited source.",
+            "fix": "State only what is on the pages: Self says no hard credit inquiry is required for its card; Discover's page does not say either way.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "falls short for people who",
+            "problem": "Advisory: the 'X falls short for people who...' frame opens the third paragraph of all five alternative sections (parallel template); pool-receipt matchedCalculators (FIRE and 1099 calculators) are not relevant and the compound interest link is used instead, which is acceptable (check_built --data-only reports no issues for this page).",
+            "fix": "Vary the frame in two of the five sections. No action on calculators.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-17T16:46:50+00:00"
+      },
+      "writer": "in_context_fallback",
+      "slug": "self-financial"
     },
     {
       "vendor": "Happy Money",

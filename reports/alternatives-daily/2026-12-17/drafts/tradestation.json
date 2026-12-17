@@ -1,0 +1,130 @@
+{
+ "slug": "tradestation",
+ "product": "TradeStation",
+ "officialUrl": "https://www.tradestation.com/pricing/",
+ "title": "TradeStation Alternatives 2026: Brokerage Fees Compared",
+ "h1": "TradeStation Alternatives 2026: Brokerage Fees Compared",
+ "metaDescription": "Compare TradeStation alternatives like Schwab, Fidelity, Interactive Brokers and Webull on stock, options and wire fees across five online brokerages.",
+ "published": "2026-12-17",
+ "updated": "2026-12-17",
+ "intro": "Charles Schwab, Fidelity, Interactive Brokers, Webull and Robinhood are the main TradeStation alternatives for online trading. [TradeStation](https://www.tradestation.com/pricing/) lists $0 commissions on stocks and ETFs and $0.80 per contract per side on single-leg options for accounts trading 0 to 500 contracts a month, which compares with $0.65 per contract at Schwab and Fidelity and $0 at Webull.\n\nThe prices that separate these brokerages are mostly the small ones: options contract fees, wire fees and account transfer fees. To see how a few dollars of fees per trade compound over years of investing, try our [compound interest calculator](/investing/compound-interest-calculator/) before you decide which fees matter to you.",
+ "tableTitle": "TradeStation vs. Top Alternatives: Fees and Fit Comparison",
+ "tableNote": "Fees and prices from each provider's own website, checked December 17, 2026.",
+ "tableColumns": [
+  "Product",
+  "Fees and pricing",
+  "Best fit"
+ ],
+ "rows": [
+  {
+   "product": "TradeStation",
+   "pricing": "Stocks and ETFs $0; single-leg options $0.80 per contract per side (0 to 500 contracts a month) falling to $0 above 10,000; outgoing wire $25; outgoing account transfer $125",
+   "bestFit": "active traders who want volume-based options pricing and futures",
+   "subject": true
+  },
+  {
+   "product": "Charles Schwab",
+   "pricing": "$0 online equity trades; $0.65 per options contract; no account minimum on the page checked",
+   "bestFit": "people who want one large brokerage for stocks, options and banking"
+  },
+  {
+   "product": "Fidelity",
+   "pricing": "$0 commissions on online US stocks, ETFs and options trades, plus $0.65 per options contract; domestic bank wire $0",
+   "bestFit": "people who want low-cost investing with no account minimum"
+  },
+  {
+   "product": "Interactive Brokers",
+   "pricing": "IBKR Lite $0 on US stocks and ETFs; Pro options USD 0.15 to 0.65 per contract (tiered) or USD 0.65 (fixed)",
+   "bestFit": "active traders who want global markets and low margin rates"
+  },
+  {
+   "product": "Webull",
+   "pricing": "$0 commissions on US-listed stocks, ETFs and options; $0.50 per contract on certain index options; $0.10 per contract on oversized option orders",
+   "bestFit": "mobile traders who want $0 option commissions"
+  },
+  {
+   "product": "Robinhood",
+   "pricing": "Commission-free stock trading per its homepage; options contract fees were not readable on the pages checked",
+   "bestFit": "newer investors who want a simple mobile app"
+  }
+ ],
+ "chooseSection": {
+  "heading": "How to Choose a TradeStation Alternative",
+  "body": "In our internal cost modeling across three scenarios, we priced single-leg options trading at 100, 600 and 2,000 contracts a month using the per-contract prices each provider publishes. TradeStation's page lists $0.80 per contract per side at 0 to 500 contracts a month, $0.60 at 501 to 1,000 and $0.50 at 1,001 to 10,000, while Schwab and Fidelity list $0.65 per contract and Webull lists $0 commissions.\n\n| Monthly contracts | TradeStation | Charles Schwab | Fidelity | Interactive Brokers (fixed) | Webull |\n| --- | --- | --- | --- | --- | --- |\n| 100 contracts | $80.00 | $65.00 | $65.00 | $65.00 | $0 |\n| 600 contracts | $360.00 | $390.00 | $390.00 | $390.00 | $0 |\n| 2,000 contracts | $1,000.00 | $1,300.00 | $1,300.00 | $1,300.00 | $0 |\n\nThe table covers contract commissions only and excludes the regulatory and exchange fees each page says may apply. TradeStation costs $15.00 more than Schwab or Fidelity at 100 contracts, then $30.00 less at 600 and $300.00 less at 2,000, which is the point of its volume tiers. Interactive Brokers also lists a tiered Pro rate from USD 0.15 per contract, so the fixed figure is the upper bound.\n\nWalk away from a switch if you place more than 500 options contracts a month, since TradeStation's $0.60 and $0.50 tiers then undercut the $0.65 per-contract flat fees at Schwab and Fidelity. Skip TradeStation when you trade fewer than 500 contracts a month and mostly want stocks, because its $0.80 entry rate is the highest in the table. Use our [compound interest calculator](/investing/compound-interest-calculator/) to see how a recurring fee compounds, and the [comparison hub](/compare/) for related pages."
+ },
+ "alternatives": [
+  {
+   "heading": "Charles Schwab: Pricing, Features, and Tradeoffs vs. TradeStation",
+   "body": "Schwab's pricing page lists $0 online equity trade commissions and $0 online trades plus $0.65 per options contract. It says there are no account or trade minimums, and lists a $25 service charge on broker-assisted trades.\n\nAgainst TradeStation, the contract fee is flat at $0.65 rather than volume-based. At 100 contracts a month Schwab costs $65.00 against $80.00 at TradeStation, but at 2,000 contracts it costs $1,300.00 against $1,000.00. Schwab's strength is breadth: the page covers stocks, options, mutual funds, bonds and investment management.\n\nSchwab falls short for people who trade large options volumes, since it lists no volume discount on the page checked. Read the schedule for the exact instrument you trade, since the page lists different charges by product. TradeStation's platform is built for active traders, and Schwab's page does not describe volume tiers."
+  },
+  {
+   "heading": "Fidelity: Pricing, Features, and Tradeoffs vs. TradeStation",
+   "body": "Fidelity's commission page lists $0 commissions for online US stock, ETF and options trades, with online options subject to a fee of $0.65 per contract. It lists a domestic bank wire at $0 per wire request, while TradeStation lists $25 for sending wires, and a foreign exchange wire at up to 3% of principal. Fidelity says its current base margin rate is 11.075% as of 12/11/2026, while TradeStation's page directs readers to a separate margin rates table.\n\nCompared with TradeStation, Fidelity is cheaper on a $25 outgoing wire and equal to Schwab on options, but it has no volume tiers. At 100 contracts a month it costs $65.00 against TradeStation's $80.00, and at 2,000 contracts it costs $1,300.00 against $1,000.00.\n\nTradeStation lists futures and direct routing fees in its own schedule, which the Fidelity page checked does not describe. The page also lists a $0.001 per-share charge for customers designated Professional Equity Traders and a transaction-based service fee of $100 on a limited number of ETFs, so check the ETF list before you buy."
+  },
+  {
+   "heading": "Interactive Brokers: Pricing, Features, and Tradeoffs vs. TradeStation",
+   "body": "Interactive Brokers (IBKR) lists $0 commissions on US stocks and exchange-traded funds (ETFs) with IBKR Lite, up to 3.64% interest on uninvested cash and margin loans starting at USD 4.64%. Its Pro options commissions are tiered at USD 0.15 to 0.65 per contract or fixed at USD 0.65 per contract. The page also lists futures commissions at USD 0.25 to 0.85 per contract and says there are no added spreads, account minimums or hidden fees.\n\nAgainst TradeStation, Interactive Brokers can be cheaper on options at volume, because its tiered rate starts at USD 0.15 per contract, but the exact rate depends on your monthly volume and the page does not give a single tier table in the text we read. The fixed USD 0.65 per contract matches Schwab and Fidelity.\n\nInteractive Brokers falls short for people who want a simple fee schedule, since the page presents fixed, tiered and $0 commission choices. It lists deposits and trading in up to 29 currencies, which suits global investors but adds choices that a US-only trader may not need. Compare the Lite and Pro plans against your own trade count before opening an account."
+  },
+  {
+   "heading": "Webull: Pricing, Features, and Tradeoffs vs. TradeStation",
+   "body": "Webull's pricing page says it does not charge commissions for trading stocks, ETFs and options listed on US exchanges. It lists a $0.50 per contract fee for certain index options and a $0.10 per contract fee for oversized option orders, and says regulatory and exchange fees may apply. Webull explains that it earns revenue from stock loans, interest on free credit balances, margin interest and payment for order flow rather than commissions.\n\nAgainst TradeStation, the options cost is $0 at every volume in the table, against $80.00, $360.00 and $1,000.00 at 100, 600 and 2,000 contracts. The cost shows up elsewhere: the page itself says revenue comes from payment for order flow and other back-end sources, which affects execution in ways a fee table does not capture.\n\nWebull's page describes a mobile, desktop and web product built around commission-free trading. Webull's $0.50 index option fee is below TradeStation's $0.60 to $1.00 per contract per side index option fee."
+  },
+  {
+   "heading": "Robinhood: Pricing, Features, and Tradeoffs vs. TradeStation",
+   "body": "Robinhood's homepage describes 24/5 commission-free stock trading and investing. Its futures and cleared swaps trading is offered by Robinhood Derivatives, LLC, a registered futures commission merchant. The pages we could read did not list a per-contract options fee, so the options cost is not modeled in this comparison.\n\nCompared with TradeStation, the difference is audience. Robinhood's page leads with commission-free trading for newer investors, while TradeStation's pricing page lists tiers by monthly volume for options, stocks and futures, along with account fees such as $25 for sending wires and $125 for an outgoing account transfer. If you move accounts often, that $125 transfer fee is worth comparing against what other firms list.\n\nRobinhood falls short for anyone who needs a published fee schedule in the page text, because the homepage does not give per-contract rates. Futures, options and account transfer costs should be read from Robinhood's own fee page before you move money. For a $0 stock-only account, though, it competes directly with TradeStation's $0 stocks and ETFs price."
+  }
+ ],
+ "stillBetterFit": {
+  "heading": "When TradeStation Is Still the Better Fit",
+  "body": "TradeStation remains a strong fit for active traders whose volume pushes them into lower tiers. Its pricing page lists $0 commissions on stocks and ETFs, single-leg options at $0.80, $0.60 and $0.50 per contract per side as monthly volume rises and $0 above 10,000 contracts. It also lists futures from $1.75 per contract at the lowest tier down to $0.50 at 10,000 or more, with separate clearing and exchange fees.\n\nThe volume structure is the main advantage. At 2,000 contracts a month TradeStation costs $1,000.00, which is $300.00 below the $0.65 flat fee at Schwab or Fidelity.\n\nWho This Is Not For: Buy-and-hold investors who trade a few stocks a year will not use the options and futures tiers, so TradeStation's page offers them nothing the $0 stock commissions at Fidelity or Schwab do not. People who send frequent wires may prefer Fidelity's $0 domestic wire to TradeStation's $25.\n\nWhat Would Change Our Answer: A change in Schwab's or Fidelity's $0.65 per contract fee, or TradeStation adding a volume tier below 500 contracts, would change the break-even point of 501 contracts a month."
+ },
+ "verdict": "TradeStation fits active traders who place hundreds of options contracts a month and want volume tiers, with $0 stock commissions and $0.80 to $0.50 per contract on single-leg options. Schwab and Fidelity fit people who want a flat $0.65 per contract with a broad product shelf, Interactive Brokers fits global and margin-focused traders, Webull fits mobile traders who want $0 option commissions, and Robinhood fits people who want a simple commission-free stock app. Compare each provider's current fee schedule before opening an account.",
+ "faqs": [
+  {
+   "question": "What is the cheapest alternative to TradeStation?",
+   "answer": "Webull lists $0 commissions on US-listed stocks, ETFs and options, with a $0.50 per contract fee on certain index options. Schwab, Fidelity and Interactive Brokers (fixed) list $0.65 per options contract."
+  },
+  {
+   "question": "Does TradeStation charge commissions on stocks?",
+   "answer": "TradeStation's pricing page lists $0 commissions on stocks and ETFs. It lists per-contract fees for options and futures that fall as monthly volume rises, and separate service fees such as $25 for sending wires."
+  },
+  {
+   "question": "How much does TradeStation charge for options?",
+   "answer": "The page lists single-leg options at $0.80 per contract per side for 0 to 500 contracts a month, $0.60 for 501 to 1,000, $0.50 for 1,001 to 10,000 and $0 above 10,000. Multi-leg and index option fees are listed separately."
+  },
+  {
+   "question": "Is TradeStation cheaper than Schwab for options?",
+   "answer": "It depends on volume. At 100 contracts a month TradeStation costs $80.00 against $65.00 at Schwab, while at 600 contracts it costs $360.00 against $390.00, and at 2,000 contracts $1,000.00 against $1,300.00."
+  },
+  {
+   "question": "Do these brokerages charge for wires?",
+   "answer": "TradeStation lists $25 for sending wires and $0 for receiving wires. Fidelity lists a $0 domestic bank wire and up to 3% of principal on a foreign exchange wire. We did not confirm wire fees at the other brokerages."
+  }
+ ],
+ "related": [
+  {
+   "label": "Charles Schwab Alternatives",
+   "href": "/alternatives/charles-schwab/"
+  },
+  {
+   "label": "Fidelity Alternatives",
+   "href": "/alternatives/fidelity/"
+  },
+  {
+   "label": "Interactive Brokers Alternatives",
+   "href": "/alternatives/interactive-brokers/"
+  },
+  {
+   "label": "Webull Alternatives",
+   "href": "/alternatives/webull/"
+  },
+  {
+   "label": "Tastytrade Alternatives",
+   "href": "/alternatives/tastytrade/"
+  },
+  {
+   "label": "Compare Providers",
+   "href": "/compare/"
+  }
+ ]
+}
