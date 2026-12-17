@@ -79,13 +79,17 @@ if enforce_fg and tool == "Bash" and bg is True:
     sys.exit(2)
 if enforce_fg and tool == "Bash" and (
     re.search(r"content_gen\.py\s+(?:write|section|fix)\b[^\n;|&]*&\s*(?:\n|$|wait\b)", cmd)
-    or re.search(r"\b(?:while|until|for)\b[\s\S]*\bsleep\s+\d+[\s\S]*(?:drafts/|content_gen|\.meta\.json)", cmd)
+    or (
+        re.search(r"\b(?:while|until|for)\b[\s\S]*\bsleep\s+\d+", cmd)
+        and re.search(r"(?:drafts/|content_gen|\.meta\.json|tasks/[A-Za-z0-9_.-]+\.output|audit\.json|\bpgrep\b)", cmd)
+    )
+    or re.search(r"^\s*sleep\s+\d+\s*(?:;|&&)[\s\S]*\btasks/[A-Za-z0-9_.-]+\.output\b", cmd)
 ):
     sys.stderr.write(
-        "BLOCKED by .claude/tools/no-background-agents.sh: do NOT background `content_gen.py` with "
-        "`&` or spin `sleep` polling loops on `drafts/`. Instead run `python3 scripts/lib/content_gen.py "
-        "write-batch --prompts-dir <PROMPTS_DIR> --out-dir <DRAFTS_DIR> ... --max-parallel 4` (or `--jobs <JSON>`) "
-        "in ONE foreground Bash call with timeout: 600000.\n")
+        "BLOCKED by .claude/tools/no-background-agents.sh: do NOT background commands or spin "
+        "`sleep` polling loops on `drafts/`, `tasks/*.output`, `audit.json`, or `pgrep`. "
+        "Run subagents with `run_in_background: false`, use `python3 scripts/lib/content_gen.py write-batch` "
+        "for parallel drafts, and run long scripts directly in the FOREGROUND with timeout: 600000.\n")
     sys.exit(2)
 LONG = re.compile(
     r"\b(?:pip3?|uv)\s+(?:install|sync)\b|\bpython3?\s+-m\s+(?:pip|venv)\b|"
@@ -94,13 +98,13 @@ LONG = re.compile(
     r"content-review-policy\.py\s+(?:reserve|record|repair-pending|recover-continuation)|"
     r"content-review-durable\.py|review-archive\.py|"
     r"mindmap-gates\.py\s+(?:seal-draft|validate-chart|rebind-mechanical|audit-analysis)|"
-    r"\b(?:npm|pnpm|yarn)\s+(?:ci|install)\b|content_gen\.py|/gen(_all)?\.sh|\bgen\.sh\b|"
+    r"\b(?:npm|pnpm|yarn)\s+(?:ci|install)\b|content_gen\.py|/gen(_all)?\.sh|\bgen\.sh\b|generate_all\.sh|"
     r"humanize_intro\.py|npm run build|next build|astro build|npx tsc|"
-    r"deploy-run-to-main\.sh push|land-run\.sh\s+(?:land|push|verify)|"
+    r"deploy-run-to-main\.sh\s+(?:push|verify|mark)|land-run\.sh\s+(?:land|push|verify)|"
     r"gsc_url_inspection\.py|routine-fast-exit\.py|verify-live-urls\.py|deployment-evidence\.py|"
     r"sales_failover\.(?:completion|primary_fast_exit|primary_upsells)|"
     r"autocomplete\.py|check_depth\.mjs|validate_pages\.py|"
-    r"scripts/(?:trend_pass|ga4_top_pages|keyword_gap|question_gap|ai_citations|search_gap|indexing_issues|ga4|gsc)/[A-Za-z0-9_.-]+\.py|"
+    r"scripts/(?:trend_pass|ga4_top_pages|keyword_gap|question_gap|ai_citations|search_gap|indexing_issues|ga4|gsc|page12|rank_drop|alternatives_daily|hype_radar|competitor_monitor|vendor_roundup|vertical_roundup|paid_placements)/[A-Za-z0-9_.-]+\.py|"
     r"job_worker\.py\s+end-run|\bsleep\s+(1[2-9]\d|[2-9]\d\d|\d{4,})"
 )
 if enforce_fg and tool == "Bash" and LONG.search(cmd) and (inp.get("timeout") or 0) < 600000:
