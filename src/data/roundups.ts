@@ -1598,7 +1598,6 @@ export const ROUNDUPS: RoundupEntry[] = [
     "updated": "2026-12-10",
     "slug": "robinhood-agentic-trading-alternatives",
     "noAds": true,
-    "updated": "2026-12-10",
     "title": "Robinhood Agentic Trading Alternatives: AI Brokers Compared",
     "metaDescription": "Compare the top alternatives to Robinhood agentic trading. Discover AI assistants, automated signal bots, and broker execution tools across the market.",
     "targetKeyword": "robinhood agentic trading alternatives",
