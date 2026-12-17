@@ -86,7 +86,7 @@ _SITE_CALCULATOR_TRIGGERS = (
     (('/budget/zero-based-budget-calculator/', '/budget/50-30-20-budget-calculator/', '/budget/monthly-budget-calculator/'), ('tiller', 'copilot-money', 'ynab', 'monarch-money', 'pocketguard', 'everydollar', 'budgeting'), 1),
     (('/investing/compound-interest-calculator/', '/investing/dividend-reinvestment-calculator/', '/calculators/'), ('compound-interest', 'dividend', 'wealthfront', 'betterment', 'acorns', 'm1-finance', 'robo-advisor'), 1),
     (('/mortgage/piti-calculator/', '/mortgage/down-payment-calculator/', '/heloc-calculator/'), ('mortgage', 'heloc', 'rocket-mortgage', 'better-mortgage'), 1),
-    (('/self-employment-tax-calculator/', '/invoice-factoring-calculator/', '/calculators/'), ('quickbooks', 'freshbooks', 'wave-accounting', 'invoice-factoring'), 1),
+    (('/self-employment-tax/', '/invoice-factoring-calculator/', '/calculators/'), ('quickbooks', 'freshbooks', 'wave-accounting', 'invoice-factoring'), 1),
 )
 
 
