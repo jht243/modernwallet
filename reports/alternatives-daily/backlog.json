@@ -9512,10 +9512,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-17T16:52:14+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-17T16:49:08+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-17T16:52:14+00:00",
       "precheck": {
         "checkedAt": "2026-12-17T16:33:42+00:00",
         "checkedUrl": "https://www.tradestation.com/pricing/",
@@ -9595,7 +9607,12 @@
         "recordedAt": "2026-12-17T16:46:50+00:00"
       },
       "writer": "in_context_fallback",
-      "slug": "tradestation"
+      "slug": "tradestation",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/tradestation/",
+      "commit": "c94497e48df1fc19da1a64d860c7b8692410dfee",
+      "indexnow": "OK 200",
+      "seoUpgraded": "2026-12-17",
+      "bodyWords": 1700
     },
     {
       "vendor": "Ally Invest",
@@ -9780,10 +9797,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-17T16:52:14+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-17T16:49:08+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-17T16:52:14+00:00",
       "precheck": {
         "checkedAt": "2026-12-17T16:33:42+00:00",
         "checkedUrl": "https://support.apple.com/en-us/apple-cash",
@@ -9856,7 +9885,12 @@
         "recordedAt": "2026-12-17T16:46:50+00:00"
       },
       "writer": "in_context_fallback",
-      "slug": "apple-cash"
+      "slug": "apple-cash",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/apple-cash/",
+      "commit": "c94497e48df1fc19da1a64d860c7b8692410dfee",
+      "indexnow": "OK 200",
+      "seoUpgraded": "2026-12-17",
+      "bodyWords": 1700
     },
     {
       "vendor": "OFX",
@@ -10018,10 +10052,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-17T16:52:14+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-17T16:49:07+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-17T16:52:14+00:00",
       "precheck": {
         "checkedAt": "2026-12-17T16:33:42+00:00",
         "checkedUrl": "https://www.self.inc/",
@@ -10094,7 +10140,12 @@
         "recordedAt": "2026-12-17T16:46:50+00:00"
       },
       "writer": "in_context_fallback",
-      "slug": "self-financial"
+      "slug": "self-financial",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/self-financial/",
+      "commit": "c94497e48df1fc19da1a64d860c7b8692410dfee",
+      "indexnow": "OK 200",
+      "seoUpgraded": "2026-12-17",
+      "bodyWords": 2123
     },
     {
       "vendor": "Happy Money",
