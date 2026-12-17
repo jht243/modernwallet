@@ -199,7 +199,7 @@ Periodically (roughly every 5–10 fixes), run a quick incremental typecheck (`n
 After all 25 (or fewer) fixes are applied:
 1. Run the project's full build / typecheck (whatever its pre-publish step is — discovered in STEP 1).
 2. If it fails → `git reset --hard HEAD`, email failure.
-3. If it passes → stage, commit with message `chore(ahrefs-audit): auto-fix N issues across M pages`, push.
+3. If it passes → stage, commit with message `chore(ahrefs-audit): auto-fix N issues across M pages`, push. Tag any follow-up receipt/IndexNow-only commit (when 0 site/content files changed) with `[skip-content]`, and verify pushed URLs with `python3 .claude/tools/verify-live-urls.py` rather than `sleep` polling loops.
 
 ## STEP 7 — Email report (ALWAYS sent — success, failure, or no-changes)
 
@@ -249,7 +249,7 @@ BRANCH="$(git rev-parse --abbrev-ref HEAD)"; SHA="$(git rev-parse HEAD)"
 
 For no-changes (clean audit) / failure with no commit, pass `--commit-sha ""` and `--commit-url ""`.
 
-If Ahrefs returned 0 fixable issues → still push the mandatory STEP 3b source receipt (`reports/site-audit/<date>.*.json`) to `main` via `.claude/scripts/deploy-run-to-main.sh push` before emailing so `claude/*` never stays ahead of `main`, then report status `no-changes` ("Ahrefs audit clean — no fixable issues this week").
+If Ahrefs returned 0 fixable issues → still push the mandatory STEP 3b source receipt (`reports/site-audit/<date>.*.json`) with `[skip-content]` in the commit message (0 site/content files changed) to `main` via `.claude/scripts/deploy-run-to-main.sh push` before emailing so `claude/*` never stays ahead of `main` without triggering a site build, then report status `no-changes` ("Ahrefs audit clean — no fixable issues this week").
 
 ## What this skill MUST NOT do
 
