@@ -8793,6 +8793,8 @@ export const COMPARISONS: ComparisonEntry[] = [
 
   {
     slug: "cash-out-refinance-vs-heloc",
+    updated: "2026-12-18",
+    published: "2026-12-14",
     title: "Cash-Out Refinance vs HELOC: 2026 Comparison",
     metaDescription:
       "Cash-out refinance vs HELOC: a refi replaces your whole mortgage at a new rate, while a HELOC adds a second loan. See which fits your 2026 goals.",
@@ -8802,7 +8804,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     segment: "Home financing",
     h1: "Cash-Out Refinance vs HELOC: Which Should You Choose?",
     introText:
-      "The core difference between a cash-out refinance and a HELOC is what happens to your first mortgage. A cash-out refinance replaces your existing mortgage with a new, larger loan, then pays you the difference in cash. Investors who buy a rental, repair it and refinance to pull their cash back out use this structure in the [BRRRR method](/guides/brrrr-method/). A HELOC keeps your first mortgage intact and adds a second, revolving line of credit on top of it.\n\nChoose a cash-out refinance when today's rates are near or below your current rate. Choose a HELOC when your existing rate is low and you want to protect it.",
+      "The core difference between a cash-out refinance and a HELOC is what happens to your first mortgage. A cash-out refinance replaces your existing mortgage with a new, larger loan, then pays you the difference in cash. At Freddie Mac's 7.15% average for December 17, 2026, a $300,000 cash-out refinance costs $2,026.22 a month in our model below. Investors who buy a rental, repair it and refinance to pull their cash back out use this structure in the [BRRRR method](/guides/brrrr-method/). A HELOC keeps your first mortgage intact and adds a second, revolving line of credit on top of it.\n\nChoose a cash-out refinance when today's rates are near or below your current rate. Choose a HELOC when your existing rate is low and you want to protect it.",
     comparisonTable: {
       rows: [
         { dimension: "Loan structure", a: "New, larger first mortgage that replaces your old one", b: "Second loan that sits behind your first mortgage" },
@@ -8817,6 +8819,11 @@ export const COMPARISONS: ComparisonEntry[] = [
     verdict:
       "Pick a cash-out refinance if your current mortgage rate is at or above today's rates and you want one fixed payment. Pick a HELOC if your existing rate is low, since a refinance would reprice your entire balance at a higher rate. A homeowner holding a very low mortgage rate almost always keeps it and uses a HELOC for extra cash. Both loans use your home as collateral, so missing payments can lead to foreclosure.",
     sections: [
+      {
+        heading: "Rate Trap Math at a 7.15% Refinance Rate",
+        content:
+          "Borrowing against home equity through a cash-out refinance usually loses money when your current rate is far below today's, such as the 3% in our example, and costs $437.89 more each month than pairing your existing mortgage with a separate line of credit. In our internal cost analysis, we modeled three scenarios using the amortization formula, Freddie Mac's 7.15% average and our assumed HELOC and home equity loan rates, and found that a refinance costs $2,026.22 a month compared to $1,588.33 for keeping the loan and adding a HELOC. The [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) reported a 30-year fixed average of 7.15% for the week of December 17, 2026, based on purchase applications rather than cash-out quotes.\n\n| Option | Assumed rate | Monthly payment | Year-one interest |\n|---|---|---|---|\n| Cash-out refinance ($300,000, 30 years) | 7.15% | $2,026.22 | $21,450 |\n| Keep 3% loan plus HELOC ($50,000, 20 years) | 7.50% | $1,588.33 | $11,250 |\n| Keep 3% loan plus home equity loan ($50,000, 15 years) | 8.10% | $1,666.25 | $11,550 |\n\nOur scenario assumes you owe $250,000 with 25 years remaining and take $50,000 in cash. The 7.5% HELOC and 8.1% home equity loan figures are modeling assumptions rather than market averages, and the HELOC monthly payment assumes full amortization over 20 years even though real draw periods often permit interest-only payments. In year one the refinance charges $10,200 more interest than the HELOC route, and its 3% closing cost adds $9,000. We modeled the refinance at 30 years against 25 years left on the old loan, so a 25-year refinance payment would be higher. HELOC rates float, meaning your payment can rise or fall over time. Walk away from a cash-out refinance unless your existing rate is about 7.08% or higher, which is the year-one interest break-even before the $9,000 closing cost, or you would use it to replace other debt that costs more than the blended rate. Run your current loan balance and potential terms through our [mortgage refinance calculator](/mortgage/refinance-calculator/) to compare your exact monthly payments before applying.",
+      },
       {
         heading: "How Each Option Works",
         content:
@@ -8835,7 +8842,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "Is the Interest Tax Deductible?",
         content:
-          "Interest on either loan is deductible only if you use the money to improve your home. This rule comes from the Tax Cuts and Jobs Act and IRS Publication 936.\n\nYou can deduct the interest if you use the cash to buy, build, or substantially improve the home that secures the loan. A kitchen remodel or an addition can qualify.\n\nYou cannot deduct the interest if you use the money to pay off credit cards, buy a car, or cover tuition. The purpose of the funds decides the deduction, not the loan type.\n\nThis rule applies equally to a cash-out refinance and a HELOC. Always confirm your situation with a tax professional, since limits and records matter.",
+          "Interest on a HELOC is deductible only if you use the money to buy, build or substantially improve the home that secures it. On a cash-out refinance, interest on the part that replaces your old purchase or improvement mortgage stays deductible, and interest on the extra cash follows the same use-of-funds test. This rule comes from the Tax Cuts and Jobs Act and IRS Publication 936.\n\nYou can deduct the interest if you use the cash to buy, build, or substantially improve the home that secures the loan. A kitchen remodel or an addition can qualify.\n\nYou cannot deduct the interest if you use the money to pay off credit cards, buy a car, or cover tuition. The purpose of the funds decides the deduction, not the loan type.\n\nAlways confirm your situation with a tax professional, since limits and records matter.",
       },
       {
         heading: "Which Should You Choose?",
@@ -8862,7 +8869,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         question: "Is the interest on a cash-out refinance or HELOC tax deductible?",
         answer:
-          "The interest is deductible only if you use the money to buy, build, or substantially improve the home that secures the loan, per IRS Publication 936. Using the funds for other purposes, like debt payoff, makes the interest nondeductible.",
+          "Interest on a HELOC is deductible only if you use the money to buy, build or substantially improve the home that secures it, per IRS Publication 936. On a cash-out refinance, interest on the part that replaces your old purchase or improvement mortgage stays deductible, and interest on the extra cash follows the same use-of-funds test.",
       },
       {
         question: "Which has lower closing costs, a HELOC or a cash-out refinance?",

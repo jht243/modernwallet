@@ -1,0 +1,89 @@
+76e34872f1b914de8df936114f7dc",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac/model-output.json",
+      "sha256": "eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf/model-output.json",
+      "sha256": "9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/student-loan-save/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c/2026-12-18.md",
+      "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-12-18.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/04d901f8ac1614ab1debb3c3a656c97879581fed17e1dbd784049fb91a29e237/guides.ts",
+      "sha256": "04d901f8ac1614ab1debb3c3a656c97879581fed17e1dbd784049fb91a29e237",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/guides.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/890191637b040d569d135e4552c0d5c9e88f527571c81b8b30f4ccc99fff7488/comparisons.ts",
+      "sha256": "890191637b040d569d135e4552c0d5c9e88f527571c81b8b30f4ccc99fff7488",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/comparisons.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/395f858e09ab3bc9955c3dde7400c18bfbc6d580201793bd09d2d3a40ab39834/spokes-mortgage.ts",
+      "sha256": "395f858e09ab3bc9955c3dde7400c18bfbc6d580201793bd09d2d3a40ab39834",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/spokes-mortgage.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/d4778c706fb86330b47c07ca827d88f4e9c2ea5a0f62353e707f56769f3143ea/calculators.ts",
+      "sha256": "d4778c706fb86330b47c07ca827d88f4e9c2ea5a0f62353e707f56769f3143ea",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/calculators.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/73abe23fd2b594d0c8418336d973b69c5f8312a8dc01e65c2a9b26ad35eb3b48/review.json",
+      "sha256": "73abe23fd2b594d0c8418336d973b69c5f8312a8dc01e65c2a9b26ad35eb3b48",
+      "checkedAt": "2026-12-18T17:15:30.489326+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/60ae412814123679c71a91ef1eb9137724ef358c4f2d689d758a04ab676aba3c/preview-snapshot-r2.json",
+    "sha256": "60ae412814123679c71a91ef1eb9137724ef358c4f2d689d758a04ab676aba3c",
+    "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/audit/preview-snapshot-r2.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/handoff-audit-2.json",
+    "sha256": "aeb2351813057da15bf3c03e94e367743b09881b682dfb1f65034d8e77095ae7"
+  }
+}
+

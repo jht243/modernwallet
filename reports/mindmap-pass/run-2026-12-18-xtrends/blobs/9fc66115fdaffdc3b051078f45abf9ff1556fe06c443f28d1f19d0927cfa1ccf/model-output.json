@@ -1,0 +1,15 @@
+{
+ "10y": {
+  "payment": 568.25,
+  "total_interest": 18189.86
+ },
+ "20y": {
+  "payment": 373.38,
+  "total_interest": 39610.13
+ },
+ "25y": {
+  "payment": 338.23,
+  "total_interest": 51468.61
+ },
+ "note": "Illustrative $50,000 at 6.52% fixed; term lengths are scenario inputs, not a claim about which term Tiered Standard assigns (unverified)."
+}

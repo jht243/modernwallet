@@ -1,0 +1,147 @@
+{
+ "gateSchemaVersion": 1,
+ "author": "mindmap-writer-1",
+ "route": "/guides/trump-account-donations/",
+ "readerQuestion": "[PAA unavailable; verb-only \u2014 no PAA, no completions] How do I claim the SpaceX shares for my child's Trump Account?",
+ "approvedPlan": {
+  "manifest": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/approval-manifest.json",
+   "sha256": "b00f850db10dbbe3ab060b9d09a0d32dff713213eb738011333684dfeb4c6f74"
+  },
+  "review": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/chart-review.json",
+   "sha256": "530967d1881666707e23766719c6e12b59ed70f0905fd4cb54da700df54dbf8d"
+  },
+  "actionId": "A1"
+ },
+ "presentation": {
+  "medium": "text + comparison table",
+  "placement": "Section 1-2 insertion with claim-timing table",
+  "reason": "The reader's decision is whether and when to claim; a finite 3-row table answers it",
+  "readerInputs": [],
+  "interaction": {
+   "decision": "not-useful",
+   "reason": "Three claim-timing cases are finite; the existing Trump Account calculator is linked for growth math"
+  },
+  "animation": {
+   "decision": "not-useful",
+   "reason": "Static table answers faster without decorative motion"
+  }
+ },
+ "basis": "calculated",
+ "decisionGap": "Existing page says SpaceX has not set a date and never mentions the Dec 16 lock-up waiver, the Dec 31 2026 birth cutoff or the Dec 31 2028 claim deadline. The reader cannot tell whether claiming now versus later changes eligibility for the SpaceX share.",
+ "finding": "SpaceX's Dec 16 release says a lock-up waiver (effective Dec 18, 2026) lets Musk contribute one share per eligible child born on or before Dec 31, 2026 whose Trump Account is claimed, and Musk committed to fund each account claimed on or before Dec 31, 2028. CNBC reports shares must be held until the earlier of five years or Dec 31 of the year the child turns 17, and that Musk wrote Treasury will most likely distribute shares on Tuesday (Dec 22 by calendar; Musk statement, not Treasury). No source gives a dollar value.",
+ "conditions": "Eligibility wording is the release's own (\"eligible child\"; its definition is not given). Delivery date is Musk's statement. Whether shares come from Musk, SpaceX or both is unclear per CNBC. Hold-date examples assume the five years run from delivery on Dec 22, 2026, which is OUR assumption.",
+ "whatWouldChange": "Treasury or SpaceX publishing a definition of eligible/active, a confirmed delivery date or route, a dollar value, or a change to the Dec 31 2028 claim deadline.",
+ "caseSelection": {
+  "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/trump-account-donations/cases.json",
+  "sha256": "38c94ca73ce78c8b904cddae6b4810cf2e468a051fdcf9f7ec5c6e3494935338"
+ },
+ "caseDecisions": "Retrieved cases.json records (gaming platform, medical practice and business-operator examples) have no honest overlap with this reader question; none used, no client mention forced.",
+ "sourceArtifacts": [
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/brief.txt",
+   "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/coverage-lookup.txt",
+   "sha256": "4bd43a16dda11a6d78b5069039402de878f44c583634aca279b050f1909b09c3"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/spacex-prnewswire-lockup-waiver.txt",
+   "sha256": "f750cd4b087b283cee72bba32cec84e5e5facd7c7464811aa743780bc7ee83f9"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/cnbc-trump-accounts-spacex-shares.txt",
+   "sha256": "f3131b3e6950dae695d7ce552caef21acebb7a4cf7c5c51fa825fa9604531fbf"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/freddiemac-pmms-2026-12-17.txt",
+   "sha256": "97b941822382b6ca98210079986522b10d0bcfaf3630d8eb4a6649004a599eff"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/sub4-and-home-equity-rates-search.txt",
+   "sha256": "5bc31fd47784a59a64b5ee3da3eeaa3cef71b922d3d8c7f205e62c28ea379144"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/save-ed-studentaid-search.txt",
+   "sha256": "de16307a5448f65d6a67dbfb12562fd93a2d96d9a299163c319576589796c4e8"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/credit-card-cap-search.txt",
+   "sha256": "982b9be7b343225288cf92fd3c4dc8d9c9444cf9bd981e1c1c1b2e223325f7c0"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py",
+   "sha256": "f78634d9d429c6869a7b02432e81ef4b26d76e34872f1b914de8df936114f7dc"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model-output.json",
+   "sha256": "eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/student-loan-save/model-output.json",
+   "sha256": "9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf"
+  },
+  {
+   "path": "reports/x-trends/2026-12-18.md",
+   "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+  },
+  {
+   "path": "src/data/guides.ts",
+   "sha256": "9a5aaa7b18b8d053b0b68a98244129b835eaecf1e9040df77716faf11cb982ab"
+  },
+  {
+   "path": "src/data/comparisons.ts",
+   "sha256": "b427babff9bb27222c0c670403652a2266da4c80718409bcc9fddca01508ac34"
+  },
+  {
+   "path": "src/data/spokes-mortgage.ts",
+   "sha256": "395f858e09ab3bc9955c3dde7400c18bfbc6d580201793bd09d2d3a40ab39834"
+  },
+  {
+   "path": "src/data/calculators.ts",
+   "sha256": "d4778c706fb86330b47c07ca827d88f4e9c2ea5a0f62353e707f56769f3143ea"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/refetch-2026-12-18-write.txt",
+   "sha256": "c8da7e8eaafe9e309b9c12df9b0e0259a77c58ce28615d5525e2d318a707527e"
+  }
+ ],
+ "method": "Date arithmetic from sourced dates (days between effective date and each claim deadline) plus hold-rule worked examples for four birth years (model.py, output.json). Claim-timing table built from those dates.",
+ "units": "USD per month; USD; percent; calendar dates",
+ "limitations": "No dollar value, no tax treatment, no confirmation Treasury will deliver Dec 22. Four birth-year examples only.",
+ "counterexample": "Walk away from planning around the share if the child was born after Dec 31, 2026 (outside the release's eligible class) or if you need the money on a date: no source confirms a date or value.",
+ "execution": {
+  "command": [
+   "python3",
+   "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/trump-account-donations/model.py",
+   "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/trump-account-donations/output.json"
+  ],
+  "code": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/trump-account-donations/model.py",
+   "sha256": "23cb51b3a101771dbabdbb5168d52320988b047ef0d840c706d5972d4a882149"
+  },
+  "inputs": [
+   {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/brief.txt",
+    "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+   },
+   {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/refetch-2026-12-18-write.txt",
+    "sha256": "c8da7e8eaafe9e309b9c12df9b0e0259a77c58ce28615d5525e2d318a707527e"
+   }
+  ],
+  "output": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/trump-account-donations/output.json",
+   "sha256": "a804739c2fe062f5716aba2b13861f9795ca01a5a2c49b65be394aa1468d900d"
+  }
+ },
+ "provenance": {
+  "basis": "calculated",
+  "supportingRecordIds": [],
+  "scopeAndLimits": "No dollar value, no tax treatment, no confirmation Treasury will deliver Dec 22. Four birth-year examples only.",
+  "publicMethod": "Method and inputs stated beside the table on the page",
+  "placement": "Top half, in the new section"
+ }
+}

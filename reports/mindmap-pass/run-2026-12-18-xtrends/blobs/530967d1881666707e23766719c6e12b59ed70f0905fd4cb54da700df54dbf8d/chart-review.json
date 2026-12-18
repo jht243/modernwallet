@@ -1,0 +1,65 @@
+{
+  "jobId": "xtrends-2026-12-18",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "bf83cd2bc3b2192beb4964b417a1fed0585f00b3051523005ec8f52797e84dff",
+  "manifestFileSha256": "b00f850db10dbbe3ab060b9d09a0d32dff713213eb738011333684dfeb4c6f74",
+  "readinessSha256": "8205ee1d10607f1a8ed1f4606a994dd9e09738dbd5dc6ff579100b9f6ca1dc7c",
+  "verdict": "PASS",
+  "evidence": "Independent review (actor chart-reviewer, ctx chart-review-xtrends-2026-12-18-r1 epoch 1; preflight check delivery-complete-sources-current, 32 parts). Manifest canonical sha bf83cd2b matches (file sha b00f850d). Read all research/sources/*.txt and coverage-lookup.txt from disk. Dispositions: (1) thinkorswim drop accepted: transient incident, no page home (lookup: none), same incident dropped 2026-12-16; CNBC/Qz not fetched but no claim is used. (2) 10% APR cap drop VERIFIED independently: src/data/calculators.ts:2411 has a '10% APR Cap Scenario' section (CRS IF12861, govinfo S.381, $5,000 24% vs 10% table, fee-evasion caveat) and :2422 an FAQ 'Is there a 10% credit card interest cap?'; coverage_lookup missed it as BUILD stated. Scout's Warren-as-incoming-Banking-chair and 137-159M cardholders are unverified in saved sources and correctly excluded. Enrichments A1/A2/A3: each target is an exact-slug existing page (guides.ts:360, comparisons cash-out-refinance-vs-heloc, guides.ts:10033); no new routes, so no duplicate-collision. Sibling pages exist and are linked not edited. Primary sources: A1 PR Newswire (Dec 16 waiver, 1 share per eligible child born by Dec 31 2026, claimed by Dec 31 2028, effective Dec 18) and CNBC (hold rule, Musk 'most likely Tuesday') saved; no dollar value in either, so ~$294 and Dec 22-as-confirmed are correctly excluded. A2 Freddie Mac PMMS 7.15%/6.55% Dec 17 saved. Rates 7.66%/8.2-8.67% excluded; 7.5%/8.1% used only as labeled assumptions near Bankrate 7.47%/8.09% and Curinos 7.49%. Math replayed independently: refi $300,000 at 7.15% 30y = $2,026.22; existing $250,000 at 3% 25y = $1,185.53; HELOC $50,000 7.5% 20y = $402.80 (total $1,588.33); HE loan 8.1% 15y = $480.72 (total $1,666.25); year-1 interest gap $10,200; break-even existing rate (21,450-3,750)/250,000 = 7.08%; closing 3% of $300,000 = $9,000; student loan $50,000 6.52% 10/20/25y = $568.25/$373.38/$338.23 matches model-output.json. Labelling: basis calculated/modeled and reported; no tested label; all three pages are financial (section G excludes); no liabilityBlock. 5-signal plan present for each page (P1 number+unit, top-half 3-scenario table + walk-away, calculator links verified to exist in data: /trump-account/, /mortgage/refinance-calculator/, /guides/heloc-calculator-explained/, student loan calculator, standard-repayment guide). Publisher's Take registration planned; A1 existing note must be refreshed. A3 open risk: studentaid.gov returned 503 again for me; ed.gov was 403 for BUILD. I corroborated through search results naming the studentaid.gov SAVE FAQ, ED press release, MOHELA SAVE FAQ and Newsweek: notices from July 1 2026, 90 days from individual servicer notice, default placement into Standard or Tiered Standard by disbursement dates, changes via studentaid.gov. Decision: A3 MAY PROCEED NARROWED to those timeline, check-your-account and payment-scenario facts; it may not state Tiered Standard terms, any 'sharply higher' bill claim, a 30-day final-notice rule, or December status as fact until WRITE/AUDIT re-fetches a primary page (see findings). Keyword/SERP work not run (fresh-trend enrichments, exact-slug homes); rows honestly show serp unread; see F4 for the reader-question evidence tag.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "substantive",
+      "summary": "A3 rests on a search-summary of ED text because studentaid.gov (503, re-confirmed by reviewer) and ed.gov were unreachable.",
+      "fix": "WRITE/AUDIT re-fetch studentaid.gov or ed.gov press release before publication. If still unreachable, state only: SAVE ended by court order in 2026; servicers began notices July 1 2026; 90 days from your servicer notice; non-choosers placed in Standard or Tiered Standard by disbursement date; act at studentaid.gov. Attribute to ED/MOHELA guidance as reported. Omit Tiered Standard terms (link /guides/student-loan-standard-repayment-plan/), 'sharply higher payments', 7.5M figure, 30-day final notice, and any Dec 2026 status claim. Frame the 10/20/25-year table as illustrative, not as the assigned plan, and note windows begun in July may already have closed."
+    },
+    {
+      "id": "F2",
+      "severity": "substantive",
+      "summary": "A2 break-even 7.08% is a year-one interest comparison that ignores the $9,000 closing cost and term differences; PMMS excludes cash-out pricing; HELOC rate is variable.",
+      "fix": "Label 7.08% as 'year-one interest break-even before closing costs', say the 7.15% is a Freddie Mac survey average not a cash-out quote, show 7.5%/8.1% as assumptions (not December averages) and that HELOC rates float, and put the walk-away counterexample (refi wins only if existing rate is about 7.08% or higher, or if you need to replace a higher-rate debt) in the top half. Do not repeat nearly-half-sub-4% or 7.66% as facts."
+    },
+    {
+      "id": "F3",
+      "severity": "substantive",
+      "summary": "A1 must not duplicate claim steps already on sibling /guides/elon-musk-spacex-share-for-kids/ and must not overstate sources.",
+      "fix": "Keep the new section on the waiver and funding facts. Use only PR Newswire facts (Dec 16 release, effective Dec 18, 1 share per eligible child born on or before Dec 31 2026, claimed by Dec 31 2028) and CNBC for the hold rule; attribute Dec 22 to Musk as 'most likely', never Treasury-confirmed; no dollar value; do not assert 'under 18' or 'no ZIP or income cap' or that auto-created accounts get nothing until claimed beyond CNBC's 'active accounts'. Re-fetch exact quotes. Check the unedited sibling and the page's own existing 'no date' wording for contradictions after the edit and fix by targeted edit only if contradicted. Refresh the 2026-11-30 Publisher's Take."
+    },
+    {
+      "id": "F4",
+      "severity": "mechanical",
+      "summary": "Reader-question evidence tags say 'no PAA, no completions' although the free autocomplete question sweep was not run (serp reads recorded unread).",
+      "fix": "WRITE may run the free autocomplete.py --mode questions on each head and use real completions in the FAQ, or relabel the tags '[not queried]'. Not blocking: spend skipped under the fresh-trend rule and labels disclose a weak question basis."
+    },
+    {
+      "id": "F5",
+      "severity": "nit",
+      "summary": "Existing /credit-card-interest-calculator/ page does not mention Trump's January 2026 call for a one-year 10% cap or current S.381 status.",
+      "fix": "No action this run; revisit when a primary source (Senate Banking, Congress.gov) confirms status. Not a reason to create a duplicate page."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 acceptance matches PR Newswire/CNBC saved facts; ~$294 and Dec 22 are labeled or omitted per exclusions; claim-timing table, walk-away and /trump-account/ link planned. See F3 guardrails."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A2 uses verified Freddie Mac 7.15%/6.55%; 3-scenario model replayed by reviewer with identical outputs; 7.08% walk-away, refinance-calculator link verified in spokes-mortgage.ts. See F2."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A3 section is ED-sourced (via corroborated summaries), step checklist, payment table replayed ($568.25/$373.38/$338.23), links to Standard Repayment guide and student loan calculator exist. Proceeds narrowed per F1."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "Both exclusions recorded with reasons and existing-page URL (/credit-card-interest-calculator/ verified at calculators.ts:2411/2422); no near-duplicate page created. Manifest maps REQ-4 to A1-A3 only as a structural link."
+    }
+  ]
+}

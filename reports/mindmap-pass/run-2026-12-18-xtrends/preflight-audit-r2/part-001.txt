@@ -1,0 +1,137 @@
+[Source: reports/mindmap-pass/run-2026-12-18-xtrends/preflight-audit-r2/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-18",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/trump-account-donations/",
+    "/compare/cash-out-refinance-vs-heloc/",
+    "/guides/how-to-calculate-your-monthly-student-loan-payment/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/b00f850db10dbbe3ab060b9d09a0d32dff713213eb738011333684dfeb4c6f74/approval-manifest.json",
+      "sha256": "b00f850db10dbbe3ab060b9d09a0d32dff713213eb738011333684dfeb4c6f74",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/cf38030aaed1b9e05c586375b87be8117afae7e465850da0ccba5b484140556e/2026-12-18-xtrends.md",
+      "sha256": "cf38030aaed1b9e05c586375b87be8117afae7e465850da0ccba5b484140556e",
+      "originPath": "reports/mindmap-pass/2026-12-18-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/60ae412814123679c71a91ef1eb9137724ef358c4f2d689d758a04ab676aba3c/preview-snapshot-r2.json",
+      "sha256": "60ae412814123679c71a91ef1eb9137724ef358c4f2d689d758a04ab676aba3c",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/8205ee1d10607f1a8ed1f4606a994dd9e09738dbd5dc6ff579100b9f6ca1dc7c/readiness.md",
+      "sha256": "8205ee1d10607f1a8ed1f4606a994dd9e09738dbd5dc6ff579100b9f6ca1dc7c",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/530967d1881666707e23766719c6e12b59ed70f0905fd4cb54da700df54dbf8d/chart-review.json",
+      "sha256": "530967d1881666707e23766719c6e12b59ed70f0905fd4cb54da700df54dbf8d",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c/brief.txt",
+      "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/4bd43a16dda11a6d78b5069039402de878f44c583634aca279b050f1909b09c3/coverage-lookup.txt",
+      "sha256": "4bd43a16dda11a6d78b5069039402de878f44c583634aca279b050f1909b09c3",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/f750cd4b087b283cee72bba32cec84e5e5facd7c7464811aa743780bc7ee83f9/spacex-prnewswire-lockup-waiver.txt",
+      "sha256": "f750cd4b087b283cee72bba32cec84e5e5facd7c7464811aa743780bc7ee83f9",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/spacex-prnewswire-lockup-waiver.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/f3131b3e6950dae695d7ce552caef21acebb7a4cf7c5c51fa825fa9604531fbf/cnbc-trump-accounts-spacex-shares.txt",
+      "sha256": "f3131b3e6950dae695d7ce552caef21acebb7a4cf7c5c51fa825fa9604531fbf",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/cnbc-trump-accounts-spacex-shares.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/97b941822382b6ca98210079986522b10d0bcfaf3630d8eb4a6649004a599eff/freddiemac-pmms-2026-12-17.txt",
+      "sha256": "97b941822382b6ca98210079986522b10d0bcfaf3630d8eb4a6649004a599eff",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/freddiemac-pmms-2026-12-17.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/5bc31fd47784a59a64b5ee3da3eeaa3cef71b922d3d8c7f205e62c28ea379144/sub4-and-home-equity-rates-search.txt",
+      "sha256": "5bc31fd47784a59a64b5ee3da3eeaa3cef71b922d3d8c7f205e62c28ea379144",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/sub4-and-home-equity-rates-search.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/de16307a5448f65d6a67dbfb12562fd93a2d96d9a299163c319576589796c4e8/save-ed-studentaid-search.txt",
+      "sha256": "de16307a5448f65d6a67dbfb12562fd93a2d96d9a299163c319576589796c4e8",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/save-ed-studentaid-search.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/982b9be7b343225288cf92fd3c4dc8d9c9444cf9bd981e1c1c1b2e223325f7c0/credit-card-cap-search.txt",
+      "sha256": "982b9be7b343225288cf92fd3c4dc8d9c9444cf9bd981e1c1c1b2e223325f7c0",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/credit-card-cap-search.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/f78634d9d429c6869a7b02432e81ef4b26d76e34872f1b914de8df936114f7dc/model.py",
+      "sha256": "f78634d9d429c6869a7b02432e81ef4b26d76e34872f1b914de8df936114f7dc",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac/model-output.json",
+      "sha256": "eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf/model-output.json",
+      "sha256": "9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf",
+      "checkedAt": "2026-12-18T17:08:17.914838+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/student-loan-save/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-18-xtrends/blobs/489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c/2026-12-18.md",
+      "sha256": "489a73d6826dad1e5efb52

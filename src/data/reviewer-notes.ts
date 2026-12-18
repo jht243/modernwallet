@@ -177,8 +177,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/trump-account-donations/": {
     label: "Publisher's Take",
-    reviewedDate: "2026-11-30",
-    note: "Donation headlines move faster than deposits, and SpaceX's own release still doesn't say what makes an account active or when shares show up. Claim the account so the federal seed and family money can land, and don't build a plan around a share that hasn't got a date.",
+    reviewedDate: "2026-12-18",
+    note: "SpaceX may fund one share per eligible child, but the Treasury has not confirmed delivery dates or values yet. Claiming the account is still the smart move, since family and employer contributions can only land in a claimed account.",
   },
   "/monte-carlo-retirement-calculator/": {
     label: "Publisher's Take",
@@ -1090,7 +1090,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 18, 2026",
     note: "Credit-building fees look small until they run for two years. Check what each plan reports and whether a deposit comes back before you pay.",
   },
-
+  "/compare/cash-out-refinance-vs-heloc/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-18",
+    note: "Resetting a low fixed mortgage rate with a cash-out refinance usually costs far more each month than adding a floating HELOC. A refinance only wins on year-one interest if your current home loan rate is about 7.08% or higher.",
+  },
+  "/guides/how-to-calculate-your-monthly-student-loan-payment/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-18",
+    note: "Department of Education guidance, as reported, says servicers began sending SAVE notices on July 1, 2026 and that borrowers get 90 days from their own notice to pick a plan. Confirm your date on your servicer notice and at studentaid.gov.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

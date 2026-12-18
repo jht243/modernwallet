@@ -1,0 +1,151 @@
+{
+ "gateSchemaVersion": 1,
+ "author": "mindmap-writer-1",
+ "route": "/compare/cash-out-refinance-vs-heloc/",
+ "readerQuestion": "[verb-only \u2014 no PAA, no completions] Should I borrow against home equity if I hold a sub-4% mortgage?",
+ "approvedPlan": {
+  "manifest": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/approval-manifest.json",
+   "sha256": "b00f850db10dbbe3ab060b9d09a0d32dff713213eb738011333684dfeb4c6f74"
+  },
+  "review": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/chart-review.json",
+   "sha256": "530967d1881666707e23766719c6e12b59ed70f0905fd4cb54da700df54dbf8d"
+  },
+  "actionId": "A2"
+ },
+ "presentation": {
+  "medium": "text + comparison table",
+  "placement": "Section 2 insertion with scenario table",
+  "reason": "The decision depends on the reader's existing rate; a finite 3-scenario table plus the break-even threshold answers it and the refinance calculator handles custom inputs",
+  "readerInputs": [
+   "Existing balance",
+   "Existing rate",
+   "Cash needed"
+  ],
+  "interaction": {
+   "decision": "not-useful",
+   "reason": "Existing /mortgage/refinance-calculator/ is the interactive path; table is sufficient on-page"
+  },
+  "animation": {
+   "decision": "not-useful",
+   "reason": "Static table answers faster without decorative motion"
+  }
+ },
+ "basis": "calculated",
+ "decisionGap": "The page says a HELOC \"almost always\" wins for low-rate holders but gives no current rate, no payment comparison and no threshold where a refinance would win.",
+ "finding": "On $250,000 owed at 3% (25 years left) with $50,000 cash wanted, a 7.15% 30-year cash-out refinance on $300,000 costs $2,026.22 a month; keeping the loan ($1,185.53) and adding a 7.5% HELOC repaid over 20 years totals $1,588.33; adding a 8.1% 15-year home equity loan totals $1,666.25. Year-one interest is $10,200 higher with the refinance. Year-one interest break-even existing rate is about 7.08%, before $9,000 closing costs (3% assumption).",
+ "conditions": "7.15% is the Freddie Mac PMMS survey average for Dec 17, 2026, built on purchase applications, not a cash-out quote. HELOC 7.5% and home equity loan 8.1% are our assumptions. HELOC rates float. Closing cost 3% of new loan is an assumption within the page's 2% to 5% range. Break-even compares year-one interest only.",
+ "whatWouldChange": "An existing rate near or above about 7.08%, a cash-out quote lower than 7.15%, a HELOC rate well above 7.5% (or rising), or a need to retire higher-rate debt in the same refinance.",
+ "caseSelection": {
+  "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/cases.json",
+  "sha256": "da356078c7244ef7bfb58d6ae04a823f9ea1f09b5ecee3150169ff485d656f67"
+ },
+ "caseDecisions": "Retrieved cases.json records (gaming platform, medical practice and business-operator examples) have no honest overlap with this reader question; none used, no client mention forced.",
+ "sourceArtifacts": [
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/brief.txt",
+   "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/coverage-lookup.txt",
+   "sha256": "4bd43a16dda11a6d78b5069039402de878f44c583634aca279b050f1909b09c3"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/spacex-prnewswire-lockup-waiver.txt",
+   "sha256": "f750cd4b087b283cee72bba32cec84e5e5facd7c7464811aa743780bc7ee83f9"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/cnbc-trump-accounts-spacex-shares.txt",
+   "sha256": "f3131b3e6950dae695d7ce552caef21acebb7a4cf7c5c51fa825fa9604531fbf"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/freddiemac-pmms-2026-12-17.txt",
+   "sha256": "97b941822382b6ca98210079986522b10d0bcfaf3630d8eb4a6649004a599eff"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/sub4-and-home-equity-rates-search.txt",
+   "sha256": "5bc31fd47784a59a64b5ee3da3eeaa3cef71b922d3d8c7f205e62c28ea379144"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/save-ed-studentaid-search.txt",
+   "sha256": "de16307a5448f65d6a67dbfb12562fd93a2d96d9a299163c319576589796c4e8"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/credit-card-cap-search.txt",
+   "sha256": "982b9be7b343225288cf92fd3c4dc8d9c9444cf9bd981e1c1c1b2e223325f7c0"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py",
+   "sha256": "f78634d9d429c6869a7b02432e81ef4b26d76e34872f1b914de8df936114f7dc"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model-output.json",
+   "sha256": "eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/student-loan-save/model-output.json",
+   "sha256": "9fc66115fdaffdc3b051078f45abf9ff1556fe06c443f28d1f19d0927cfa1ccf"
+  },
+  {
+   "path": "reports/x-trends/2026-12-18.md",
+   "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+  },
+  {
+   "path": "src/data/guides.ts",
+   "sha256": "9a5aaa7b18b8d053b0b68a98244129b835eaecf1e9040df77716faf11cb982ab"
+  },
+  {
+   "path": "src/data/comparisons.ts",
+   "sha256": "b427babff9bb27222c0c670403652a2266da4c80718409bcc9fddca01508ac34"
+  },
+  {
+   "path": "src/data/spokes-mortgage.ts",
+   "sha256": "395f858e09ab3bc9955c3dde7400c18bfbc6d580201793bd09d2d3a40ab39834"
+  },
+  {
+   "path": "src/data/calculators.ts",
+   "sha256": "d4778c706fb86330b47c07ca827d88f4e9c2ea5a0f62353e707f56769f3143ea"
+  },
+  {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/refetch-2026-12-18-write.txt",
+   "sha256": "c8da7e8eaafe9e309b9c12df9b0e0259a77c58ce28615d5525e2d318a707527e"
+  }
+ ],
+ "method": "Standard amortization payment formula and year-one interest comparison with explicit inputs (model.py, replayed to model-output.json).",
+ "units": "USD per month; USD; percent; calendar dates",
+ "limitations": "Year-one interest only; ignores taxes, PMI, points, rate changes after closing, term differences beyond those stated, HELOC interest-only draw period.",
+ "counterexample": "Refinance wins on year-one interest only if the existing rate is about 7.08% or higher, or if you would use the refinance to replace other debt costing more than the blended rate.",
+ "execution": {
+  "command": [
+   "python3",
+   "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py",
+   "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/output.json"
+  ],
+  "code": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/model.py",
+   "sha256": "f78634d9d429c6869a7b02432e81ef4b26d76e34872f1b914de8df936114f7dc"
+  },
+  "inputs": [
+   {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/brief.txt",
+    "sha256": "489a73d6826dad1e5efb526423d42323c900a1781a29a34cd1f0486ba727689c"
+   },
+   {
+    "path": "reports/mindmap-pass/run-2026-12-18-xtrends/research/sources/refetch-2026-12-18-write.txt",
+    "sha256": "c8da7e8eaafe9e309b9c12df9b0e0259a77c58ce28615d5525e2d318a707527e"
+   }
+  ],
+  "output": {
+   "path": "reports/mindmap-pass/run-2026-12-18-xtrends/evidence/cash-out-refinance-vs-heloc/output.json",
+   "sha256": "eb3eed4277b056f0407246b4b05f4ad2b175e6396e7727642aefb0c55f2365ac"
+  }
+ },
+ "provenance": {
+  "basis": "calculated",
+  "supportingRecordIds": [],
+  "scopeAndLimits": "Year-one interest only; ignores taxes, PMI, points, rate changes after closing, term differences beyond those stated, HELOC interest-only draw period.",
+  "publicMethod": "Method and inputs stated beside the table on the page",
+  "placement": "Top half, in the new section"
+ }
+}

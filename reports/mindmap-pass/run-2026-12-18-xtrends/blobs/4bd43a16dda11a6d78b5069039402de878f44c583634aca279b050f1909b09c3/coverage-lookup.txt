@@ -1,0 +1,110 @@
+coverage_lookup: 5 candidate(s) vs 1010 repo pages / 1065 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1645 past-chart lines
+
+### /guides/trump-account-donations/  — row - · create new content
+keyword: SpaceX lock-up waiver Musk Trump Account shares
+reader question (new page intent): How do I claim the SpaceX shares for my child's Trump Account?
+lookup terms: trump account donation spacex lock up waiver musk share   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/trump-account-donations  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.44 on trump account donation spacex]
+    title: Who Is Funding Trump Accounts? Treasury, Dell, SpaceX
+    desc:  Only Treasury's $1,000 seed and Dell's $250 have published eligibility rules. Compare Trump Account donation sources, the $5,000 limit and SpaceX's pledge.
+- /guides/elon-musk-spacex-share-for-kids  [in sitemap · src/data/guides.ts · topic match 0.56 on trump account spacex musk share]
+    title: SpaceX Share and Trump Accounts: What Is Confirmed So Far
+    desc:  SpaceX says it will give one share to every active Trump Account. No source defines active or sets a date. See the claim steps and what is confirmed.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-xtrends.md [table] | News-driven plus evergreen: Principal Financial took its website, app, portals and call centers offline after detecting suspicious activity on Dec 2, 2026 (Principal.com notice, KCCI Dec 6). SEMRUSH us 2026-12-07: 'pri
+- 2026-12-08-xtrends.md [exclusions] - JPMorgan $12.7B passive-demand estimate, ~7% SpaceX Nasdaq-100 entry-day drop and Dec 15 lock-up expiry claims: seen only in secondary web results, not verified against a primary source; excluded from the page.
+- 2026-12-14-comparison.md [table] | lookup: no match for hard vs soft inquiry; only /guides/how-to-build-credit-fast and /guides/what-is-a-good-credit-score touch inquiries in passing. Lens 1/3 comparison: hard inquiry vs soft inquiry 390/mo KD31, hard p
+- 2026-12-16-tool-usage.md [table] | stock-capital-gains-tax-calculator (60 people, 61 uses, 142 views, monetize catch-up lane). Persona 2026-12-16, 40-year-old selling shares for a down payment: federal tax $5,100 on $34,000 gain at 15% (hand-checked). S
+- 2026-12-16-tool-usage.md [exclusions] - Walked, no friction: trump-account
+- 2026-12-16-tool-usage.md [exclusions] - Monetization no-fit: tax-resolution (next step is a licensed tax professional), cancel-subscription-planner (nothing to buy for a cancellation script), auto-loan (two car books already ship); already shipping and uncha
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/cash-out-refinance-vs-heloc/  — row - · create new content
+keyword: HELOC vs home equity loan vs cash-out refinance sub-4% mortgage
+reader question (new page intent): Should I borrow against home equity if I hold a sub-4% mortgage?
+lookup terms: cash out refinance heloc home equity loan sub v4 mortgage   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/cash-out-refinance-vs-heloc  [EXACT SLUG · in sitemap · src/data/comparisons.ts · topic match 0.4 on cash out refinance heloc · same format: vs]
+    title: Cash-Out Refinance vs HELOC: 2026 Comparison
+    desc:  Cash-out refinance vs HELOC: a refi replaces your whole mortgage at a new rate, while a HELOC adds a second loan. See which fits your 2026 goals.
+- /compare/home-equity-loan-vs-cash-out-refinance  [PARENT PAGE · in sitemap · src/data/comparisons.ts · topic match 0.6 on cash out refinance home equity loan · same format: vs]
+    title: Home Equity Loan vs Cash-Out Refinance: Which Costs Less?
+    desc:  Compare home equity loans and cash-out refinances on monthly payments, total interest, closing costs, and tax rules to see which option costs less.
+- /compare/heloc-vs-home-equity-loan  [PARENT PAGE · in sitemap · src/data/comparisons.ts · topic match 0.4 on heloc home equity loan · same format: vs]
+    title: HELOC vs. Home Equity Loan: Which Is Better?
+    desc:  HELOC vs home equity loan: a HELOC is a variable-rate revolving line; a home equity loan is a fixed-rate lump sum. See rates, costs, and which to pick.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-16-autocomplete.md [exclusions] - Deferred, kept as adjacent or off-topic (545 candidate IDs, none dropped): non-US jurisdictions, currencies, banks and student-finance systems (UK, Canada, Australia, NZ, India, South Africa and others; the site is US-
+- 2026-12-16-tool-usage.md [table] | mortgage (6 people, 6 uses, 62 views; 69 days tracked). Persona 2026-12-16, first-time buyer, $425,000 price, $60,000 down (14%), 6.75%, $200 extra, phone: 'Taxes, insurance + PMI $699' lumps PMI with no basis (tax $4,
+- 2026-12-16-tool-usage.md [table] | mortgage monetization (same persona; verdict fit in reports/tool-usage-pass/2026-12-16/personas/mortgage.md). After pricing the payment the buyer's next step is learning the buying process and deciding what to do with 
+- 2026-12-16-tool-usage.md [table] | Seed mortgage (6 people, 62 views; persona first-time buyer, $425,000 price, $60,000 down, 6.75%): after '$699 taxes, insurance + PMI' the next job is 'how much of that is PMI, and when does it stop?'. lookup: no match
+- 2026-12-16-tool-usage.md [table] | Seed real-estate capital gains (21 people, 29 uses, 67 views; persona landlord, $450,000 sale, $60,000 depreciation, 8 years rented, MFJ): after 'up to $36,825 owed' the next job is 'how much of that would a 1031 excha
+- 2026-12-16-xtrends.md [table] | lookup: /guides/buy-now-pay-later-risks - reader goal: understand BNPL risks and protections; page (updated 2026-09-25) has no Klarna or FTC buyer-protection content and says protections depend on user agreements. Klar
+Commits naming the topic: none
+Same run overlap: none
+
+### /credit-cards/10-percent-credit-card-apr-cap/  — row - · create new content
+keyword: 10% credit card APR cap Trump Warren Hawley Sanders
+reader question (new page intent): What would a 10% credit card interest rate cap mean for me?
+lookup terms: v10 percent credit card apr cap trump warren hawley sander   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-14-comparison.md [table] | lookup: only /compare/credit-card-vs-debit-card and /guides/money-market-account-debit-card; no prepaid-vs-debit page. prepaid card vs debit card 260/mo KD36, prepaid vs debit card 140 KD43 (semrush us, 2026-12-14). | 
+- 2026-12-14-comparison.md [exclusions] - cash-back-vs-travel-rewards-credit-cards: drop, weak demand (110/mo); roundups cover it; point valuations not primary-sourced
+- 2026-12-16-autocomplete.md [table] | Lens 1 direct intent plus Lens 2. 'apy calculator' 27,100/mo KD 33, 'apy to apr calculator' 880 (SEMRUSH, 2026-12-16); 142 intake rows grouped here on compounding frequency, rate-to-APY conversion, earnings over time w
+- 2026-12-16-autocomplete.md [table] | Lens 1 direct intent plus Lens 2. 'raise calculator' 5,400/mo KD 32 and 'salary raise calculator' 8,100/mo KD 0 (SEMRUSH, 2026-12-16); 12 intake rows grouped here (raise, increase, percentage increase, raises over year
+- 2026-12-16-tool-usage.md [table] | Seed auto-loan payoff calculator (6 people, 6 uses, 43 views; persona 34-year-old nurse trading in a car with a dealer quote in hand): after pricing the loan the next job is 'would leasing cost less for the 3 years I k
+- 2026-12-16-xtrends.md [table] | lookup: /guides/buy-now-pay-later-risks - reader goal: understand BNPL risks and protections; page (updated 2026-09-25) has no Klarna or FTC buyer-protection content and says protections depend on user agreements. Klar
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/how-to-calculate-your-monthly-student-loan-payment/  — row - · create new content
+keyword: SAVE plan shutdown auto-enrolled higher payment
+reader question (new page intent): How do I check if I was auto-enrolled in a higher student loan payment?
+lookup terms: calculate monthly student loan payment save shutdown auto enrolled higher   format cues: pricing
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-calculate-your-monthly-student-loan-payment  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.5 on calculate monthly student loan payment]
+    title: Student Loan Payment Calculator Formula With Worked Examples
+    desc:  Calculate your monthly student loan payment with our formula breakdown, worked examples, term comparison tables, and standard repayment rules.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-16-tool-usage.md [table] | Seed mortgage (6 people, 62 views; persona first-time buyer, $425,000 price, $60,000 down, 6.75%): after '$699 taxes, insurance + PMI' the next job is 'how much of that is PMI, and when does it stop?'. lookup: no match
+- 2026-12-16-tool-usage.md [table] | Seed auto-loan payoff calculator (6 people, 6 uses, 43 views; persona 34-year-old nurse trading in a car with a dealer quote in hand): after pricing the loan the next job is 'would leasing cost less for the 3 years I k
+- 2026-12-16-tool-usage.md [table] | Inbound links to the new lease vs buy calculator (A9) are missing: the seed auto-loan pages, the auto-loan hub and the related lease guides do not point to it. | Add 'Lease or buy? Compare the full cost' to the CROSS_L
+- 2026-12-16-tool-usage.md [exclusions] - Walked, no friction: auto-loan (/auto-loan/payoff-calculator/)
+- 2026-12-16-tool-usage.md [exclusions] - Monetization no-fit: tax-resolution (next step is a licensed tax professional), cancel-subscription-planner (nothing to buy for a cancellation script), auto-loan (two car books already ship); already shipping and uncha
+- 2026-12-16-xtrends.md [table] | lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by the Jan 1 deadline; page (updated 2026-12-14) says HealthCare.gov deadline Dec 15 with 1 day left, now contradicted by th
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/thinkorswim-outage/  — row - · create new content
+keyword: thinkorswim outage Schwab suspicious activity assets safe
+reader question (new page intent): Are my assets safe during the thinkorswim outage?
+lookup terms: thinkorswim outage schwab suspiciou activity asset safe   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-30-robinhood.md [table] | 9 | **Link row — wire the new pages into the shipped Robinhood/AI-trading family.** The 2026-09-09 family and existing Robinhood comparisons (incl. robinhood-vs-webull, 980ad23) are the natural referrers for rows 3–8. 
+- 2026-10-11-tool-usage.md [table] | 5 | Lens 1 (tool usage, portfolio — 6 people). Persona: 45-year-old DIY investor with $168k stocks / $72k bonds / $15k cash. Walkthrough: tool shows 7.86% return / 10.78% volatility but never says what each asset is as
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'bonds vs bond funds': 480/mo KD 6 (DataForSEO 2026-11-23, us). lookup: no same-intent page; Closest existing: /compare/stocks-vs-bonds (asset-class question), /compare/i-bonds-v
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-07-xtrends.md [table] | News-driven plus evergreen: Principal Financial took its website, app, portals and call centers offline after detecting suspicious activity on Dec 2, 2026 (Principal.com notice, KCCI Dec 6). SEMRUSH us 2026-12-07: 'pri
+- 2026-12-16-xtrends.md [exclusions] - thinkorswim desktop outage Dec 16: transient outage, no durable question (dropped in MAIN triage; not used).
+Commits naming the topic: none
+Same run overlap: none
+

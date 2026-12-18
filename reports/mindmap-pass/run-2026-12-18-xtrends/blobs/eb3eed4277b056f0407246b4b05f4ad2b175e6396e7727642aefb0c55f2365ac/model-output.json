@@ -1,0 +1,30 @@
+{
+ "A_refi_payment": 2026.22,
+ "A_refi_closing_cost": 9000.0,
+ "existing_payment": 1185.53,
+ "B_heloc_payment_amortized": 402.8,
+ "B_total_monthly": 1588.33,
+ "C_hel_payment": 480.72,
+ "C_total_monthly": 1666.25,
+ "year1_interest_only": {
+  "A_refi": 21450,
+  "B_keep+heloc": 11250,
+  "C_keep+hel": 11550
+ },
+ "year1_interest_gap_A_minus_B": 10200,
+ "breakeven_existing_rate_pct": 7.08,
+ "inputs": {
+  "existing_balance": 250000,
+  "existing_rate": 0.03,
+  "existing_years_left": 25,
+  "cash_needed": 50000,
+  "refi_rate": 0.0715,
+  "refi_term_years": 30,
+  "refi_closing_pct": 0.03,
+  "heloc_rate": 0.075,
+  "heloc_repay_years": 20,
+  "hel_rate": 0.081,
+  "hel_term_years": 15
+ },
+ "note": "Freddie Mac PMMS 7.15% (Dec 17 2026) is a survey average that excludes cash-out pricing and fees; HELOC 7.5% and HE loan 8.1% are assumed scenario inputs near Bankrate/Curinos mid-2026 averages and must be re-checked."
+}

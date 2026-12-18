@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-18",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 0,
+  "totalEnrichments": 3,
+  "totalSubstantiveRoutes": 3,
+  "totalRoutes": 3,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/trump-account-donations/",
+        "/compare/cash-out-refinance-vs-heloc/",
+        "/guides/how-to-calculate-your-monthly-student-loan-payment/"
+      ],
+      "routes": [
+        "/guides/trump-account-donations/",
+        "/compare/cash-out-refinance-vs-heloc/",
+        "/guides/how-to-calculate-your-monthly-student-loan-payment/"
+      ],
+      "routeFlags": "--route /guides/trump-account-donations/ --route /compare/cash-out-refinance-vs-heloc/ --route /guides/how-to-calculate-your-monthly-student-loan-payment/"
+    }
+  ]
+}

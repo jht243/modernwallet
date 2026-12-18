@@ -1,0 +1,20 @@
+WRITE-stage re-fetch, 2026-12-18 (UTC). WebFetch returns model extracts with quoted fragments; quotes below are the fragments returned.
+
+[PR Newswire, SpaceX release Dec 16 2026] https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html
+- Goldman Sachs & Co. LLC, lock-up release agent, "is waiving a condition of Elon Musk's lock-up agreement solely to permit him to contribute" shares "directly or indirectly".
+- Shares "needed to provide one share for the benefit of each eligible child"; eligible child "born on or before December 31, 2026, for whom a Trump Account has been claimed".
+- "Mr. Musk has committed to fund one share for each eligible account claimed on or before December 31, 2028."
+- "The waiver will take effect on December 18, 2026."
+- Holding period: not stated. Dollar value: not stated. Total share count: not stated.
+
+[CNBC Dec 17 2026] https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html
+- SpaceX "would give one share of stock to all active Trump accounts," and Musk would match that donation.
+- "Shares must be held until the earlier of five years or Dec. 31 of the year the child turns 17."
+- Musk on X: "Looks like @USTreasury will most likely distribute the shares on Tuesday." (earlier Dec 15 post: "Hoping to start distributing @SpaceX shares to kids in America this week.")
+- Per Treasury: "parents or guardians must download the Trump Accounts app, verify their identity and relationship to the child"; must accept account terms.
+- No dollar value for SpaceX shares. Eligible U.S. citizens born 2025-2028 can receive a one-time $1,000 Treasury deposit.
+
+[Freddie Mac PMMS, week of Dec 17 2026] https://www.freddiemac.com/pmms
+- 30-year fixed 7.15%; 15-year fixed 6.55%. Page states it collects "the mortgage rate of all purchase applications based on PMMS criteria"; does not mention refinance or cash-out loans.
+
+[studentaid.gov / ed.gov] https://studentaid.gov/announcements-events/save-court-actions (301 to /announcements-events/idr-court-actions; client-rendered app, WebFetch 503, curl returns JS shell only) and ed.gov press release (403). STILL UNREACHABLE at WRITE. F1 fallback applies: A3 states only July 1 notices, 90 days from own servicer notice, default Standard or Tiered Standard by disbursement date, change at studentaid.gov, attributed as ED/servicer-reported guidance. No Tiered Standard terms, no 'sharply higher', no 7.5M, no 30-day rule, no December status.

@@ -1,0 +1,140 @@
+{
+  "route": "/guides/how-to-calculate-your-monthly-student-loan-payment",
+  "pageCategory": "how-to-or-workflow-guide",
+  "track": "guide",
+  "testedEligible": false,
+  "legitimateZeroInternalDomain": false,
+  "legitimateExemption": false,
+  "isCalculatorPage": false,
+  "poolPresented": true,
+  "poolCount": 6,
+  "pool": [
+    {
+      "id": "live_free_tier_or_workflow_probe",
+      "label": "Live Free-Tier, Public Sandbox, CLI/API, or Official Registry Probe",
+      "whenUseful": "Use when a product offers a free tier, public web workspace, CLI/API endpoint, or public technical catalog you can inspect/verify directly to report concrete workflow steps, free-tier ceilings, and observed friction (without claiming full page-wide `(Tested 2026)` unless `tested_eligibility` and full item runs pass)."
+    },
+    {
+      "id": "client_and_operator_experience",
+      "label": "Client / Operator / Fleet Implementation Experience",
+      "whenUseful": "Think wide and deep across our full anonymized client and founder catalog (over 50 small business founders across medical practices, law firms, finance, hospitality, construction, HOA, retail, and tech; plus over 7 small medical practices / 10+ years working with doctors). Surface real operational, cash-flow, bandwidth, or career/age-stage tradeoffs across business types (always anonymous, never inventing survey percentages or clinical/investment advice, and staying within stated `limits`)."
+    },
+    {
+      "id": "proprietary_reader_survey",
+      "label": "Completed First-Party & Sister-Site Reader Survey / Poll Data",
+      "whenUseful": "Use when an approved completed reader survey from this site or an overlapping sister portfolio site provides real respondent aggregates (N >= 25) relevant to this route."
+    },
+    {
+      "id": "practical_workload_and_unit_translation",
+      "label": "Practical Real-World Workload & Human-Unit Translation (PDFs, Meetings, Workdays)",
+      "whenUseful": "Use whenever a tier publishes speeds, credits, token rates, seat/invoice caps, or regulatory windows: translate raw vendor numbers into tangible human work units (such as 10-page PDFs, 30-minute meetings, hours or 8-hour workdays saved per month, or deliverables per credit tier) with explicit conversion assumptions."
+    },
+    {
+      "id": "internal_scenario_and_spec_modeling",
+      "label": "Internal Cost, Plan-Cap, Token, or Spec Scenario Modeling",
+      "whenUseful": "Use when vendors/products publish prices, caps, API token rates, or comparable numeric specs/timelines where multi-scenario break-even or deployment math clarifies the choice."
+    },
+    {
+      "id": "interactive_tool_or_calculator",
+      "label": "Interactive Calculator / Decision Widget",
+      "whenUseful": "Use when reader-adjustable seats, usage volume, or parameters materially flip the recommendation."
+    }
+  ],
+  "excludedPoolOptions": [
+    {
+      "id": "hands_on_test",
+      "reason": "type: guide is not a best-of/alternatives roundup or single-item review"
+    }
+  ],
+  "matchedCalculators": [
+    {
+      "route": "/loan-payment-calculator",
+      "title": "Loan Payment Calculator",
+      "placementInstruction": "Link and call out `/loan-payment-calculator` (Loan Payment Calculator) prominently near your top-half scenario table so readers can test their own numbers."
+    },
+    {
+      "route": "/retirement/social-security-retirement-calculator",
+      "title": "Social Security Retirement Calculator: Add SSA Benefits to Your Plan",
+      "placementInstruction": "Link and call out `/retirement/social-security-retirement-calculator` (Social Security Retirement Calculator: Add SSA Benefits to Your Plan) prominently near your top-half scenario table so readers can test their own numbers."
+    },
+    {
+      "route": "/tax-resolution/irs-payment-plan-calculator",
+      "title": "IRS Payment Plan Calculator: See Your Real Monthly Payment",
+      "placementInstruction": "Link and call out `/tax-resolution/irs-payment-plan-calculator` (IRS Payment Plan Calculator: See Your Real Monthly Payment) prominently near your top-half scenario table so readers can test their own numbers."
+    },
+    {
+      "route": "/auto-loan/extra-payment-calculator",
+      "title": "Auto Loan Extra Payment Calculator",
+      "placementInstruction": "Link and call out `/auto-loan/extra-payment-calculator` (Auto Loan Extra Payment Calculator) prominently near your top-half scenario table so readers can test their own numbers."
+    }
+  ],
+  "matchedReaderSurveys": [],
+  "requiresPublishersTake": true,
+  "reviewerVoiceProfile": {
+    "reviewer": "Jonathan Teplitsky",
+    "defaultLabel": "Publisher's Take",
+    "siteCredentialAngle": "Harvard Business School MBA, Amazon/Uber Operating Leader & Licensed Florida Real Estate Agent (#3440355)",
+    "reviewerNotesStorePath": "src/data/reviewer-notes.ts",
+    "verifiedCareerHistory": [
+      "Harvard Business School MBA (2014-2016); B.A. Defense Language Institute Foreign Language Center (2013-2014)",
+      "Founder & CEO, Layer3Labs (2020-2025): led 15 developers building AI/Web3 tools, marketplaces, and 17 games; grew B2C platform to 1.5M+ users with $0 marketing spend; advised Bowlero, NBCU, Jane Goodall Institute",
+      "Director of Community Growth, Horizen Labs (2018-2024): grew 1M+ users through referral/retention loops and analytics",
+      "Senior Marketing Manager, Amazon (2016-2018): grew a $200M+ Canadian consumer electronics business; 3M+ customer funnel analysis",
+      "Operations Manager, Uber (2015): relaunched UberFamily, cut operational costs 50% and grew driver utilization 30% via SQL/A-B testing",
+      "Former U.S. Army Captain (Military Intelligence, 35D, 2009-2020): Horn of Africa political/economic/threat intelligence; trained 50+ Ugandan and 20+ Tanzanian military officers for Somalia and DRC deployments",
+      "Intelligence Analyst, U.S. Department of Homeland Security (2011-2012): evidence-based conflict analysis supporting FBI/DHS agents, federal agencies, and U.S. courts",
+      "Licensed Florida Real Estate Agent (Florida DBPR License #3440355, South Florida residential & condo transactions)",
+      "Published Author & Contributor: 'What is Blockchain?' (Amazon), Nasdaq ('Ukraine's Crypto Donation Triumph'), Toolbox B2B, LinkedIn AI cost-math posts ($10,000 agency packaging vs. $12/mo AI prototyping)"
+    ],
+    "voiceRules": [
+      "Write 2 to 3 short, clean sentences (10-22 words per sentence; roughly 22-55 words total) in calm, direct executive business English, as a founder advising another business owner or buyer across a table.",
+      "Focus on ONE clear high-level takeaway and explain why the owner or buyer actually cares (e.g., customer-facing output quality, impacting the entire organization, paying more across 3 or 4 subscriptions, losing search rankings, or surprise post-closing assessments). Do NOT cram multiple pricing tiers or technical table specs into a run-on sentence.",
+      "Use plain conditionals and natural transitions ('If your organization has more than...', 'If you're looking to...', 'However,...') with natural contractions (don't, it's, you're, can't).",
+      "NEVER use try-hard copywriter slang or AI Mad-Libs formulas: never write 'The friction after month one is...', 'After month one, the trap...', 'The biggest trap in...', 'Don't let a sticker price fool you', 'walk away', 'blow past your base seat', 'eat the whole group's allowance', or 'on paper'.",
+      "NEVER use em-dashes, en-dashes, spaced hyphens, 'not X, but Y' constructions, academic phrasing ('Mathematical modeling shows...', 'cannot be discounted for individuals seeking'), or banned AI buzzwords (leverage, robust, seamless, crucial, pivotal, landscape, game-changer, unlock, delve, comprehensive, streamline, holistic).",
+      "Only use 'we' when speaking naturally about real work your team runs (e.g., 'Getting off WordPress is one of the first sprints we complete with new clients.'). Never paste stiff boilerplate ('Based on our work optimizing operations across over 7...'), never invent anecdotes, never cite Dapper Labs, and never copy a sample quote verbatim."
+    ],
+    "sampleQuotes": [
+      {
+        "topic": "ChatGPT Pricing",
+        "note": "Business owners need to be careful when usage is almost at its limit. When ChatGPT hits its rolling cap, it will switch to a weaker model mid-conversation without warning, reducing the quality of output. This can cause issues if the content created is customer-facing."
+      },
+      {
+        "topic": "Cursor Team Pricing",
+        "note": "One complicated prompt using a frontier model can easily wipe out pooled usage across an entire team. Admins need to create per-user spend caps to avoid a single user impacting the entire organization."
+      },
+      {
+        "topic": "Wrike Alternatives",
+        "note": "Wrike makes you buy seats in blocks of five, and if your organization has more than 15 users, you're pushed into a much more expensive plan. If you have a smaller team with basic task tracking, a simple per-seat tool like ClickUp or Trello makes much more financial sense."
+      },
+      {
+        "topic": "Semrush Alternatives",
+        "note": "If you're looking to escape an expensive all-encompassing tool like Semrush, ensure you've done the proper financial calculations. Other tools may not cover the entire Semrush suite, so you may end up paying more after purchasing 3 or 4 new tool subscriptions."
+      },
+      {
+        "topic": "How to Get Off WordPress",
+        "note": "Getting off WordPress is one of the first sprints we complete with new clients. However, this requires a strict supervised process to ensure we don't lose hard-won search rankings."
+      },
+      {
+        "topic": "Mac Mini M6 for Local AI",
+        "note": "If you're buying a Mac mini to run local AI models, avoid the base memory configuration. Apple's memory can't be upgraded later, so you'll run out of capacity fast once you run larger models alongside everyday work."
+      },
+      {
+        "topic": "Stripe Alternatives",
+        "note": "Most business owners only compare Stripe's base swipe rate and overlook international card fees and chargeback costs. If a big share of your customers are overseas, run the numbers on those extra fees before switching processors."
+      },
+      {
+        "topic": "Debt Payoff Strategy",
+        "note": "Paying off your highest-interest debt first saves the most money, but may not have the biggest motivational impact. Knocking out a couple of smaller balances early gives people the momentum they need to actually stick with the plan."
+      },
+      {
+        "topic": "HOA Amenities & Due Diligence",
+        "note": "Resort-style pools and clubhouses look great on a tour, but aging equipment often leads to surprise special assessments after closing. Always review the reserve study and operating budget upfront before committing to a purchase."
+      },
+      {
+        "topic": "Skedda Alternatives for HOAs",
+        "note": "Skedda is built and priced for large corporate offices managing dozens of rooms, not an HOA booking a clubhouse and two pickleball courts. Most associations can handle amenity reservations for free inside their existing HOA portal."
+      }
+    ]
+  }
+}

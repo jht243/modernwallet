@@ -1,0 +1,37 @@
+{
+ "waiver_effective": "2026-12-18",
+ "musk_most_likely_tuesday": "2026-12-22",
+ "days_effective_to_tuesday": 4,
+ "days_effective_to_2026_12_31": 13,
+ "days_effective_to_claim_deadline_2028_12_31": 744,
+ "hold_examples_assuming_delivery_2026_12_22": [
+  {
+   "birth_year": 2026,
+   "five_year_mark": "2031-12-22",
+   "dec31_year_turns_17": "2043-12-31",
+   "earliest_sale_date": "2031-12-22",
+   "binding_rule": "five years"
+  },
+  {
+   "birth_year": 2020,
+   "five_year_mark": "2031-12-22",
+   "dec31_year_turns_17": "2037-12-31",
+   "earliest_sale_date": "2031-12-22",
+   "binding_rule": "five years"
+  },
+  {
+   "birth_year": 2014,
+   "five_year_mark": "2031-12-22",
+   "dec31_year_turns_17": "2031-12-31",
+   "earliest_sale_date": "2031-12-22",
+   "binding_rule": "five years"
+  },
+  {
+   "birth_year": 2012,
+   "five_year_mark": "2031-12-22",
+   "dec31_year_turns_17": "2029-12-31",
+   "earliest_sale_date": "2029-12-31",
+   "binding_rule": "age 17 year-end"
+  }
+ ]
+}
