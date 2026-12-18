@@ -9284,10 +9284,22 @@
           "at": "2026-12-18T16:50:06+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-18T16:57:51+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-18T16:33:47+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-18T16:57:51+00:00",
       "precheck": {
         "checkedAt": "2026-12-18T16:33:40+00:00",
         "checkedUrl": "https://kikoff.com/",
@@ -9365,7 +9377,12 @@
           }
         ],
         "recordedAt": "2026-12-18T16:50:06+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/kikoff/",
+      "commit": "efc8ca2a",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-18",
+      "bodyWords": 1700
     },
     {
       "vendor": "Divvy",
@@ -9402,10 +9419,22 @@
           "at": "2026-12-18T16:50:06+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-18T16:57:51+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-18T16:33:47+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-18T16:57:51+00:00",
       "precheck": {
         "checkedAt": "2026-12-18T16:33:40+00:00",
         "checkedUrl": "https://www.bill.com/product/spend-and-expense",
@@ -9476,7 +9505,12 @@
           }
         ],
         "recordedAt": "2026-12-18T16:50:06+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/divvy/",
+      "commit": "efc8ca2a",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-18",
+      "bodyWords": 1700
     },
     {
       "vendor": "Chase",
@@ -10683,10 +10717,22 @@
           "at": "2026-12-18T16:50:06+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-18T16:57:51+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-18T16:33:47+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-18T16:57:51+00:00",
       "precheck": {
         "checkedAt": "2026-12-18T16:33:40+00:00",
         "checkedUrl": "https://trustandwill.com/pricing",
@@ -10743,7 +10789,12 @@
           }
         ],
         "recordedAt": "2026-12-18T16:50:06+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/trust-and-will/",
+      "commit": "efc8ca2a",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-18",
+      "bodyWords": 1700
     },
     {
       "vendor": "Found",
