@@ -3,20 +3,8 @@
  "rows": [],
  "cut": [
   {
-   "domain": "toolify.ai",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "poe.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "thedefiant.io",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "moneysavingexpert.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "koinly.io",
+   "why": "category 4 \u2014 crypto tax software, not a trading tool"
   }
  ]
 }

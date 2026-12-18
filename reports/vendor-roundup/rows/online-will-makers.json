@@ -3,28 +3,12 @@
  "rows": [],
  "cut": [
   {
-   "domain": "thelegalpractice.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "help.trustandwill.com",
+   "why": "category 1 \u2014 help-center subdomain of Trust & Will, already listed at trustandwill.com"
   },
   {
-   "domain": "willsandtrustsguide.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "clark.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "uslegalwills.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "moneycrashers.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "retirementliving.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "justanswer.com",
+   "why": "category 1 \u2014 expert Q&A marketplace, no will product of its own"
   }
  ]
 }

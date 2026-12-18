@@ -3,16 +3,12 @@
  "rows": [],
  "cut": [
   {
-   "domain": "investorsobserver.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "blog.preferredtrustcompany.com",
+   "why": "category 1 \u2014 blog subdomain, no custodial Roth product verified"
   },
   {
-   "domain": "rothira.kids",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "clevergirlfinance.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "advice.metrocu.org",
+   "why": "category 1 \u2014 advice-article subdomain, no custodial Roth product verified"
   }
  ]
 }

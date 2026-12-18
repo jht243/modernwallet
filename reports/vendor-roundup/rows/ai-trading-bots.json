@@ -1,22 +1,22 @@
 {
  "slug": "best-ai-trading-bots",
- "rows": [],
+ "rows": [
+  {
+   "name": "OctoBot",
+   "domain": "octobot.cloud",
+   "url": "https://www.octobot.cloud/",
+   "values": [
+    "Crypto investors wanting automated strategies and theme baskets on their own exchange",
+    "Free plan; $9.99/month; $29.99/month (7-day trials on paid plans)",
+    "Automated execution through your own exchange account (OKX, BingX, Binance US, MEXC listed)",
+    "Crypto strategies and baskets"
+   ]
+  }
+ ],
  "cut": [
   {
-   "domain": "innotechtoday.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "python.plainenglish.io",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "fxstreet.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "uk.investing.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "avatrade.com",
+   "why": "category 4 \u2014 forex/CFD broker, not an AI trading bot"
   }
  ]
 }

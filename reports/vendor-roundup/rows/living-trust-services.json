@@ -1,18 +1,24 @@
 {
  "slug": "best-living-trust-services",
- "rows": [],
+ "rows": [
+  {
+   "name": "SimplyTrust",
+   "domain": "simplytrust.com",
+   "url": "https://simplytrust.com/",
+   "values": [
+    "SimplyTrust",
+    "$12/month listed for revocable living trust",
+    "Separate pour-over will form; not stated as included",
+    "Links to funding articles; no funding service stated",
+    "Not published",
+    "No; site says it is not a law firm"
+   ]
+  }
+ ],
  "cut": [
   {
-   "domain": "bryanfagan.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "trustpointinc.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "eforms.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "store.nolo.com",
+   "why": "category 1 \u2014 Nolo store subdomain; Nolo already listed at nolo.com"
   }
  ]
 }

@@ -1,18 +1,17 @@
 {
  "slug": "best-tax-preparation-services-for-freelancers",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "smartservicesla.org",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "meruaccounting.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "taxslayerpro.com",
-   "why": "category 4 \u2014 software sold to tax preparers, not a filing service for freelancers (consumer product is taxslayer.com)"
+   "name": "FreeTaxUSA",
+   "domain": "freetaxusa.com",
+   "url": "https://www.freetaxusa.com/",
+   "values": [
+    "DIY software; paid pro support add-on",
+    "Federal $0 incl. Schedule C and SE forms; state $15.99",
+    "Not published",
+    "Freelancers and sole proprietors who file themselves"
+   ]
   }
- ]
+ ],
+ "cut": []
 }

@@ -1,26 +1,18 @@
 {
  "slug": "best-money-market-accounts",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "advisoryhq.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "supermoney.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "chasethedollar.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "annuityexpertadvice.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "thestreet.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "Beacon Bank",
+   "domain": "beaconbank.com",
+   "url": "https://www.beaconbank.com/personal/in-branch-banking/money-markets",
+   "values": [
+    "3.20% APY (3.154% rate) on balances of $25,000+, per its rate notice as of Dec 2026",
+    "$10 Personal MMA, waived at $2,500 average balance; none on Relationship MMA",
+    "$25 opening deposit",
+    "Not published on the product page",
+    "Yes, check writing on money market accounts"
+   ]
   }
- ]
+ ],
+ "cut": []
 }

@@ -1,22 +1,18 @@
 {
  "slug": "best-net-worth-tracker",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "myassets.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "myonlinetraininghub.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "money.ca",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "wayfinderhomesllc.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "iPulse My Wealth",
+   "domain": "ipulseai.com",
+   "url": "https://ipulseai.com/my-wealth",
+   "values": [
+    "Base $19/month (7 assets); Pro x1 $99/month (150 assets)",
+    "AI forecasts for covered assets; allocation and fund-fee calculators",
+    "Tracks property and debt; balances entered by hand",
+    "Retirement withdrawal modeling calculator",
+    "Multi-currency users who enter balances manually; no bank login needed"
+   ]
   }
- ]
+ ],
+ "cut": []
 }

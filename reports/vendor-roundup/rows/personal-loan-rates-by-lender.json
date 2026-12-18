@@ -1,14 +1,18 @@
 {
  "slug": "personal-loan-rates-by-lender",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "wsj.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "creditinfocenter.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "Alliant Credit Union",
+   "domain": "alliantcreditunion.org",
+   "url": "https://www.alliantcreditunion.org/loans/personal-loans",
+   "values": [
+    "Borrowers wanting same-day funding at credit union rates",
+    "$1,000 up to $100,000",
+    "Not published on the loan page",
+    "No origination fees",
+    "Typically same-day deposit"
+   ]
   }
- ]
+ ],
+ "cut": []
 }

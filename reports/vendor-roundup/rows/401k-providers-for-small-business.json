@@ -1,10 +1,18 @@
 {
  "slug": "best-401k-providers-for-small-business",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "forum.whitecoatinvestor.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "Simply Retirement by Principal",
+   "domain": "simplyretirement.com",
+   "url": "https://www.simplyretirement.com/business-owners",
+   "values": [
+    "Businesses with fewer than 100 employees wanting flat-fee recordkeeping",
+    "From $145/month with a TPA; $185/month bundled plus $500 one-time setup",
+    "$6 per participant per month",
+    "Payroll integration through the Ubiquity dashboard",
+    "Not published"
+   ]
   }
- ]
+ ],
+ "cut": []
 }

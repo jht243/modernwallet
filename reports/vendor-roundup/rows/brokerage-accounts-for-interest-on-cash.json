@@ -3,16 +3,8 @@
  "rows": [],
  "cut": [
   {
-   "domain": "brokerlistings.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "moneywise.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "elitetrader.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "domain": "trading212.com",
+   "why": "category 4 \u2014 interest quoted on GBP cash, UK offering"
   }
  ]
 }

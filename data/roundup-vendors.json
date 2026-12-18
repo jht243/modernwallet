@@ -347,6 +347,18 @@
       "Forex, CFDs, indexes, futures, metals via 400+ brokers; US eligibility not stated"
      ],
      "added": "2026-11-13"
+    },
+    {
+     "name": "OctoBot",
+     "domain": "octobot.cloud",
+     "url": "https://www.octobot.cloud/",
+     "values": [
+      "Crypto investors wanting automated strategies and theme baskets on their own exchange",
+      "Free plan; $9.99/month; $29.99/month (7-day trials on paid plans)",
+      "Automated execution through your own exchange account (OKX, BingX, Binance US, MEXC listed)",
+      "Crypto strategies and baskets"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -1062,6 +1074,19 @@
       "Not published"
      ],
      "added": "2026-12-09"
+    },
+    {
+     "name": "Beacon Bank",
+     "domain": "beaconbank.com",
+     "url": "https://www.beaconbank.com/personal/in-branch-banking/money-markets",
+     "values": [
+      "3.20% APY (3.154% rate) on balances of $25,000+, per its rate notice as of Dec 2026",
+      "$10 Personal MMA, waived at $2,500 average balance; none on Relationship MMA",
+      "$25 opening deposit",
+      "Not published on the product page",
+      "Yes, check writing on money market accounts"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -1439,6 +1464,19 @@
       "Compliance testing handled; Safe Harbor plans skip nondiscrimination testing"
      ],
      "added": "2026-10-28"
+    },
+    {
+     "name": "Simply Retirement by Principal",
+     "domain": "simplyretirement.com",
+     "url": "https://www.simplyretirement.com/business-owners",
+     "values": [
+      "Businesses with fewer than 100 employees wanting flat-fee recordkeeping",
+      "From $145/month with a TPA; $185/month bundled plus $500 one-time setup",
+      "$6 per participant per month",
+      "Payroll integration through the Ubiquity dashboard",
+      "Not published"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -1764,6 +1802,19 @@
       "Free tracker with no bank login; CSV import"
      ],
      "added": "2026-11-09"
+    },
+    {
+     "name": "iPulse My Wealth",
+     "domain": "ipulseai.com",
+     "url": "https://ipulseai.com/my-wealth",
+     "values": [
+      "Base $19/month (7 assets); Pro x1 $99/month (150 assets)",
+      "AI forecasts for covered assets; allocation and fund-fee calculators",
+      "Tracks property and debt; balances entered by hand",
+      "Retirement withdrawal modeling calculator",
+      "Multi-currency users who enter balances manually; no bank login needed"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -2551,6 +2602,20 @@
       "Not stated; describes itself as a document preparation service"
      ],
      "added": "2026-11-10"
+    },
+    {
+     "name": "SimplyTrust",
+     "domain": "simplytrust.com",
+     "url": "https://simplytrust.com/",
+     "values": [
+      "SimplyTrust",
+      "$12/month listed for revocable living trust",
+      "Separate pour-over will form; not stated as included",
+      "Links to funding articles; no funding service stated",
+      "Not published",
+      "No; site says it is not a law firm"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -3465,6 +3530,19 @@
       "Not published"
      ],
      "added": "2026-12-09"
+    },
+    {
+     "name": "Alliant Credit Union",
+     "domain": "alliantcreditunion.org",
+     "url": "https://www.alliantcreditunion.org/loans/personal-loans",
+     "values": [
+      "Borrowers wanting same-day funding at credit union rates",
+      "$1,000 up to $100,000",
+      "Not published on the loan page",
+      "No origination fees",
+      "Typically same-day deposit"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -4636,6 +4714,18 @@
       "Single all-in OneFee rate; paperless factoring software"
      ],
      "added": "2026-12-17"
+    },
+    {
+     "name": "Porter Freight Funding",
+     "domain": "porterfreightfunding.com",
+     "url": "https://porterfreightfunding.com/",
+     "values": [
+      "Freight factoring and fuel cards for trucking companies",
+      "Not published",
+      "Same-day funding; funds loaded to card until 8 p.m. daily",
+      "Not published"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
@@ -6809,6 +6899,18 @@
       "Freelancers, gig workers and sole proprietors who want to file themselves"
      ],
      "added": "2026-11-08"
+    },
+    {
+     "name": "FreeTaxUSA",
+     "domain": "freetaxusa.com",
+     "url": "https://www.freetaxusa.com/",
+     "values": [
+      "DIY software; paid pro support add-on",
+      "Federal $0 incl. Schedule C and SE forms; state $15.99",
+      "Not published",
+      "Freelancers and sole proprietors who file themselves"
+     ],
+     "added": "2026-12-18"
     }
    ]
   },
