@@ -243,6 +243,8 @@ table) and retires the cuts. Idempotent. **Never edit the rows by hand; never ed
 
 ### Phase 4b — Build new roundups (verticals that cleared the floor)
 
+**‼️ RESEARCH RUNS IN `MAIN` — ZERO AD-HOC RESEARCH SUBAGENTS (fleet fix 2026-12-18, after run #7148 skipped 9 verticals "blocked by auto mode").** Claude `auto` permission mode refuses any `Agent(...)` call that spawns an unregistered research subagent or carries API keys/secrets (`SUPABASE_*`, `PLACEMENT_CRON_SECRET`, `DATAFORSEO_B64`) in its prompt. So: never spawn a custom "research" subagent and never paste a key into an `Agent(...)` prompt. Do ALL Phase 4a vendor checks and Phase 4b STEP 1 field research directly in **`MAIN`** with `WebSearch`, `WebFetch` (`<= 3` in parallel), Chrome-UA `curl` and `https://r.jina.ai/https://<domain>/`, and run `add_research_vendors.py` and the Phase 1b radar call from `MAIN`. Only the named `.claude/agents/*` Mindmap workers (`mindmap-build`, `mindmap-chart-review`, `mindmap-write`, `mindmap-audit`; `model: "sonnet"`, `run_in_background: false`) may be spawned, and they receive ONLY repo-relative artifact paths (e.g. `reports/vendor-roundup/research/<vertical>.json`), never secrets. A vertical left unresearched because a subagent was refused is a routine defect: research it in `MAIN` in the same run, and if any vertical is still not researched at the end, send `--status failure` naming it (never `success`).
+
 **‼️ STEP 1 OF EVERY NEW ROUNDUP — RESEARCH AND FILL IT (owner rule 2026-10-11).** Before any prose:
 1. **Research the field**, not just the pool: the category's SERP roster, WebSearch for "best
    <category>", "<category> companies/providers", and the incumbents named on the pages that rank

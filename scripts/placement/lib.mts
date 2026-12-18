@@ -59,6 +59,28 @@ export async function select(query: string): Promise<any[]> {
   if (!r.ok) throw new Error(`${TABLE} read ${r.status}: ${await r.text()}`);
   return r.json();
 }
+/** Paged read (PostgREST Range) so no vertical is silently cut off at one page. */
+export async function selectAll(query: string, pageSize = 500): Promise<any[]> {
+  const out: any[] = [];
+  for (let offset = 0; ; offset += pageSize) {
+    const r = await fetch(q(query), {
+      headers: h({ Range: `${offset}-${offset + pageSize - 1}` }),
+    });
+    if (!r.ok) throw new Error(`${TABLE} read ${r.status}: ${await r.text()}`);
+    const chunk: any[] = await r.json();
+    out.push(...chunk);
+    if (chunk.length < pageSize) break;
+  }
+  return out;
+}
+/** Unemailed first-touch runway (low-runway replenishment rule 2026-12-15). Read-only. */
+export async function unemailedRunway(): Promise<{ listedTotal: number; withEmail: number }> {
+  const rows = await selectAll(
+    `select=domain,primary_email&roundup_slug=not.is.null&status=in.(new,researching)&site_kind=in.(vendor,unknown)`,
+  );
+  const withEmail = rows.filter((r) => Boolean(r.primary_email && String(r.primary_email).trim())).length;
+  return { listedTotal: rows.length, withEmail };
+}
 export async function patch(domain: string, fields: Record<string, unknown>): Promise<number> {
   const r = await fetch(q(`domain=eq.${encodeURIComponent(normalizeDomain(domain))}`), {
     method: "PATCH", headers: h({ Prefer: "return=representation" }),
@@ -83,6 +105,6 @@ export async function insertMissing(rows: Array<Record<string, unknown>>): Promi
  * required. The routine reviews every 'unknown' row on its homepage and CUTS the publishers
  * (cut[] -> status 'dead'). 'publisher' rows are already dead.
  */
-export const qualified = (vertical: string) => select(
+export const qualified = (vertical: string) => selectAll(
   `select=*&vertical=eq.${encodeURIComponent(vertical)}&site_kind=in.(vendor,unknown)&status=not.in.(dead,suppressed)` +
-  `&order=priority.desc.nullslast,serp_rank.asc.nullslast,first_seen.asc&limit=500`);
+  `&order=priority.desc.nullslast,serp_rank.asc.nullslast,first_seen.asc`);

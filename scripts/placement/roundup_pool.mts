@@ -12,7 +12,7 @@
  *   SUPABASE_URL=… SUPABASE_SERVICE_ROLE_KEY=… npx -y tsx scripts/placement/roundup_pool.mts
  */
 import { mkdirSync, writeFileSync } from "node:fs";
-import { config, listedDomains, normalizeDomain, qualified, requireSupabase, roundup, type Vertical } from "./lib.mts";
+import { config, listedDomains, normalizeDomain, qualified, requireSupabase, roundup, unemailedRunway, type Vertical } from "./lib.mts";
 
 requireSupabase();
 const BUILD_FLOOR = 4;
@@ -35,11 +35,13 @@ for (const v of config.verticals as Vertical[]) {
   rows.push({ vertical: v.id, label: v.label, roundupSlug: v.roundupSlug, route, qualified: pool.length, listed: pool.length - missing.length, missing });
 }
 
+const unemailed = await unemailedRunway();
 mkdirSync("reports/vendor-roundup", { recursive: true });
-writeFileSync("reports/vendor-roundup/pool.json", JSON.stringify({ generated: new Date().toISOString(), rows }, null, 2) + "\n");
+writeFileSync("reports/vendor-roundup/pool.json", JSON.stringify({ generated: new Date().toISOString(), unemailedRunway: unemailed, rows }, null, 2) + "\n");
 console.log("vertical | route | qualified | listed | missing | slug");
 for (const r of rows) console.log(`${r.vertical} | ${r.route} | ${r.qualified} | ${r.listed} | ${r.missing.length} | ${r.roundupSlug ?? "—"}${r.note ? " | " + r.note : ""}`);
 const enrich = rows.filter((r) => r.route === "ENRICH");
 const build = rows.filter((r) => r.route === "BUILD");
 console.log(`\nENRICH ${enrich.length} verticals (${enrich.reduce((n, r) => n + r.missing.length, 0)} rows) · BUILD ${build.length} · ACCRUE ${rows.length - enrich.length - build.length}`);
+console.log(`Unemailed listed runway (roundup_slug IS NOT NULL): ${unemailed.listedTotal} total (${unemailed.withEmail} with email)`);
 console.log("→ reports/vendor-roundup/pool.json");
