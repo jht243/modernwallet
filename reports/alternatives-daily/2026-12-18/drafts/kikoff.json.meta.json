@@ -1,0 +1,472 @@
+{
+ "slug": "kikoff",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1933,
+ "floor": 1500,
+ "input_tokens": 29847,
+ "output_tokens": 4087,
+ "thinking_tokens": null,
+ "cached_tokens": 17561,
+ "est_cost_usd": 0.0259,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 8 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Instead of granting immediate spending power, Self holds your monthly payments i'; 'Self requires no hard pull on credit to open, but the funds remain locked until '; 'That matters if you cannot sustain the $35 monthly cash outflow or need immediat'; 'However, Kikoff Basic is much cheaper at $5 per month compared to Credit Strong '"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1975,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 824,
+   "floor": 1500,
+   "ratio": 0.55,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    23,
+    14,
+    0
+   ],
+   "applied": [
+    {
+     "id": "rows[2].bestFit",
+     "quote": "Everyday debit-style spending secured by your own deposit with no monthly fee",
+     "replacement": "Secured credit card with no annual fees, no interest, and no minimum deposit",
+     "type": "unsupported",
+     "why": "SOURCE states secured credit card with no annual fees and no minimum deposit."
+    },
+    {
+     "id": "rows[3].bestFit",
+     "quote": "Reporting existing monthly media and subscription charges on a dedicated virtual card",
+     "replacement": "Reporting subscription charges on a Grow Mastercard to all three bureaus",
+     "type": "unsupported",
+     "why": "SOURCE does not mention media charges or a dedicated virtual card."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Card approval based on cash-flow underwriting with no credit score requirement",
+     "replacement": "Card reporting with no credit score needed and no annual or late fees",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cash-flow underwriting, only No Credit Score Needed."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Chime Credit Builder and Grow Credit do not offer rent reporting on their base tiers, meaning abandoning Kikoff to save a few dollars a month could force you to seek a separate, more expensive rent-reporting service.",
+     "replacement": "Chime Credit Builder does not list rent reporting, making Kikoff Basic the better fit for that specific feature.",
+     "type": "unsupported",
+     "why": "SOURCE does not state alternatives lack rent reporting on base tiers or mention external service costs."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Instead of granting immediate spending power, Self holds your monthly payments in a certificate of deposit account while reporting your payment history to Equifax, Experian, and TransUnion.",
+     "replacement": "Instead of granting immediate spending power, Self holds your monthly payments in a Credit Builder Account while reporting to Equifax, Experian, and TransUnion.",
+     "type": "unsupported",
+     "why": "SOURCE specifies Credit Builder Account, not certificate of deposit."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Chime Credit Builder is a secured credit card that links to a Chime checking account.",
+     "replacement": "Chime Credit Builder is a secured Chime credit card.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Chime Credit Builder links to a checking account."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Users control their spending limit by transferring money from their Chime account to the Credit Builder card, which acts as the collateral.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how spending limits are set or mention collateral transfers."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The trade-off is that Chime requires you to supply your own collateral upfront to fund spending, whereas Kikoff provides a reported revolving tradeline ($750 on Basic) without locking up personal cash reserves.",
+     "replacement": "While Chime operates as a secured card, Kikoff provides a reported tradeline ($750 on Basic) without requiring a security deposit.",
+     "type": "unsupported",
+     "why": "SOURCE states Chime has no minimum security deposit, not upfront collateral."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Grow Credit provides a virtual Mastercard designed specifically to pay for eligible monthly subscription services, reporting those on-time recurring payments to Equifax, Experian, and TransUnion.",
+     "replacement": "Grow Credit provides a Grow Mastercard that works with subscriptions, reporting payments to Equifax, Experian, and TransUnion.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify the Grow Mastercard is a virtual card."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "If you spend money on standard subscriptions each month, Grow Credit allows you to build credit on normal household bills without adding extra debt.",
+     "replacement": "If you pay for subscriptions each month, Grow Credit reports those payments to all three bureaus.",
+     "type": "unsupported",
+     "why": "SOURCE states subscriptions, not household bills or adding extra debt."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Credit Strong, a division of Austin Capital Bank, offers both revolving credit lines and installment credit-building accounts without a hard credit check.",
+     "replacement": "Credit Strong offers both revolving credit lines and installment credit-building accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Austin Capital Bank or no hard credit check for Credit Strong."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "TomoCredit issues a card built for building credit history using cash-flow underwriting rather than relying on conventional credit scores.",
+     "replacement": "TomoCredit issues a card stating No Credit Score Needed.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cash-flow underwriting, only No Credit Score Needed."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Unlike Kikoff, which provides a defined $750 to $3,500 tradeline for a clear monthly subscription fee between $5 and $35 with no credit check, TomoCredit evaluates applicant bank account balances and cash inflows to set terms.",
+     "replacement": "Unlike Kikoff, which provides a defined $750 to $3,500 tradeline for a monthly fee between $5 and $35 with no credit check, TomoCredit does not publish a subscription price on its page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state TomoCredit evaluates bank balances or cash inflows."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "This makes TomoCredit an option for individuals with strong bank account cash flow who want an active payment card rather than a closed-loop store tradeline.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention bank account cash flow or closed-loop store tradelines."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Kikoff remains the superior fit if you want a guaranteed revolving line of credit without a hard credit pull, no interest charges, and built-in rent reporting at a very low monthly cost.",
+     "replacement": "Kikoff remains a strong fit if you want a revolving line of credit with no credit check, no interest charges, and built-in rent reporting at $5 per month.",
+     "type": "unsupported",
+     "why": "SOURCE states No Credit Check, not guaranteed revolving line of credit."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Who This Is Not For: Kikoff and its alternatives are not suited for individuals looking for flexible, everyday purchasing lines to fund general retail or emergency expenses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not define retail or emergency purchasing exclusions."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Kikoff credit lines are closed-loop accounts meant exclusively for building payment history and purchasing items inside the Kikoff store or paying for reporting services.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Kikoff credit lines are closed-loop or mention a Kikoff store."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If you need a flexible open-loop card to buy groceries, gas, or general consumer goods, choose a secured card like Chime Credit Builder instead, or save your capital toward an emergency fund evaluated inside our [compound interest calculator](/investing/compound-interest-calculator/).",
+     "replacement": "You can also model long-term savings growth using our [compound interest calculator](/investing/compound-interest-calculator/).",
+     "type": "unsupported",
+     "why": "SOURCE does not mention open-loop cards, groceries, or gas purchases."
+    },
+    {
+     "id": "verdict",
+     "quote": "If your primary goal is minimizing recurring fees, Chime Credit Builder is the most cost-effective alternative because it charges $0 in annual fees and $0 in interest, though it requires funding your own spending balance.",
+     "replacement": "If your primary goal is minimizing recurring fees, Chime Credit Builder is the most cost-effective alternative in our model because it charges $0 in annual fees and $0 in interest.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Chime requires funding your own spending balance."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Self operates as an installment loan (for example, paying $35 per month for 24 months, with an APR of 15.69% and a $123 finance charge) where your monthly payments are held in a certificate of deposit and $717 is returned to you upon completion.",
+     "replacement": "Self operates as a Credit Builder Account (for example, paying $35 per month for 24 months, with an APR of 15.69% and a $123 finance charge) where funds are not spendable today and $717 is returned to you upon completion.",
+     "type": "unsupported",
+     "why": "SOURCE specifies Credit Builder Account, not certificate of deposit."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "No, Grow Credit uses a virtual Mastercard restricted to eligible subscription services and monthly media bills.",
+     "replacement": "No, Grow Credit uses a Grow Mastercard that works with subscriptions.",
+     "type": "unsupported",
+     "why": "SOURCE specifies a Grow Mastercard for subscriptions, not virtual or media bills."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Its Build Free plan has a $17 monthly limit, Build Starter allows $17 monthly, Grow Membership allows $50 monthly, and Accelerate allows up to $150 monthly.",
+     "replacement": "Its Build Free plan has a $17 monthly limit, Grow Membership has a $50 monthly limit, and Accelerate has a $150 monthly limit.",
+     "type": "unsupported",
+     "why": "SOURCE lists a $17 security deposit for Build Starter, not a $17 monthly limit."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "No, Credit Strong does not require a hard credit pull to open its accounts.",
+     "replacement": "Whether Credit Strong requires a hard credit pull is not stated in verified sources.",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Credit Strong requires a hard credit pull."
+    },
+    {
+     "id": "rows[0].bestFit",
+     "quote": "Low-cost revolving tradeline with rent reporting included",
+     "replacement": "Reported Kikoff tradeline with rent reporting included",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as low-cost or revolving."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "Building forced savings alongside an installment loan reported to all three bureaus",
+     "replacement": "Credit Builder Account reported to all three bureaus",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Self as forced savings or an installment loan."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Card reporting with no credit score needed and no annual or late fees",
+     "replacement": "No credit score needed with no annual or late fees",
+     "type": "unsupported",
+     "why": "SOURCE does not state TomoCredit is a card or reports."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "For a straight 12-month timeline, Kikoff Basic costs $60 in non-refundable monthly fees ($5 per month).",
+     "replacement": "For a straight 12-month timeline, Kikoff Basic costs $60 in monthly fees ($5 per month).",
+     "type": "unsupported",
+     "why": "SOURCE does not state Kikoff monthly fees are non-refundable."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Kikoff Basic includes rent reporting alongside its $750 revolving tradeline at that $5 price point.",
+     "replacement": "Kikoff Basic includes rent reporting alongside its $750 tradeline at that $5 price point.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as revolving."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Self operates as a credit-builder installment loan rather than a revolving store tradeline.",
+     "replacement": "Self operates as a Credit Builder Account rather than a Kikoff tradeline.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Self as an installment loan or Kikoff as revolving."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Compared to Kikoff Basic, which costs a flat $5 per month for a $750 revolving line without forced savings, Self builds an installment tradeline while accumulating a cash payout.",
+     "replacement": "Compared to Kikoff Basic, which costs a flat $5 per month for a $750 tradeline, Self operates a Credit Builder Account that returns $717 after 24 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as revolving or Self as an installment tradeline."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Payments are reported monthly to major credit bureaus, and the platform includes a Safer Credit Building automated payment feature.",
+     "replacement": "Payments are reported to major bureaus, and the platform includes a Safer Credit Building feature.",
+     "type": "unsupported",
+     "why": "SOURCE does not state reporting is monthly or Safer Credit Building is automated."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "While Chime operates as a secured card, Kikoff provides a reported tradeline ($750 on Basic) without requiring a security deposit.",
+     "replacement": "While Chime operates as a secured card, Kikoff provides a reported tradeline ($750 on Basic).",
+     "type": "unsupported",
+     "why": "SOURCE does not state Kikoff has no security deposit requirement."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "TomoCredit issues a card stating No Credit Score Needed.",
+     "replacement": "TomoCredit states No Credit Score Needed on its page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state TomoCredit is a card."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Kikoff remains a strong fit if you want a revolving line of credit with no credit check, no interest charges, and built-in rent reporting at $5 per month.",
+     "replacement": "Kikoff remains a strong fit if you want a credit tradeline with no credit check, no interest charges, and built-in rent reporting at $5 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as a revolving line of credit."
+    },
+    {
+     "id": "verdict",
+     "quote": "To take your next concrete step, review your budget to determine whether you can commit $35 a month to a savings-and-installment product like Self, or pick Kikoff Basic at $5 a month if your main objective is adding a low-cost tradeline with rent reporting.",
+     "replacement": "To take your next concrete step, review your budget to determine whether you can commit $35 a month to a Credit Builder Account like Self, or pick Kikoff Basic at $5 a month if your main objective is adding a tradeline with rent reporting.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Self as an installment product or Kikoff as low-cost."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Yes, Kikoff Basic reports its $750 revolving credit line to Equifax, Experian, and TransUnion.",
+     "replacement": "Yes, Kikoff Basic reports its $750 tradeline to Equifax, Experian, and TransUnion.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as a revolving credit line."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Kikoff provides an open revolving line of credit starting at $750 for $5 a month without an installment savings payout.",
+     "replacement": "Kikoff provides a tradeline starting at $750 for $5 a month without funds returned after the term.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Kikoff as revolving or Self as installment savings."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2227
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13095
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-18T16:51:04+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-18/kikoff.findings.txt",
+    "applied": [
+     {
+      "id": "intro",
+      "quote": "Self, Chime Credit Builder, Grow Credit, Credit Strong, and TomoCredit are readable options if you want an alternative to [Kikoff](https://kikoff.com/).",
+      "replacement": "Self, Chime Credit Builder, Grow Credit, Credit Strong and TomoCredit are the main alternatives to Kikoff, whose Basic plan lists at $5 per month.",
+      "type": "Process leak: readable options",
+      "why": "Process leak from scout fetch; fails first-read test."
+     },
+     {
+      "id": "rows[5].pricing",
+      "quote": "Quote-based; no public price listed on page ($0 annual, late, or foreign fees stated)",
+      "replacement": "No subscription price published; $0 annual, late and foreign transaction fees stated",
+      "type": "TomoCredit misdescribed as quote-based",
+      "why": "TomoCredit states $0 fees and publishes no subscription price; not quote-based."
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "However, if you cannot sustain the $35 monthly cash outflow or need immediate access to cash, Self ties up more capital each month than Kikoff.",
+      "replacement": "However, Self ties up more capital each month than Kikoff. That matters if you cannot sustain the $35 monthly cash outflow or need immediate access to cash.",
+      "type": "Sentence length rhythm split",
+      "why": "Split sentence over 30 words into two plain sentences."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "Payments are reported to major bureaus, and the platform includes a Safer Credit Building feature.",
+      "replacement": "Payments are reported to major bureaus, and Chime includes a Safer Credit Building feature.",
+      "type": "Coy abstraction: the platform",
+      "why": "Forbidden abstract reference to named subject."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "Its MAGNUM installment line starts from $16 per month for credit accounts spanning $1,000 to $25,000, while its standard Instal product lists at $28 per month for a $1,010 account with an example APR of 15.61%.",
+      "replacement": "Its MAGNUM installment line starts from $16 per month for credit accounts spanning $1,000 to $25,000. Its standard Instal product lists at $28 per month for a $1,010 account with an example APR of 15.61%.",
+      "type": "Overloaded sentence over 30 words",
+      "why": "Split into two concise plain sentences."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "However, TomoCredit does not publish a standard self-serve monthly subscription price on its main public pricing page, making specific long-term maintenance costs quote-based.",
+      "replacement": "No subscription price is published on its page, while $0 annual, late and foreign transaction fees are stated.",
+      "type": "TomoCredit misdescribed as quote-based",
+      "why": "Source shows no subscription price published, not quote-based."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "You can also model long-term savings growth using our [compound interest calculator](/investing/compound-interest-calculator/).",
+      "replacement": "You can also model long-term savings growth using our [compound interest calculator](/investing/compound-interest-calculator/). Who this is not for: readers who cannot sustain a $35 monthly outlay for Self, or who need a card with spending power, are not served by a $750 tradeline.",
+      "type": "Missing Who This Is Not For element",
+      "why": "Required element missing from stillBetterFit.body."
+     },
+     {
+      "id": "verdict",
+      "quote": "If you want your monthly cash outlay to accumulate into a lump-sum savings payout at the end of the term, Self is the better alternative despite its $35 monthly payment requirement and $123 net finance charge.",
+      "replacement": "Self fits people who want payments returned as a lump sum, despite its $35 monthly payment requirement and $123 net finance charge.",
+      "type": "Advice phrasing: better alternative",
+      "why": "Advice rule forbids 'better alternative'; use 'fits people who'."
+     },
+     {
+      "id": "verdict",
+      "quote": "What Would Change Our Answer: Our recommendation would flip in favor of Kikoff across all categories if competitors introduce monthly maintenance charges or if Kikoff lowers its $20 and $35 upper-tier prices. Conversely, if Chime begins charging card maintenance fees or if Grow Credit eliminates its free and $3.99 starter plans, Kikoff Basic's $5 monthly fee would become the uncontested entry-level benchmark across the entire credit-building sector.",
+      "replacement": "What would change our answer: if Chime added a monthly fee above $5, the 12-month ranking would change. Kikoff Basic fits people who want rent reporting at $5 a month.",
+      "type": "Advice framing and ungrounded counterexample logic",
+      "why": "Replace recommendation wording and tie directly to modeled numbers."
+     },
+     {
+      "id": "verdict",
+      "quote": "To take your next concrete step, review your budget to determine whether you can commit $35 a month to a Credit Builder Account like Self, or pick Kikoff Basic at $5 a month if your main objective is adding a tradeline with rent reporting.",
+      "replacement": "Testing recurring monthly outlays inside our [50/30/20 budget calculator](/budget/50-30-20-budget-calculator/) shows how these payment commitments align with existing cash flow.",
+      "type": "Advice directives: review your budget to determine, pick",
+      "why": "End on neutral next-action sentence linking budget calculator."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "chooseSection.body",
+      "quote": "| Workload Scenario | Kikoff (Basic) | Self ($35/mo plan) | Chime Credit Builder | Grow Credit (Starter) | Credit Strong (Revolv) | Lowest-Cost Pick | | --- | --- | --- | --- | --- | --- | --- | | Six months | $30.00 | $210.00 | $0.00 | $23.94 | $90.00 | Chime Credit Builder ($0.00) | | Twelve months | $60.00 | $420.00 | $0.00 | $47.88 | $180.00 | Chime Credit Builder ($0.00) | | Twenty-four months | $120.00 | $840.00 ($123 net) | $0.00 | $95.76 | $360.00 | Chime Credit Builder ($0.00) | For a straight 12-month timeline, Kikoff Basic costs $60 in monthly fees ($5 per month). Grow Credit Build Starter costs $47.88 when paid monthly at $3.99 per month, or $39.99 on an annual billing schedule, alongside a refundable $17 deposit returned after the 12-month term. Credit Strong Revolv costs $180 across 12 months at $15 per month. Self requires paying $420 over 12 months on its $35 per month tier, or $840 across 24 months, but returns $717 at the end of the 24-month term, making the actual net finance charge $123. When evaluating an installment loan program, our [personal loan calculator](/personal-loan/) can help you map out the difference between paying finance charges on an installment product versus using zero-interest revolving accounts. Walk away from a switch if your primary goal is reporting your monthly rent payments to Equifax and TransUnion for a flat $5 per month fee. Kikoff Basic includes rent reporting alongside its $750 tradeline at that $5 price point. Chime Credit Builder does not list rent reporting, making Kikoff Basic the better fit for that specific feature.",
+      "finding": "Table column label, missing notes on Self/Chime, and link path correction",
+      "why": "Label Self payments made, Lowest Fee, add note on Self returned funds and Chime deposit.",
+      "replacement": "| Workload Scenario | Kikoff (Basic) | Self ($35/mo, payments made) | Chime Credit Builder | Grow Credit (Starter) | Credit Strong (Revolv) | Lowest Fee | | --- | --- | --- | --- | --- | --- | --- | | Six months | $30.00 | $210.00 | $0.00 | $23.94 | $90.00 | Chime Credit Builder ($0.00) | | Twelve months | $60.00 | $420.00 | $0.00 | $47.88 | $180.00 | Chime Credit Builder ($0.00) | | Twenty-four months | $120.00 | $840.00 ($123 net) | $0.00 | $95.76 | $360.00 | Chime Credit Builder ($0.00) | Note: Self payments are returned at term end (24 months, $717 returned, $123 finance charge) and Chime's secured balance is the cardholder's own money. For a straight 12-month timeline, Kikoff Basic costs $60 in monthly fees ($5 per month). Grow Credit Build Starter costs $47.88 when paid monthly at $3.99 per month, or $39.99 on an annual billing schedule, alongside a refundable $17 deposit returned after the 12-month term. Credit Strong Revolv costs $180 across 12 months at $15 per month. Self requires paying $420 over 12 months on its $35 per month tier, or $840 across 24 months, but returns $717 at the end of the 24-month term, making the actual net finance charge $123. When evaluating an installment loan program, our [personal loan calculator](/personal-loan-calculator/) can help you map out the difference between paying finance charges on an installment product versus using zero-interest revolving accounts. Walk away from a switch if your primary goal is reporting your monthly rent payments to Equifax and TransUnion for a flat $5 per month fee. Kikoff Basic includes rent reporting alongside its $750 tradeline at that $5 price point. Chime Credit Builder does not list rent reporting, making Kikoff Basic the better fit for that specific feature.",
+      "reason": "replacement adds [\"Chime's\"] not in SOURCE"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      8
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": [
+      {
+       "id": "alternatives[0].body",
+       "quote": "Instead of granting immediate spending power, Self holds your monthly payments in a Credit Builder Account while reporting to Equifax, Experian, and TransUnion.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[0].body",
+       "quote": "Self requires no hard pull on credit to open, but the funds remain locked until completion.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[0].body",
+       "quote": "That matters if you cannot sustain the $35 monthly cash outflow or need immediate access to cash.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[3].body",
+       "quote": "However, Kikoff Basic is much cheaper at $5 per month compared to Credit Strong Revolv's $15 monthly fee.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[4].body",
+       "quote": "Its documentation highlights that no credit score is needed to qualify.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "stillBetterFit.body",
+       "quote": "Kikoff remains a strong fit if you want a credit tradeline with no credit check, no interest charges, and built-in rent reporting at $5 per month.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "stillBetterFit.body",
+       "quote": "Who this is not for: readers who cannot sustain a $35 monthly outlay for Self, or who need a card with spending power, are not served by a $750 tradeline.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "verdict",
+       "quote": "Self fits people who want payments returned as a lump sum, despite its $35 monthly payment requirement and $123 net finance charge.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      }
+     ]
+    },
+    "words": 1933,
+    "flags": [
+     "claim check: 8 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Instead of granting immediate spending power, Self holds your monthly payments i'; 'Self requires no hard pull on credit to open, but the funds remain locked until '; 'That matters if you cannot sustain the $35 monthly cash outflow or need immediat'; 'However, Kikoff Basic is much cheaper at $5 per month compared to Credit Strong '"
+    ]
+   }
+  ]
+ },
+ "seconds": 301.0,
+ "response_id": "gGEla-nOEKec_uMPqeCtuA4",
+ "generated_at": "2026-12-18T16:43:23+0000"
+}

@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Gentreo provides family estate planning resources and software solutions. On the primary pages evaluated, Gentreo lists free, customized sales and educational resources, but does not publish a standard consumer subscription or one-time purchase price.",
+   "problem": "Factual mischaracterization. The Gentreo page read (gentreo.com) is the 'Gentreo for Business' employer/financial-institution page. 'Free, customized sales and educational resources' are marketing materials given to partner organizations, not a consumer feature, and the row bestFit 'Users exploring customized sales and educational resources' is wrong. The page offers seat licensing and referral discounts to organizations; no consumer price was read.",
+   "fix": "Describe Gentreo accurately (employer/member benefit with seat licensing or referral discounts, contact partnerships for pricing) or drop it and swap in a readable consumer alternative; fix the table row and the Gentreo section.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Trust & Will is the stronger option when an individual or couple owns real estate ... Trust & Will is not the right choice for individuals who only need a straightforward, bare-bones will ... spending $199 on Trust & Will is unnecessary ... Our recommendation would flip ... it would become the definitive pick",
+   "problem": "Advice/recommendation wording ('stronger option', 'not the right choice', 'unnecessary', 'recommendation', 'definitive pick', 'Lowest-Cost Pick' column) directed at a reader's situation; the site adapter forbids it.",
+   "fix": "Rewrite as 'fits people who...' statements with prices: 'The Trust Plan fits people who want a revocable living trust at a published $499; the $199 Will Plan costs $129.05 more than US Legal Wills Essentials.' Rename the column 'Lowest Price' and 'recommendation would flip' to 'what would change our answer'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "| Two adults, separate wills | $398.00 | $258.00 ($229 couple) | $139.90 | $0.00 |",
+   "problem": "Trust & Will's pricing page (trustandwill.com/pricing) has an Individual/Couple toggle and states a couples plan covers documents for both partners; the couple price was not read. The page models T&W as two individual plans and compares it with LegalZoom's published couple price ($229), an uneven comparison. All other numbers replay correctly (199/398/796; 129/258/516; 69.95/139.90/279.80; savings 70/129.05/199; 398-229=169).",
+   "fix": "State that Trust & Will also sells a couple option whose price was not read, or compute the two-adult row only for plans with published couple prices; add the caveat to the FAQ on LegalZoom.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "You can also review our general directory of [comparison hub](/compare/) and [related comparisons](/compare/) to evaluate financial tools.",
+   "problem": "Same URL linked twice in one sentence with awkward anchor text; also FreeWill 'is not a law firm' is stated twice in one paragraph (restatement).",
+   "fix": "Keep one /compare/ link ('our [comparison hub](/compare/)'); delete the repeated FreeWill sentence.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "14 sentences over 30 words (up to 39); sentences 13-21 all in the 15+ band",
+   "problem": "Overloaded sentences and near-monotone rhythm (83 sentences, band split 1/21/61, max single-band run 9, just under the 10-run fail).",
+   "fix": "Break the longest sentences in the modeling paragraph and Ethos and Gentreo sections into two; add a few short sentences.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "(no file) reports/alternatives-daily/2026-12-18/<slug>-sources.json",
+   "problem": "Page rule 4 requires the per-page sources file with vendor source URLs and check date; it does not exist. Auditor verified against prompts/<slug>.facts.md and live fetch_page.py output instead.",
+   "fix": "Write <slug>-sources.json listing each vendor source URL fetched on 2026-12-18 (no links on the page).",
+   "hard_blocker": false
+  }
+ ]
+}

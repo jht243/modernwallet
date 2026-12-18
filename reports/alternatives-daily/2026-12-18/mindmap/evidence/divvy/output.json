@@ -1,0 +1,219 @@
+{
+  "mode": "saas-tco",
+  "subject": "Divvy",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Divvy"
+  ],
+  "scenarios": [
+    {
+      "scenario": "10-person team",
+      "lowestCostVendor": "Divvy",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Divvy": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "BILL Spend & Expense",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Free": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Plus": {
+          "monthlyUsd": 150.0,
+          "annualUsd": 1800.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": -150.0,
+          "savingsVsSubjectAnnualUsd": -1800.0
+        },
+        "Brex Essentials": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Brex Premium": {
+          "monthlyUsd": 120.0,
+          "annualUsd": 1440.0,
+          "plan": "Premium",
+          "savingsVsSubjectMonthlyUsd": -120.0,
+          "savingsVsSubjectAnnualUsd": -1440.0
+        },
+        "Expensify Collect": {
+          "monthlyUsd": 50.0,
+          "annualUsd": 600.0,
+          "plan": "Collect",
+          "savingsVsSubjectMonthlyUsd": -50.0,
+          "savingsVsSubjectAnnualUsd": -600.0
+        },
+        "Capital One Spark Cash Plus": {
+          "monthlyUsd": 12.5,
+          "annualUsd": 150.0,
+          "plan": "$150 annual fee",
+          "savingsVsSubjectMonthlyUsd": -12.5,
+          "savingsVsSubjectAnnualUsd": -150.0
+        }
+      }
+    },
+    {
+      "scenario": "25-person team",
+      "lowestCostVendor": "Divvy",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Divvy": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "BILL Spend & Expense",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Free": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Plus": {
+          "monthlyUsd": 375.0,
+          "annualUsd": 4500.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": -375.0,
+          "savingsVsSubjectAnnualUsd": -4500.0
+        },
+        "Brex Essentials": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Brex Premium": {
+          "monthlyUsd": 300.0,
+          "annualUsd": 3600.0,
+          "plan": "Premium",
+          "savingsVsSubjectMonthlyUsd": -300.0,
+          "savingsVsSubjectAnnualUsd": -3600.0
+        },
+        "Expensify Collect": {
+          "monthlyUsd": 125.0,
+          "annualUsd": 1500.0,
+          "plan": "Collect",
+          "savingsVsSubjectMonthlyUsd": -125.0,
+          "savingsVsSubjectAnnualUsd": -1500.0
+        },
+        "Capital One Spark Cash Plus": {
+          "monthlyUsd": 12.5,
+          "annualUsd": 150.0,
+          "plan": "$150 annual fee",
+          "savingsVsSubjectMonthlyUsd": -12.5,
+          "savingsVsSubjectAnnualUsd": -150.0
+        }
+      }
+    },
+    {
+      "scenario": "100-person team",
+      "lowestCostVendor": "Divvy",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Divvy": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "BILL Spend & Expense",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Free": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Ramp Plus": {
+          "monthlyUsd": 1500.0,
+          "annualUsd": 18000.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": -1500.0,
+          "savingsVsSubjectAnnualUsd": -18000.0
+        },
+        "Brex Essentials": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Brex Premium": {
+          "monthlyUsd": 1200.0,
+          "annualUsd": 14400.0,
+          "plan": "Premium",
+          "savingsVsSubjectMonthlyUsd": -1200.0,
+          "savingsVsSubjectAnnualUsd": -14400.0
+        },
+        "Expensify Collect": {
+          "monthlyUsd": 500.0,
+          "annualUsd": 6000.0,
+          "plan": "Collect",
+          "savingsVsSubjectMonthlyUsd": -500.0,
+          "savingsVsSubjectAnnualUsd": -6000.0
+        },
+        "Capital One Spark Cash Plus": {
+          "monthlyUsd": 12.5,
+          "annualUsd": 150.0,
+          "plan": "$150 annual fee",
+          "savingsVsSubjectMonthlyUsd": -12.5,
+          "savingsVsSubjectAnnualUsd": -150.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Divvy",
+      "Ramp Free",
+      "Ramp Plus",
+      "Brex Essentials",
+      "Brex Premium",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "10-person team",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$150.00/mo",
+        "$0.00/mo",
+        "$120.00/mo",
+        "Divvy ($0.00/mo)"
+      ],
+      [
+        "25-person team",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$375.00/mo",
+        "$0.00/mo",
+        "$300.00/mo",
+        "Divvy ($0.00/mo)"
+      ],
+      [
+        "100-person team",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$1,500.00/mo",
+        "$0.00/mo",
+        "$1,200.00/mo",
+        "Divvy ($0.00/mo)"
+      ]
+    ]
+  }
+}

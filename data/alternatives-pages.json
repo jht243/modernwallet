@@ -708,6 +708,30 @@
         "tradestation.com",
         "www.tradestation.com"
       ]
+    },
+    {
+      "route": "/alternatives/trust-and-will/",
+      "vendorHost": "trustandwill.com",
+      "officialHosts": [
+        "trustandwill.com",
+        "www.trustandwill.com"
+      ]
+    },
+    {
+      "route": "/alternatives/divvy/",
+      "vendorHost": "bill.com",
+      "officialHosts": [
+        "bill.com",
+        "www.bill.com"
+      ]
+    },
+    {
+      "route": "/alternatives/kikoff/",
+      "vendorHost": "kikoff.com",
+      "officialHosts": [
+        "kikoff.com",
+        "www.kikoff.com"
+      ]
     }
   ]
 }

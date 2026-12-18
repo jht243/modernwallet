@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Trust & Will",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Trust & Will"
+  ],
+  "scenarios": [
+    {
+      "scenario": "One adult, will",
+      "lowestCostVendor": "Trust & Will",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Trust & Will": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Will Plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "LegalZoom": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Basic Will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "US Legal Wills": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials Package",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "FreeWill": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Two adults, separate wills",
+      "lowestCostVendor": "Trust & Will",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Trust & Will": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Will Plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "LegalZoom": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Basic Will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "US Legal Wills": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials Package",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "FreeWill": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Four adults in a family, separate wills",
+      "lowestCostVendor": "Trust & Will",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Trust & Will": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Will Plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "LegalZoom": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Basic Will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "US Legal Wills": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Essentials Package",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "FreeWill": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free will",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Trust & Will",
+      "LegalZoom",
+      "US Legal Wills",
+      "FreeWill",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "One adult, will",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Trust & Will ($0.00/mo)"
+      ],
+      [
+        "Two adults, separate wills",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Trust & Will ($0.00/mo)"
+      ],
+      [
+        "Four adults in a family, separate wills",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Trust & Will ($0.00/mo)"
+      ]
+    ]
+  }
+}

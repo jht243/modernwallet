@@ -1,0 +1,140 @@
+{
+  "slug": "divvy",
+  "product": "Divvy",
+  "officialUrl": "https://www.bill.com/product/spend-and-expense",
+  "title": "Divvy Alternatives",
+  "h1": "Divvy Alternatives",
+  "metaDescription": "Compare Divvy alternatives like Ramp, Brex, Expensify, Navan, and Mercury on pricing, software fees, limits, and corporate card rewards.",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "intro": "Ramp, Brex, Expensify, Navan, Mercury, and Capital One Spark Cash Plus are the main alternatives to [Divvy](https://www.bill.com/product/spend-and-expense), which lists $0 per user per month and now operates as BILL Spend & Expense with the BILL Divvy Card.\n\nDivvy provides corporate cards, budgets, expense tracking, and access to credit lines from $1,000 to $5,000,000 without charging a per-seat software fee. Because Divvy costs $0 per seat on its core spend management product, alternatives do not beat Divvy on base software price alone. Instead, companies switch to alternatives to secure higher cash back rates, access integrated startup business banking, or avoid separate fees for accounts payable.\n\nSelecting the right corporate card and spend platform requires evaluating whether your priority is zero software overhead, travel booking workflows, or straightforward cash back on card purchases. Teams reviewing their overall cash planning can use our [self-employment tax calculator](/self-employment-tax-calculator/) or explore our general [calculators](/calculators/) to model operating margins before changing payment workflows.",
+  "tableTitle": "Divvy vs. Top Corporate Card and Expense Alternatives",
+  "tableNote": "Prices reflect public self-serve tiers verified on vendor pricing pages. BILL Spend & Expense remains $0 per user, while add-on accounts payable modules carry separate monthly fees.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Divvy",
+      "pricing": "$0 per user per month",
+      "bestFit": "Teams wanting $0 corporate cards with credit lines from $1,000 to $5M and built-in budget enforcement",
+      "subject": true
+    },
+    {
+      "product": "Ramp Free",
+      "pricing": "$0 per user per month",
+      "bestFit": "Businesses seeking automated spend controls, free corporate cards, and yield on reserve balances"
+    },
+    {
+      "product": "Ramp Plus",
+      "pricing": "$15 per user per month",
+      "bestFit": "Growing companies needing advanced procurement workflows and international capabilities"
+    },
+    {
+      "product": "Brex Essentials",
+      "pricing": "$0 per user per month",
+      "bestFit": "Startups and funded businesses wanting $0 cards paired with integrated travel booking"
+    },
+    {
+      "product": "Brex Premium",
+      "pricing": "$12 per user per month",
+      "bestFit": "Teams requiring custom expense approval rules, advanced controls, and global limits"
+    },
+    {
+      "product": "Expensify Collect",
+      "pricing": "$5 per member per month",
+      "bestFit": "Firms prioritizing receipt scanning, employee reimbursements, and up to 2% cash back on heavy spend"
+    },
+    {
+      "product": "Navan",
+      "pricing": "Free for first 5 users, then $15 per user per month",
+      "bestFit": "Companies managing corporate travel bookings and card reconciliations inside one interface"
+    },
+    {
+      "product": "Capital One Spark Cash Plus",
+      "pricing": "$150 annual fee (refunded at $150,000 annual spend)",
+      "bestFit": "Firms wanting a flat 2% cash back charge card with free employee cards and $0 fraud liability"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Divvy Alternative",
+    "body": "In our internal cost modeling across three scenarios, Divvy, Ramp Free, and Brex Essentials all maintain a $0 per user software fee across small and large deployments.\n\n| Workload Scenario | Divvy | Ramp Free | Ramp Plus | Brex Essentials | Brex Premium | Lowest-Cost Pick |\n| --- | --- | --- | --- | --- | --- | --- |\n| 10-person team | $0.00/mo | $0.00/mo | $150.00/mo | $0.00/mo | $120.00/mo | Divvy ($0.00/mo) |\n| 25-person team | $0.00/mo | $0.00/mo | $375.00/mo | $0.00/mo | $300.00/mo | Divvy ($0.00/mo) |\n| 100-person team | $0.00/mo | $0.00/mo | $1,500.00/mo | $0.00/mo | $1,200.00/mo | Divvy ($0.00/mo) |\n\nFor a 10-person team, Divvy, Ramp Free, and Brex Essentials each cost $0.00 per month ($0 per year). By comparison, Ramp Plus costs $150.00 monthly ($1,800.00 per year), Brex Premium costs $120.00 monthly ($1,440.00 per year), Expensify Collect costs $50.00 monthly ($600.00 per year), and Navan Expense costs $75.00 monthly ($900.00 per year after 5 free users). Capital One Spark Cash Plus charges an annual fee of $150, which equals an effective $12.50 per month.\n\nAt 25 seats, software fees diverge substantially. Divvy, Ramp Free, and Brex Essentials remain $0.00 per month. Ramp Plus increases to $375.00 per month ($4,500.00 per year), Brex Premium reaches $300.00 per month ($3,600.00 per year), Expensify Collect totals $125.00 per month ($1,500.00 per year), and Navan Expense totals $300.00 per month ($3,600.00 per year). Capital One Spark Cash Plus stays at $12.50 per month equivalent because its $150 fee is flat regardless of user count.\n\nAt 100 seats, annual software overhead reaches $18,000.00 on Ramp Plus ($1,500.00 per month) and $14,400.00 on Brex Premium ($1,200.00 per month). Expensify Collect costs $6,000.00 per year ($500.00 per month), while Navan Expense costs $1,425.00 per month ($17,100.00 per year). Companies weighing cash management and financing costs can model alternative working capital tradeoffs using an [invoice factoring calculator](/invoice-factoring-calculator/) to compare credit lines against receivables financing.\n\nWalk away from a switch if you only need a $0 per-user card and budget tool, since Divvy, Ramp Free and Brex Essentials all list $0 per user per month. A switch only justifies administrative friction if you capture measurable rewards or eliminate separate software subscriptions."
+  },
+  "alternatives": [
+    {
+      "heading": "Ramp Free: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Ramp Free costs $0 per user per month and charges no base monthly platform fee. It includes corporate cards with zero minimum deposits, zero transfer caps, and automated receipt matching. Ramp also advertises cash earning opportunities, listing a 2% return on cash held in FDIC-insured checking accounts and 4.84% in a Ramp Investment Account.\n\nCompared to Divvy, Ramp Free provides native automated expense policies and automated savings insights without requiring add-on subscriptions. Divvy operates through credit lines ranging from $1,000 to $5,000,000, whereas Ramp evaluates credit limits primarily on company cash balances and operating history.\n\nDivvy holds an advantage for businesses that want flexible underwriting without linking bank accounts that maintain high daily cash balances. However, for organizations that want automated spend rules and yield on idle operating capital, Ramp Free matches Divvy's $0 per user price point while offering higher cash returns."
+    },
+    {
+      "heading": "Ramp Plus: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Ramp Plus costs $15 per user per month on monthly billing, with a 20% discount available on annual commitments and a 30-day free trial. Ramp Plus adds advanced procurement features, multi-entity accounting hierarchies, and custom approval routing for expanding businesses.\n\nOn a 10-person team, Ramp Plus introduces a $150 monthly ($1,800 annual) expense. For a 25-person team, that fee rises to $375 monthly ($4,500 annually), and reaches $1,500 monthly ($18,000 annually) for 100 users. Divvy charges $0 per user for its spend and budget features regardless of headcount.\n\nRamp Plus fits midsize organizations that require multi-layer approval chains, custom purchase orders, and global card management. For smaller teams that simply need card-level budget limits, paying $15 per seat creates unnecessary software overhead when Divvy covers card controls for free."
+    },
+    {
+      "heading": "Brex Essentials: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Brex Essentials lists $0 per user per month. The plan includes corporate cards, automated receipt collection, accounting integrations, and built-in travel booking without booking fees.\n\nBrex built its core platform around venture-backed startups and growing tech firms, offering flexible daily or monthly payment options. Divvy also provides built-in travel booking free with Spend & Expense, along with AI auto-categorization and budgeting envelopes.\n\nThe choice between Brex Essentials and Divvy centers on credit structure and company stage. Brex focuses heavily on funded businesses with substantial liquid reserves, whereas Divvy serves a broader spectrum of traditional small businesses seeking accessible credit lines from $1,000 up to $5,000,000."
+    },
+    {
+      "heading": "Brex Premium: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Brex Premium costs $12 per user per month. It upgrades the core card platform with custom expense policies, multi-entity administration, advanced procurement rules, and automated compliance tracking.\n\nFor a team of 10 users, Brex Premium adds $120 per month ($1,440 annually) compared to Divvy's $0 fee. At 25 seats, the cost is $300 monthly ($3,600 annually), expanding to $1,200 monthly ($14,400 annually) at 100 seats. Divvy provides standard budgeting and expense reporting tools without adding per-seat software charges.\n\nBrex Premium fits expanding companies that operate multiple legal entities or need granular cross-border card restrictions. Companies with straightforward domestic operations and single-entity corporate structures will find little justification for the per-seat charge over Divvy."
+    },
+    {
+      "heading": "Expensify Collect: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Expensify offers a free Submit tier, while its Collect plan costs $5 per member per month, supported by a 30-day free trial. Its higher Control plan starts from $9 per member per month. Expensify provides an integrated commercial card that pays 1% cash back on general domestic purchases, rising to 2% cash back for organizations spending more than $250,000 per month.\n\nOn the Collect tier, a 10-person team pays $50 per month ($600 per year), a 25-person team pays $125 per month ($1,500 per year), and a 100-person team pays $500 per month ($6,000 per year). Divvy lists $0 per user per month across all seat counts.\n\nExpensify excels when companies need robust employee reimbursement workflows for out-of-pocket expenses rather than issuing corporate cards to every employee. However, if your goal is distributing corporate cards with real-time budget enforcement, Divvy avoids Expensify's monthly member fees."
+    },
+    {
+      "heading": "Navan: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Navan Expense is free for the first 5 monthly expensing users, then costs $15 per user per month. Navan also provides its Navan Business tier free for companies with up to 300 employees as published on its pricing page.\n\nUnder Navan's 5-free-user model, a 10-person team pays $75 per month ($900 per year) for the 5 billable seats. A 25-person team pays $300 per month ($3,600 per year), and a 100-person team pays $1,425 per month ($17,100 per year). Divvy includes travel booking free within its $0 per user Spend & Expense platform.\n\nNavan fits businesses with heavy domestic and international corporate travel requirements that demand integrated travel booking, policy enforcement, and duty-of-care features in one ecosystem. If travel accounts for only a minor fraction of monthly company card transactions, Divvy delivers expense tracking without Navan's post-5-seat fees."
+    },
+    {
+      "heading": "Mercury: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Mercury provides business banking accounts where core banking services are always $0 per month. Mercury also lists premium software tiers at $35 per month and $100 per month plus $50 per person for advanced treasury, automated invoicing, and role-based financial permissions.\n\nMercury functions primarily as a technology company offering business banking services through partner banks, whereas Divvy is a spend management platform tied to corporate credit lines. Mercury issues corporate debit and credit cards connected directly to company deposit balances rather than underwriting an independent revolving credit line up to $5,000,000.\n\nMercury is an effective fit for early-stage companies and tech firms seeking unified checking, savings, and treasury management with basic employee card issuing. Businesses needing dedicated revolving credit limits and rigorous department-level envelope budgeting will find Divvy's specialized credit architecture more aligned with their needs."
+    },
+    {
+      "heading": "Capital One Spark Cash Plus: Pricing, Caps, and Tradeoffs vs. Divvy",
+      "body": "Capital One Spark Cash Plus is a dedicated business charge card with a $150 annual fee. Capital One refunds the $150 annual fee every year the account spends at least $150,000. The card earns an unlimited flat 2% cash back on all purchases, offers a $2,000 cash bonus after spending $30,000 in the first 3 months, includes free employee cards, and provides $0 fraud liability.\n\nThe $150 annual fee equals $12.50 per month, regardless of whether a company issues 2 or 100 employee cards. In contrast, Divvy charges $0 in annual fees and $0 per seat. However, Divvy's rewards structure varies, while Spark Cash Plus guarantees a flat 2% return on every dollar spent.\n\nFor a company spending $25,000 per month ($300,000 annually), Capital One Spark Cash Plus generates $6,000 in annual cash back while automatically triggering the $150 fee refund. Divvy fits firms prioritizing instant software-level budget caps, while Spark Cash Plus fits firms wanting maximum cash returns on daily operational spending."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Divvy Is Still the Better Fit",
+    "body": "Divvy remains the superior choice for organizations that want enforceable budget controls and credit access without paying per-seat software fees. BILL Spend & Expense charges $0 per user per month, provides access to credit lines from $1,000 to $5,000,000, and includes AI auto-categorization and travel booking at no additional charge.\n\nDivvy also integrates directly into the broader BILL ecosystem. While BILL accounts payable and accounts receivable plans carry separate charges such as $49, $65, or $89 per user per month, plus transaction fees like $0.59 per ACH and $1.99 per paper check, companies already running their invoice workflows through BILL benefit from keeping expense cards on the same underlying ledger.\n\nWho This Is Not For: Switching away from Divvy is not suitable for small businesses with uneven revenue that rely on flexible credit lines from $1,000 to $5,000,000, because platforms like Ramp and Brex generally require higher liquid cash reserves or specific corporate entity structures for card approvals. Companies that do not want to manage per-seat charges or audit monthly software bills should also remain on Divvy rather than moving to per-seat models like Ramp Plus or Brex Premium."
+  },
+  "verdict": "Divvy (BILL Spend & Expense) provides an unmatched baseline of $0 per user corporate cards, flexible credit lines up to $5,000,000, and built-in budget tools. Choose Ramp Free if you want automated receipt capture, strict spend policies, and interest yields up to 4.84% on idle balances. Pick Brex Essentials if you operate a funded startup needing integrated cards and fee-free travel booking. Select Capital One Spark Cash Plus if your top goal is earning an unlimited 2% cash back on card purchases and your spend easily crosses $150,000 annually.\n\nWhat Would Change Our Answer: If Ramp or Brex were to introduce base platform fees on their free tiers, Divvy's value as a zero-cost card system would become even more definitive. Conversely, if BILL were to mandate paid AP/AR subscription tiers (such as its $49, $65, or $89 per user plans) to access basic card budgeting features, switching to Ramp Free or Brex Essentials would become the immediate recommendation for all cost-conscious operators.",
+  "faqs": [
+    {
+      "question": "Is Divvy completely free to use?",
+      "answer": "Yes, Divvy (now BILL Spend & Expense) lists $0 per user per month for its corporate card and expense management software, including budgeting, travel booking, and credit lines from $1,000 to $5,000,000. BILL charges separately for its accounts payable plans, which list at $49, $65, and $89 per user per month, with payments incurring fees such as $0.59 per ACH and $1.99 per check."
+    },
+    {
+      "question": "How does Ramp compare to Divvy on pricing?",
+      "answer": "Ramp Free costs $0 per user per month with no minimum deposits or transfer caps, matching Divvy's $0 software rate. Ramp Plus costs $15 per user per month (or 20% less on annual plans) and adds advanced procurement controls and multi-entity features that Divvy does not charge for on its core platform."
+    },
+    {
+      "question": "Does Divvy offer travel booking tools?",
+      "answer": "Yes, Divvy includes travel booking free within BILL Spend & Expense. Competitors like Brex Essentials and Navan also offer integrated travel booking, though Navan charges $15 per user per month after the first 5 users on its expense product."
+    },
+    {
+      "question": "Can I earn flat cash back with Divvy alternatives?",
+      "answer": "Yes. Capital One Spark Cash Plus earns an unlimited 2% cash back on all purchases for a $150 annual fee, which is refunded when annual spend reaches $150,000. Expensify provides up to 2% cash back on monthly spend exceeding $250,000, while Ramp provides up to 2% yield on checking balances and 4.84% in its investment accounts."
+    },
+    {
+      "question": "Why did Divvy change its name to BILL Spend & Expense?",
+      "answer": "BILL acquired Divvy and rebranded the corporate card and software solution as BILL Spend & Expense, issuing the BILL Divvy Card while keeping the core spend management platform priced at $0 per user per month."
+    }
+  ],
+  "related": [
+    {
+      "label": "Self-Employment Tax Calculator",
+      "href": "/self-employment-tax-calculator/"
+    },
+    {
+      "label": "Invoice Factoring Calculator",
+      "href": "/invoice-factoring-calculator/"
+    },
+    {
+      "label": "Financial Calculators Hub",
+      "href": "/calculators/"
+    }
+  ]
+}

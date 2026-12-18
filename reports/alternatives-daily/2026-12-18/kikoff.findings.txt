@@ -1,0 +1,24 @@
+F1: Advice/recommendation wording: 'Self is the better alternative', 'pick Kikoff Basic', 'review your budget to determine whether you can commit $35', 'Our recommendation would flip', and the 'Lowest-Cost Pick' column rank for a reader's situation, which the site adapter forbids ('fits people who...', never 'you should...').
+FIX: Recast as neutral facts: 'Self fits people who want payments returned as a lump sum; Kikoff Basic fits people who want rent reporting at $5 a month.' Rename the column 'Lowest Fee' and replace 'recommendation would flip' with 'What would change our answer: ...'. End on a next-action sentence that links the 50/30/20 calculator without telling the reader what to pick.
+
+F2: Page rule 5 and the content-standard AUDITOR require a 'Who This Is Not For' element on pages that pick or compare winners. None exists on the rendered page.
+FIX: Add a 'Who this is not for' paragraph to stillBetterFit.body (e.g. readers who cannot sustain a $35 monthly outlay for Self, or who need a card with spending power, are not served by a $750 tradeline).
+
+F3: Process leak: 'readable options' refers to which vendor sites the scout could fetch, not anything the reader cares about. Weak opener, also fails the first-read test.
+FIX: Rewrite sentence 1: 'Self, Chime Credit Builder, Grow Credit, Credit Strong, and TomoCredit are the main alternatives to Kikoff, whose Basic plan lists at $5 per month.'
+
+F4: coy-abstraction: 'the platform' on a page that names its subject (anti-AI single-instance ban).
+FIX: Replace with 'Chime includes a Safer Credit Building feature.'
+
+F5: TomoCredit's page (tomocredit.com) states '$0 Fees' (no annual, late or foreign transaction fee) and publishes no subscription price; it is not quote-based. The label misdescribes the product and the TomoCredit section repeats the idea.
+FIX: Use 'No subscription price published; $0 annual, late, or foreign transaction fees stated' in the row and section.
+
+F6: Table mixes gross outlay (Self 6 and 12 months) with net cost (Self 24 months), and shows Chime at $0.00 although a secured card requires funding a secured account for spending power. Arithmetic itself replays correctly (30/60/120; 210/420/840; 23.94/47.88/95.76; 90/180/360; Self 840-717=123).
+FIX: Add a note under the table that Self payments are returned at term end and that Chime's secured balance is the cardholder's own money; label the Self column 'payments made'.
+
+F7: Counterexample logic is muddled and speculative (Kikoff lowering its own prices does not change a comparison against competitors) and is not tied to the modeled break-even.
+FIX: Tie 'what would change our answer' to the modeled numbers: e.g. if Chime added a monthly fee above $5 or Kikoff Basic exceeded $X, the 12-month ranking would change.
+
+F8: Overloaded sentences; 70 sentences, band split 1/12/57 (short/medium/long), so run-wide rhythm is monotone though no 10-run of one band (max run 7).
+FIX: Split the longest sentences in Self, Credit Strong and the verdict into two plain sentences.
+ADDITIONAL INSTRUCTIONS: Opener sentence 1 -> 'Self, Chime Credit Builder, Grow Credit, Credit Strong and TomoCredit are the main alternatives to Kikoff, whose Basic plan lists at $5 per month.' Remove ALL advice words (better alternative, pick, determine whether you can commit, recommendation, Lowest-Cost Pick): use 'fits people who...'; rename column 'Lowest Fee'. Add a 'Who This Is Not For' paragraph at the end of stillBetterFit.body. Replace 'the platform' with 'Chime'. TomoCredit row/section: 'No subscription price published; $0 annual, late and foreign transaction fees stated' (not quote-based). Under the table add a note: Self payments are returned at term end (24 months, $717 returned, $123 finance charge) and Chime's secured balance is the cardholder's own money; label the Self column 'Self ($35/mo, payments made)'. Rewrite the what-would-change-our-answer logic tied to modeled numbers (e.g. if Chime added a monthly fee above $5 the 12-month ranking would change). Split sentences over 30 words. Keep the walk-away sentence and the only external link [Kikoff](https://kikoff.com/) in intro.

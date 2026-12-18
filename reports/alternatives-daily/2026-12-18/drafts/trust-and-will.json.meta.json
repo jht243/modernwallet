@@ -1,0 +1,255 @@
+{
+ "slug": "trust-and-will",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2144,
+ "floor": 1500,
+ "input_tokens": 29409,
+ "output_tokens": 4016,
+ "thinking_tokens": null,
+ "cached_tokens": 17561,
+ "est_cost_usd": 0.0253,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 2 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Employers and financial institutions seeking partner offerings or referral disco'; 'The page lists free, customized sales and educational resources for partner orga'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2230,
+  "numbers_not_in_facts": [
+   "130",
+   "169",
+   "69.05"
+  ],
+  "fact_budget": {
+   "fact_words": 838,
+   "floor": 1500,
+   "ratio": 0.56,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    10,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Selecting an online estate planning service depends on whether you need a single last will, a complete package of healthcare directives, or a revocable living trust designed to avoid probate.",
+     "replacement": "Selecting an online estate planning service depends on whether you need a single last will, a complete package of healthcare directives, or a revocable living trust.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that revocable living trusts are designed to avoid probate."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "Individuals seeking established brand history and optional attorney consultations",
+     "replacement": "Individuals seeking documents accepted in all 50 states and optional attorney consultations",
+     "type": "unsupported",
+     "why": "SOURCE does not state LegalZoom has an established brand history."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Users exploring customized family planning resources through partner channels",
+     "replacement": "Users exploring customized sales and educational resources",
+     "type": "unsupported",
+     "why": "SOURCE does not mention partner channels."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The platform focuses on straightforward document generation without ongoing subscription fees for standard access.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state US Legal Wills has no ongoing subscription fees."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "FreeWill states that it is funded by charitable nonprofit organizations that partner with the platform to make planned giving accessible to donors.",
+     "replacement": "FreeWill states that it is funded by charitable nonprofit organizations.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nonprofits partner with FreeWill to facilitate planned giving."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The service generates state-specific documents based on user responses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state FreeWill generates state-specific documents."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "However, FreeWill relies on a standardized, self-guided template workflow without attorney review options on the platform.",
+     "replacement": "However, FreeWill states that it is not a law firm.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a template workflow or attorney review options for FreeWill."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Trust & Will notes that the trust goes into effect while the creator is living and highlights the plan as popular with homeowners seeking to help their beneficiaries avoid probate court.",
+     "replacement": "Trust & Will notes that the trust goes into effect while the creator is living and highlights the plan as popular with homeowners.",
+     "type": "unsupported",
+     "why": "SOURCE does not state homeowners seek to avoid probate court."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Competitors like FreeWill and US Legal Wills do not offer matched attorney-led planning tiers for complex estates of this scale.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what tiers competitors offer beyond pages read."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "The company is funded by charitable nonprofit organizations that partner with the platform to facilitate planned legacy gifts.",
+     "replacement": "The company is funded by charitable nonprofit organizations.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nonprofits partner with FreeWill to facilitate planned gifts."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2312
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12977
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-18T16:50:59+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-18/trust-and-will.findings.txt",
+    "applied": [
+     {
+      "id": "rows[5].bestFit",
+      "quote": "Users exploring customized sales and educational resources",
+      "replacement": "Employers and financial institutions seeking partner offerings or referral discounts",
+      "type": "F1: Factual mischaracterization of Gentreo for Business partner materials",
+      "why": "Gentreo page read is for employers and institutions, not consumer educational resources."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Gentreo provides family estate planning resources and software solutions. On the primary pages evaluated, Gentreo lists free, customized sales and educational resources, but does not publish a standard consumer subscription or one-time purchase price. Its consumer pricing is quote-based with no public price displayed on the checked page.\n\nWithout an open pricing schedule, buyers cannot confirm whether Gentreo matches the $199 entry point of Trust & Will or the lower rates of LegalZoom and US Legal Wills. Trust & Will publishes clear individual costs for both wills ($199) and trusts ($499), alongside attorney-led tiers starting at $2,500. Gentreo's lack of transparent self-serve pricing makes it harder for budget-conscious buyers to evaluate upfront costs before initiating contact.",
+      "replacement": "Gentreo's reviewed page describes its offerings for employers and financial institutions under Gentreo for Business. The page lists free, customized sales and educational resources for partner organizations, offering seat licensing and referral discounts. No standard consumer price was published on the page checked. As a result, its pricing is quote-based with no public consumer price. Buyers cannot verify whether Gentreo matches the $199 entry point of Trust & Will. In contrast, Trust & Will lists clear prices for its Will Plan ($199) and Trust Plan ($499). It also lists attorney-led planning starting at $2,500.",
+      "type": "F1 & F5: Mischaracterizes Gentreo for Business and sentence rhythm",
+      "why": "Page checked was employer/institution offerings; needs accurate description and shorter rhythm."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Lowest-Cost Pick",
+      "replacement": "Lowest Price",
+      "type": "F2: Advice wording in table header",
+      "why": "Must rename column to Lowest Price."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "For two adults buying individual wills, Trust & Will costs $398.00 total based on individual rates, whereas LegalZoom offers a dedicated Couple Basic Will for $229.00, representing a $169.00 savings versus two separate Trust & Will plans.",
+      "replacement": "Trust & Will also sells a couple option, though its couple price was not read. Modeled as two individual plans, Trust & Will totals $398.00. LegalZoom sells a published Couple Basic Will for $229.00. That is $169.00 less than two separate Trust & Will individual plans.",
+      "type": "F3 & F5: Uneven couple price comparison caveat and sentence length",
+      "why": "Trust & Will sells a couple option whose price was not read."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "You can also review our general directory of [comparison hub](/compare/) and [related comparisons](/compare/) to evaluate financial tools.",
+      "replacement": "You can also review our [comparison hub](/compare/) to evaluate financial tools.",
+      "type": "F4: Same URL linked twice in one sentence",
+      "why": "Link /compare/ once only."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "However, FreeWill states that it is not a law firm.",
+      "replacement": "",
+      "type": "F4: Repeated FreeWill statement",
+      "why": "Deleted duplicate sentence."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "For individuals already shopping for life insurance coverage, Ethos provides a bundled path to obtain basic documents, but individuals seeking standalone estate planning without purchasing insurance face unpublished pricing.",
+      "replacement": "For individuals buying life insurance, Ethos bundles basic documents at no extra charge. However, those seeking standalone estate planning face unpublished pricing.",
+      "type": "F5: Overloaded sentence in Ethos section",
+      "why": "Break long sentence into two."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Trust & Will is the stronger option when an individual or couple owns real estate and wants a revocable living trust with clear upfront pricing.",
+      "replacement": "The Trust Plan fits people who own real estate and want a revocable living trust at a published $499.",
+      "type": "F2: Advice wording 'stronger option'",
+      "why": "Site adapter forbids recommendation wording; use 'fits people who' phrasing."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Who this is not for: Trust & Will is not the right choice for individuals who only need a straightforward, bare-bones will and want to spend the absolute minimum. If your distribution wishes are simple and you do not own real property, spending $199 on Trust & Will is unnecessary when FreeWill costs $0 and US Legal Wills costs $69.95. It is also not suitable for consumers seeking low-cost ongoing attorney telephone consultations, where LegalZoom's Pro Will provides 30-minute consultations starting at $149.",
+      "replacement": "Who this is not for: Trust & Will costs more for individuals who only need a straightforward, bare-bones will. If your distribution wishes are simple and you do not own real property, the $199 Will Plan costs $129.05 more than US Legal Wills Essentials at $69.95 and $199 more than FreeWill at $0. It also does not fit consumers seeking low-cost ongoing attorney telephone consultations, where LegalZoom's Pro Will provides 30-minute consultations starting at $149.",
+      "type": "F2: Advice wording 'not the right choice', 'unnecessary'",
+      "why": "Rewrite without advice wording, focusing on fit and pricing."
+     },
+     {
+      "id": "verdict",
+      "quote": "Our recommendation would flip in favor of competitors for living trusts if LegalZoom, US Legal Wills, or Ethos published a comprehensive revocable living trust package with public pricing below $499.",
+      "replacement": "The answer would change in favor of competitors for living trusts if LegalZoom, US Legal Wills, or Ethos published a comprehensive revocable living trust package with public pricing below $499.",
+      "type": "F2: Advice wording 'recommendation would flip'",
+      "why": "Replace with neutral conditional wording."
+     },
+     {
+      "id": "verdict",
+      "quote": "Conversely, if Trust & Will lowered its entry-level Will Plan to match the sub-$130 rates offered by LegalZoom and US Legal Wills, it would become the definitive pick across both basic wills and advanced trusts.",
+      "replacement": "Conversely, if Trust & Will lowered its entry-level Will Plan to match the sub-$130 rates offered by LegalZoom and US Legal Wills, it would match competitor pricing across both basic wills and advanced trusts.",
+      "type": "F2: Advice wording 'definitive pick'",
+      "why": "Replace advice phrase 'definitive pick' with neutral cost statement."
+     },
+     {
+      "id": "faqs[2].answer",
+      "quote": "For couples, LegalZoom charges $229 for a Basic Will, whereas two separate Trust & Will will plans total $398.",
+      "replacement": "For couples, LegalZoom charges $229 for a Basic Will. Trust & Will also offers a couple toggle whose price was not read; two individual Trust & Will plans total $398.",
+      "type": "F3: Caveat missing on LegalZoom couple comparison",
+      "why": "Trust & Will also sells a couple option whose price was unread."
+     }
+    ],
+    "not_fixable_in_place": [],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      2
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": [
+      {
+       "id": "rows[5].bestFit",
+       "quote": "Employers and financial institutions seeking partner offerings or referral discounts",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[4].body",
+       "quote": "The page lists free, customized sales and educational resources for partner organizations, offering seat licensing and referral discounts.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      }
+     ]
+    },
+    "words": 2144,
+    "flags": [
+     "claim check: 2 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Employers and financial institutions seeking partner offerings or referral disco'; 'The page lists free, customized sales and educational resources for partner orga'"
+    ]
+   }
+  ]
+ },
+ "seconds": 117.9,
+ "response_id": "gGEla-ntD_qe_uMPn5qA8As",
+ "generated_at": "2026-12-18T16:40:20+0000"
+}

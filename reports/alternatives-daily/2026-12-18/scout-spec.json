@@ -1,0 +1,282 @@
+{
+ "track": "alternatives",
+ "jobId": "alternatives-daily-2026-12-18",
+ "candidates": [
+  {
+   "target": "/alternatives/trust-and-will/",
+   "subject": "Trust & Will",
+   "officialUrl": "https://trustandwill.com/pricing",
+   "officialHosts": [
+    "trustandwill.com",
+    "www.trustandwill.com"
+   ],
+   "readerQuestion": "What should I use instead of Trust & Will for an online will or living trust?",
+   "workingAnswer": "LegalZoom, US Legal Wills and FreeWill publish lower entry prices for a basic will than the $199 Trust & Will Will Plan; only Trust & Will lists a $499 Trust Plan on its pricing page.",
+   "counterexample": "Walk away from a switch if you need a revocable living trust, since none of the other readable pages publishes a comparable trust price.",
+   "title": "Trust & Will Alternatives",
+   "scenarios": [
+    {
+     "name": "One adult, will",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "Two adults, separate wills",
+     "seats": 2,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "Four adults in a family, separate wills",
+     "seats": 4,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Trust & Will",
+     "planName": "Will Plan",
+     "sourceUrl": "https://trustandwill.com/pricing",
+     "oneTimeUsd": 199,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "LegalZoom",
+     "planName": "Basic Will",
+     "sourceUrl": "https://www.legalzoom.com/personal/estate-planning/last-will-and-testament-overview.html",
+     "oneTimeUsd": 129,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "US Legal Wills",
+     "planName": "Essentials Package",
+     "sourceUrl": "https://www.uslegalwills.com/",
+     "oneTimeUsd": 69.95,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "FreeWill",
+     "planName": "Free will",
+     "sourceUrl": "https://www.freewill.com/faq",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Ethos",
+     "planName": "Free will with life insurance",
+     "sourceUrl": "https://www.ethoslife.com/will",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    },
+    {
+     "name": "Gentreo",
+     "planName": "No public consumer price",
+     "sourceUrl": "https://www.gentreo.com/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/divvy/",
+   "subject": "Divvy",
+   "officialUrl": "https://www.bill.com/product/spend-and-expense",
+   "officialHosts": [
+    "bill.com",
+    "www.bill.com"
+   ],
+   "readerQuestion": "What should I use instead of Divvy for business cards and expense management?",
+   "workingAnswer": "Ramp, Brex, Expensify, Navan, Mercury and Capital One Spark Cash Plus are the readable alternatives; Divvy (BILL Spend & Expense) lists $0 per user per month, so alternatives win on features or rewards, not base price.",
+   "counterexample": "Walk away from a switch if you only need a $0 per-user card and budget tool, since Divvy, Ramp Free and Brex Essentials all list $0 per user per month.",
+   "title": "Divvy Alternatives",
+   "scenarios": [
+    {
+     "name": "10-person team",
+     "seats": 10,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "25-person team",
+     "seats": 25,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "100-person team",
+     "seats": 100,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Divvy",
+     "planName": "BILL Spend & Expense",
+     "sourceUrl": "https://www.bill.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Ramp Free",
+     "planName": "Free",
+     "sourceUrl": "https://ramp.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Ramp Plus",
+     "planName": "Plus",
+     "sourceUrl": "https://ramp.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 15,
+     "modeled": true
+    },
+    {
+     "name": "Brex Essentials",
+     "planName": "Essentials",
+     "sourceUrl": "https://brex.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Brex Premium",
+     "planName": "Premium",
+     "sourceUrl": "https://brex.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 12,
+     "modeled": true
+    },
+    {
+     "name": "Expensify Collect",
+     "planName": "Collect",
+     "sourceUrl": "https://www.expensify.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 5,
+     "modeled": true
+    },
+    {
+     "name": "Navan",
+     "planName": "Navan Expense (free for first 5 users)",
+     "sourceUrl": "https://www.navan.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    },
+    {
+     "name": "Capital One Spark Cash Plus",
+     "planName": "$150 annual fee",
+     "sourceUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 12.5,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/kikoff/",
+   "subject": "Kikoff",
+   "officialUrl": "https://kikoff.com/",
+   "officialHosts": [
+    "kikoff.com",
+    "www.kikoff.com"
+   ],
+   "readerQuestion": "What should I use instead of Kikoff to build credit?",
+   "workingAnswer": "Self, Chime Credit Builder, Grow Credit, Credit Strong and TomoCredit are the readable alternatives; Kikoff Basic lists $5 per month, while Chime lists no annual fee or interest and Grow Credit starts at $3.99 per month.",
+   "counterexample": "Skip a switch when you want a no-hard-check subscription that reports rent, since the Kikoff Basic plan lists rent reporting at $5 a month.",
+   "title": "Kikoff Alternatives",
+   "scenarios": [
+    {
+     "name": "Six months",
+     "seats": 1,
+     "monthlyVolume": 6
+    },
+    {
+     "name": "Twelve months",
+     "seats": 1,
+     "monthlyVolume": 12
+    },
+    {
+     "name": "Twenty-four months",
+     "seats": 1,
+     "monthlyVolume": 24
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Kikoff",
+     "planName": "Basic",
+     "sourceUrl": "https://kikoff.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 5,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Self",
+     "planName": "Credit Builder $35 a month example",
+     "sourceUrl": "https://www.self.inc/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 35,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Chime Credit Builder",
+     "planName": "Secured card, no annual fee",
+     "sourceUrl": "https://www.chime.com/credit-builder/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Grow Credit",
+     "planName": "Build Starter, billed monthly",
+     "sourceUrl": "https://growcredit.com/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 3.99,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Credit Strong",
+     "planName": "Revolv",
+     "sourceUrl": "https://www.creditstrong.com/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 15,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "TomoCredit",
+     "planName": "$0 fees (no subscription price listed)",
+     "sourceUrl": "https://www.tomocredit.com/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

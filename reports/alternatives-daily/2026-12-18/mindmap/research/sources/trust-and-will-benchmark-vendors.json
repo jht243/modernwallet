@@ -1,0 +1,79 @@
+{
+  "retrievedAt": "2026-12-18T16:37:40Z",
+  "route": "/alternatives/trust-and-will/",
+  "subject": "Trust & Will",
+  "officialUrl": "https://trustandwill.com/pricing",
+  "vendors": [
+    {
+      "name": "Trust & Will",
+      "planName": "Will Plan",
+      "sourceUrl": "https://trustandwill.com/pricing",
+      "oneTimeUsd": 199,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "LegalZoom",
+      "planName": "Basic Will",
+      "sourceUrl": "https://www.legalzoom.com/personal/estate-planning/last-will-and-testament-overview.html",
+      "oneTimeUsd": 129,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "US Legal Wills",
+      "planName": "Essentials Package",
+      "sourceUrl": "https://www.uslegalwills.com/",
+      "oneTimeUsd": 69.95,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "FreeWill",
+      "planName": "Free will",
+      "sourceUrl": "https://www.freewill.com/faq",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Ethos",
+      "planName": "Free will with life insurance",
+      "sourceUrl": "https://www.ethoslife.com/will",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    },
+    {
+      "name": "Gentreo",
+      "planName": "No public consumer price",
+      "sourceUrl": "https://www.gentreo.com/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "One adult, will",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Two adults, separate wills",
+      "seats": 2,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Four adults in a family, separate wills",
+      "seats": 4,
+      "monthlyVolume": 0
+    }
+  ]
+}

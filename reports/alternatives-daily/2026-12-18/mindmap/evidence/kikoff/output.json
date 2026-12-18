@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Kikoff",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Chime Credit Builder"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Six months",
+      "lowestCostVendor": "Chime Credit Builder",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Kikoff": {
+          "monthlyUsd": 5.0,
+          "annualUsd": 60.0,
+          "plan": "Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Self": {
+          "monthlyUsd": 35.0,
+          "annualUsd": 420.0,
+          "plan": "Credit Builder $35 a month example",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Chime Credit Builder": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Secured card, no annual fee",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        },
+        "Grow Credit": {
+          "monthlyUsd": 3.99,
+          "annualUsd": 47.88,
+          "plan": "Build Starter, billed monthly",
+          "savingsVsSubjectMonthlyUsd": 1.01,
+          "savingsVsSubjectAnnualUsd": 12.12
+        },
+        "Credit Strong": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Revolv",
+          "savingsVsSubjectMonthlyUsd": -10.0,
+          "savingsVsSubjectAnnualUsd": -120.0
+        }
+      }
+    },
+    {
+      "scenario": "Twelve months",
+      "lowestCostVendor": "Chime Credit Builder",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Kikoff": {
+          "monthlyUsd": 5.0,
+          "annualUsd": 60.0,
+          "plan": "Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Self": {
+          "monthlyUsd": 35.0,
+          "annualUsd": 420.0,
+          "plan": "Credit Builder $35 a month example",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Chime Credit Builder": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Secured card, no annual fee",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        },
+        "Grow Credit": {
+          "monthlyUsd": 3.99,
+          "annualUsd": 47.88,
+          "plan": "Build Starter, billed monthly",
+          "savingsVsSubjectMonthlyUsd": 1.01,
+          "savingsVsSubjectAnnualUsd": 12.12
+        },
+        "Credit Strong": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Revolv",
+          "savingsVsSubjectMonthlyUsd": -10.0,
+          "savingsVsSubjectAnnualUsd": -120.0
+        }
+      }
+    },
+    {
+      "scenario": "Twenty-four months",
+      "lowestCostVendor": "Chime Credit Builder",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Kikoff": {
+          "monthlyUsd": 5.0,
+          "annualUsd": 60.0,
+          "plan": "Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Self": {
+          "monthlyUsd": 35.0,
+          "annualUsd": 420.0,
+          "plan": "Credit Builder $35 a month example",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Chime Credit Builder": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Secured card, no annual fee",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        },
+        "Grow Credit": {
+          "monthlyUsd": 3.99,
+          "annualUsd": 47.88,
+          "plan": "Build Starter, billed monthly",
+          "savingsVsSubjectMonthlyUsd": 1.01,
+          "savingsVsSubjectAnnualUsd": 12.12
+        },
+        "Credit Strong": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Revolv",
+          "savingsVsSubjectMonthlyUsd": -10.0,
+          "savingsVsSubjectAnnualUsd": -120.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Kikoff",
+      "Self",
+      "Chime Credit Builder",
+      "Grow Credit",
+      "Credit Strong",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Six months",
+        "$5.00/mo",
+        "$35.00/mo",
+        "$0.00/mo",
+        "$3.99/mo",
+        "$15.00/mo",
+        "Chime Credit Builder ($0.00/mo)"
+      ],
+      [
+        "Twelve months",
+        "$5.00/mo",
+        "$35.00/mo",
+        "$0.00/mo",
+        "$3.99/mo",
+        "$15.00/mo",
+        "Chime Credit Builder ($0.00/mo)"
+      ],
+      [
+        "Twenty-four months",
+        "$5.00/mo",
+        "$35.00/mo",
+        "$0.00/mo",
+        "$3.99/mo",
+        "$15.00/mo",
+        "Chime Credit Builder ($0.00/mo)"
+      ]
+    ]
+  }
+}

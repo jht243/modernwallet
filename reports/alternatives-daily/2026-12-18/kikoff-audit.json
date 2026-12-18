@@ -1,0 +1,69 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "If you want your monthly cash outlay to accumulate into a lump-sum savings payout at the end of the term, Self is the better alternative ... or pick Kikoff Basic at $5 a month if your main objective is adding a tradeline with rent reporting.",
+   "problem": "Advice/recommendation wording: 'Self is the better alternative', 'pick Kikoff Basic', 'review your budget to determine whether you can commit $35', 'Our recommendation would flip', and the 'Lowest-Cost Pick' column rank for a reader's situation, which the site adapter forbids ('fits people who...', never 'you should...').",
+   "fix": "Recast as neutral facts: 'Self fits people who want payments returned as a lump sum; Kikoff Basic fits people who want rent reporting at $5 a month.' Rename the column 'Lowest Fee' and replace 'recommendation would flip' with 'What would change our answer: ...'. End on a next-action sentence that links the 50/30/20 calculator without telling the reader what to pick.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "When Kikoff Is Still the Better Fit",
+   "problem": "Page rule 5 and the content-standard AUDITOR require a 'Who This Is Not For' element on pages that pick or compare winners. None exists on the rendered page.",
+   "fix": "Add a 'Who this is not for' paragraph to stillBetterFit.body (e.g. readers who cannot sustain a $35 monthly outlay for Self, or who need a card with spending power, are not served by a $750 tradeline).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Self, Chime Credit Builder, Grow Credit, Credit Strong, and TomoCredit are readable options if you want an alternative to Kikoff.",
+   "problem": "Process leak: 'readable options' refers to which vendor sites the scout could fetch, not anything the reader cares about. Weak opener, also fails the first-read test.",
+   "fix": "Rewrite sentence 1: 'Self, Chime Credit Builder, Grow Credit, Credit Strong, and TomoCredit are the main alternatives to Kikoff, whose Basic plan lists at $5 per month.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Payments are reported to major bureaus, and the platform includes a Safer Credit Building feature.",
+   "problem": "coy-abstraction: 'the platform' on a page that names its subject (anti-AI single-instance ban).",
+   "fix": "Replace with 'Chime includes a Safer Credit Building feature.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Quote-based; no public price listed on page ($0 annual, late, or foreign fees stated)",
+   "problem": "TomoCredit's page (tomocredit.com) states '$0 Fees' (no annual, late or foreign transaction fee) and publishes no subscription price; it is not quote-based. The label misdescribes the product and the TomoCredit section repeats the idea.",
+   "fix": "Use 'No subscription price published; $0 annual, late, or foreign transaction fees stated' in the row and section.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "| Twenty-four months | $120.00 | $840.00 ($123 net) | $0.00 | $95.76 | $360.00 |",
+   "problem": "Table mixes gross outlay (Self 6 and 12 months) with net cost (Self 24 months), and shows Chime at $0.00 although a secured card requires funding a secured account for spending power. Arithmetic itself replays correctly (30/60/120; 210/420/840; 23.94/47.88/95.76; 90/180/360; Self 840-717=123).",
+   "fix": "Add a note under the table that Self payments are returned at term end and that Chime's secured balance is the cardholder's own money; label the Self column 'payments made'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Our recommendation would flip in favor of Kikoff across all categories if competitors introduce monthly maintenance charges or if Kikoff lowers its $20 and $35 upper-tier prices.",
+   "problem": "Counterexample logic is muddled and speculative (Kikoff lowering its own prices does not change a comparison against competitors) and is not tied to the modeled break-even.",
+   "fix": "Tie 'what would change our answer' to the modeled numbers: e.g. if Chime added a monthly fee above $5 or Kikoff Basic exceeded $X, the 12-month ranking would change.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "15 sentences over 30 words (e.g. 44 words in the Credit Strong and Self sections)",
+   "problem": "Overloaded sentences; 70 sentences, band split 1/12/57 (short/medium/long), so run-wide rhythm is monotone though no 10-run of one band (max run 7).",
+   "fix": "Split the longest sentences in Self, Credit Strong and the verdict into two plain sentences.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "(no file) reports/alternatives-daily/2026-12-18/<slug>-sources.json",
+   "problem": "Page rule 4 requires the per-page sources file with vendor source URLs and check date; it does not exist. Auditor verified against prompts/<slug>.facts.md and live fetch_page.py output instead.",
+   "fix": "Write <slug>-sources.json listing each vendor source URL fetched on 2026-12-18 (no links on the page).",
+   "hard_blocker": false
+  }
+ ]
+}

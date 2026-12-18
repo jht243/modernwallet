@@ -1,0 +1,97 @@
+{
+  "retrievedAt": "2026-12-18T00:00:00Z",
+  "subject": "Divvy",
+  "officialUrl": "https://www.bill.com/product/spend-and-expense",
+  "vendors": [
+    {
+      "name": "Divvy",
+      "planName": "BILL Spend & Expense",
+      "sourceUrl": "https://www.bill.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Ramp Free",
+      "planName": "Free",
+      "sourceUrl": "https://ramp.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Ramp Plus",
+      "planName": "Plus",
+      "sourceUrl": "https://ramp.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 15,
+      "modeled": true
+    },
+    {
+      "name": "Brex Essentials",
+      "planName": "Essentials",
+      "sourceUrl": "https://brex.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Brex Premium",
+      "planName": "Premium",
+      "sourceUrl": "https://brex.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 12,
+      "modeled": true
+    },
+    {
+      "name": "Expensify Collect",
+      "planName": "Collect",
+      "sourceUrl": "https://www.expensify.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 5,
+      "modeled": true
+    },
+    {
+      "name": "Navan",
+      "planName": "Navan Expense (free for first 5 users)",
+      "sourceUrl": "https://www.navan.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    },
+    {
+      "name": "Capital One Spark Cash Plus",
+      "planName": "$150 annual fee",
+      "sourceUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 12.5,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "10-person team",
+      "seats": 10,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "25-person team",
+      "seats": 25,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "100-person team",
+      "seats": 100,
+      "monthlyVolume": 0
+    }
+  ],
+  "notes": []
+}

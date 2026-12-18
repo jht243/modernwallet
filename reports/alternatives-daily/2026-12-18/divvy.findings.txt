@@ -1,0 +1,18 @@
+F1: Direct advice and recommendation wording in the verdict, Who This Is Not For and counterexample ('Choose', 'Pick', 'Select', 'recommendation', 'should'). The site adapter allows only 'fits people who...'.
+FIX: Rewrite as neutral fit statements: 'Ramp Free fits teams that want cash earning rates of up to 4.84%; Brex Essentials fits teams that want free travel booking...'. Replace 'immediate recommendation' with 'the comparison would change'.
+
+F2: monotone-rhythm: sentences 13-25 of the body prose are 13 consecutive long (15+ word) sentences, lengths [38,21,22,19,25,30,17,30,30,29,31,20,24]; GATE sentence rhythm fails at 10+. 10 sentences exceed 30 words (up to 42).
+FIX: Cut the per-scenario narrative that repeats the table, and vary the remaining sentences (add short ones, split the 30+ word ones).
+
+F3: chatgpt-tells: compressed 'X, not Y' antithesis ('features or rewards, not base price') and restatement of the previous sentence; also inaccurate framing since Ramp Free and Brex Essentials tie rather than lose on price.
+FIX: Replace with one sentence: 'Ramp Free and Brex Essentials match Divvy at $0 per user, so any switch rests on rewards, travel booking or accounting features.'
+
+F4: Force-fit internal links: neither tool relates to corporate card or expense software pricing, and the pool-receipt matchedCalculators list does not include them. Anchors are not honest about what the tools do.
+FIX: Link a relevant tool (e.g. a business credit card or cash-back calculator on the site, or /calculators/ only) and make the anchor describe it.
+
+F5: Best-fit cells for Ramp Plus and Brex Premium only restate the price and name no feature, a bare-feature failure. Also 'Lowest-Cost Pick: Divvy' hides a three-way $0 tie.
+FIX: State what each tier adds (e.g. Ramp Plus 30-day trial and 20% annual discount; Brex Premium advanced travel rules per brex.com) and show 'Tie: Divvy, Ramp Free, Brex Essentials ($0)'.
+
+F6: Circular and presumes the reader already uses Divvy; names no concrete reader, and Ramp/Brex also offer credit/charge cards.
+FIX: Name a concrete reader, e.g. teams that need rewards above 2% or accounting-sync features that were not priced here.
+ADDITIONAL INSTRUCTIONS: Rewrite verdict, stillBetterFit and counterexample with NO directives (no Choose/Pick/Select/should/recommendation): use 'X fits teams that...' statements. Replace the intro sentence containing 'features or rewards, not base price' with: 'Ramp Free and Brex Essentials match Divvy at $0 per user, so any switch rests on rewards, travel booking or accounting features.' Cut per-scenario narrative paragraphs in chooseSection that just repeat the table; keep the table, one short summary paragraph, the walk-away sentence, and ONE calculator link to /calculators/ plus /invoice-factoring/factoring-fee-calculator/ only if phrased honestly as a receivables-financing alternative to credit lines (else drop the self-employment-tax link). Table column 'Lowest-Cost Pick' -> 'Lowest Price' and show 'Tie: Divvy, Ramp Free, Brex Essentials ($0)'. Best-fit cells for Ramp Plus ($15/user/mo, 30-day free trial, 20% off annual billing) and Brex Premium ($12/user/mo) must name something beyond the price using only facts given. Rewrite Who This Is Not For to name a concrete reader (teams needing rewards above 2% or accounting-sync not priced here). Keep walk-away sentence. Break up runs of long sentences; vary rhythm; split sentences over 30 words.

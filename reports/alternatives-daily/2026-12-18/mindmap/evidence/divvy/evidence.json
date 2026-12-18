@@ -1,0 +1,178 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/divvy/",
+  "readerQuestion": "What should I use instead of Divvy for business cards and expense management?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/approval-manifest.json",
+      "sha256": "4552b67093a731ac0802ade48aaba06be79c89ed74cdc2cc015aa48395fca2a1"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/chart-review.json",
+      "sha256": "e41593d9cd3ffcb271a6082144c910796c9c89d58e23b0de45ee394035272ef4"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Divvy options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Divvy, Ramp Free, Ramp Plus.",
+  "finding": "Ramp, Brex, Expensify, Navan, Mercury and Capital One Spark Cash Plus are the readable alternatives; Divvy (BILL Spend & Expense) lists $0 per user per month, so alternatives win on features or rewards, not base price.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-18.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Divvy, Ramp Free, Ramp Plus shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Walk away from a switch if you only need a $0 per-user card and budget tool, since Divvy, Ramp Free and Brex Essentials all list $0 per user per month.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/cases.json",
+    "sha256": "0d3cf4fb8c63730458f7ec040b778a8c0dd81c3af922499622134b5382da1e6f"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 7 of 8 compared options on 2026-12-18.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/public-comparison-plan.json",
+        "sha256": "39b5b5f23cd41711168a28189e9cc305a8e334989151a510f93c58ba07252bea"
+      },
+      "coveredItems": [
+        "Divvy",
+        "Ramp Free",
+        "Ramp Plus",
+        "Brex Essentials",
+        "Brex Premium",
+        "Expensify Collect",
+        "Capital One Spark Cash Plus"
+      ],
+      "excludedItems": {
+        "Navan": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Divvy",
+          "url": "https://www.bill.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Divvy (BILL Spend & Expense): base=$0/mo, perSeat=$0/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Ramp Free",
+          "url": "https://ramp.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Ramp Free (Free): base=$0/mo, perSeat=$0/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Ramp Plus",
+          "url": "https://ramp.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Ramp Plus (Plus): base=$0/mo, perSeat=$15/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Brex Essentials",
+          "url": "https://brex.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Brex Essentials (Essentials): base=$0/mo, perSeat=$0/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Brex Premium",
+          "url": "https://brex.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Brex Premium (Premium): base=$0/mo, perSeat=$12/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Expensify Collect",
+          "url": "https://www.expensify.com/pricing",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Expensify Collect (Collect): base=$0/mo, perSeat=$5/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Capital One Spark Cash Plus",
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "checkedAt": "2026-12-18T16:37:40Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+            "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+          },
+          "extractedFacts": "Capital One Spark Cash Plus ($150 annual fee): base=$12.5/mo, perSeat=$0/mo, includedVolume=unlimited."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/research/sources/divvy-benchmark-vendors.json",
+      "sha256": "13945ebba0ac176a8e845c82a1ec610cd31b53a1d36896663c64842454cc358a"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/benchmark-inputs.json",
+      "sha256": "59e1037c67ace5cfe787d4d2f680fc1d68ca5e4acd78a37695a5be8b16d19142"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/public-comparison-plan.json",
+      "sha256": "39b5b5f23cd41711168a28189e9cc305a8e334989151a510f93c58ba07252bea"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/model.py",
+      "sha256": "6fc6fdaa1af806013170f651154a70ed9868215353e83287fdb6bd35b90f5850"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/benchmark-inputs.json",
+        "sha256": "59e1037c67ace5cfe787d4d2f680fc1d68ca5e4acd78a37695a5be8b16d19142"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-18/mindmap/evidence/divvy/output.json",
+      "sha256": "0a918de9a35e6741744de70bb45021aeb1c51fc9763da4bd107da9ec1136ce53"
+    }
+  }
+}

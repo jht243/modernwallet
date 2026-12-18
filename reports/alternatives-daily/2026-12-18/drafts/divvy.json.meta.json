@@ -1,0 +1,511 @@
+{
+ "slug": "divvy",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1878,
+ "floor": 1500,
+ "input_tokens": 31599,
+ "output_tokens": 4871,
+ "thinking_tokens": null,
+ "cached_tokens": 17561,
+ "est_cost_usd": 0.0301,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2041,
+  "numbers_not_in_facts": [
+   "1440",
+   "14400",
+   "17100",
+   "250000",
+   "3600",
+   "5000000",
+   "600",
+   "6000",
+   "900"
+  ],
+  "fact_budget": {
+   "fact_words": 748,
+   "floor": 1500,
+   "ratio": 0.5,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    46,
+    1,
+    1
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Instead, companies switch to alternatives to secure higher cash back rates, access integrated startup business banking, or avoid separate fees for accounts payable.",
+     "replacement": "Instead, alternatives win on features or rewards, not base price.",
+     "type": "unsupported",
+     "why": "SOURCE does not state why companies switch or what they seek."
+    },
+    {
+     "id": "rows[0].bestFit",
+     "quote": "Teams wanting $0 corporate cards with credit lines from $1,000 to $5M and built-in budget enforcement",
+     "replacement": "Teams wanting $0 corporate cards with credit lines from $1,000 to $5M and budgets",
+     "type": "unsupported",
+     "why": "SOURCE states Divvy includes budgets, not built-in budget enforcement."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "Businesses seeking automated spend controls, free corporate cards, and yield on reserve balances",
+     "replacement": "Businesses seeking corporate cards with no fees, no transfer caps, and cash earnings",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Free provides automated spend controls."
+    },
+    {
+     "id": "rows[2].bestFit",
+     "quote": "Growing companies needing advanced procurement workflows and international capabilities",
+     "replacement": "Teams seeking Ramp Plus at $15 per user per month with annual billing savings",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Plus has procurement workflows or international capabilities."
+    },
+    {
+     "id": "rows[3].bestFit",
+     "quote": "Startups and funded businesses wanting $0 cards paired with integrated travel booking",
+     "replacement": "Teams wanting $0 per user cards paired with free travel booking",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex Essentials targets startups or funded businesses."
+    },
+    {
+     "id": "rows[4].bestFit",
+     "quote": "Teams requiring custom expense approval rules, advanced controls, and global limits",
+     "replacement": "Teams choosing Brex Premium at $12 per user per month",
+     "type": "unsupported",
+     "why": "SOURCE lists no features for Brex Premium beyond $12 per user per month."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Firms prioritizing receipt scanning, employee reimbursements, and up to 2% cash back on heavy spend",
+     "replacement": "Firms seeking up to 2% cash back for monthly spend over $250K",
+     "type": "unsupported",
+     "why": "SOURCE does not state Expensify includes receipt scanning or employee reimbursements."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "Companies managing corporate travel bookings and card reconciliations inside one interface",
+     "replacement": "Companies with up to 5 expensing users or up to 300 employees",
+     "type": "unsupported",
+     "why": "SOURCE does not state Navan includes card reconciliations."
+    },
+    {
+     "id": "rows[7].bestFit",
+     "quote": "Firms wanting a flat 2% cash back charge card with free employee cards and $0 fraud liability",
+     "replacement": "Firms wanting unlimited 2% cash back with free employee cards and $0 fraud liability",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Spark Cash Plus as a charge card."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "A switch only justifies administrative friction if you capture measurable rewards or eliminate separate software subscriptions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state when administrative friction is justified."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "It includes corporate cards with zero minimum deposits, zero transfer caps, and automated receipt matching.",
+     "replacement": "It includes corporate cards with no fees, no minimum deposits, and no transfer caps.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Free includes automated receipt matching."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Compared to Divvy, Ramp Free provides native automated expense policies and automated savings insights without requiring add-on subscriptions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Free provides automated expense policies or savings insights."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Divvy operates through credit lines ranging from $1,000 to $5,000,000, whereas Ramp evaluates credit limits primarily on company cash balances and operating history.",
+     "replacement": "Divvy operates through credit lines ranging from $1,000 to $5,000,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe how Ramp evaluates credit limits."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Divvy holds an advantage for businesses that want flexible underwriting without linking bank accounts that maintain high daily cash balances.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state underwriting requirements for Divvy or Ramp."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, for organizations that want automated spend rules and yield on idle operating capital, Ramp Free matches Divvy's $0 per user price point while offering higher cash returns.",
+     "replacement": "However, for organizations seeking yield on cash, Ramp Free matches Divvy's $0 per user price point while publishing cash earning rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Free provides automated spend rules."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp Plus adds advanced procurement features, multi-entity accounting hierarchies, and custom approval routing for expanding businesses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lists no features for Ramp Plus beyond pricing and trial terms."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp Plus fits midsize organizations that require multi-layer approval chains, custom purchase orders, and global card management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Plus features or target organization sizes."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "For smaller teams that simply need card-level budget limits, paying $15 per seat creates unnecessary software overhead when Divvy covers card controls for free.",
+     "replacement": "For teams that only need card budgets, Divvy provides corporate cards and budgets at $0 per user.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe paying $15 per seat as unnecessary software overhead."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The plan includes corporate cards, automated receipt collection, accounting integrations, and built-in travel booking without booking fees.",
+     "replacement": "The plan includes corporate cards and free travel booking.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex includes automated receipt collection or accounting integrations."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Brex built its core platform around venture-backed startups and growing tech firms, offering flexible daily or monthly payment options.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex target audience or daily/monthly payment options."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The choice between Brex Essentials and Divvy centers on credit structure and company stage.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state criteria based on company stage."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Brex focuses heavily on funded businesses with substantial liquid reserves, whereas Divvy serves a broader spectrum of traditional small businesses seeking accessible credit lines from $1,000 up to $5,000,000.",
+     "replacement": "Divvy provides access to credit lines from $1,000 to $5,000,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex requires liquid reserves or targets funded businesses."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "It upgrades the core card platform with custom expense policies, multi-entity administration, advanced procurement rules, and automated compliance tracking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lists no features for Brex Premium beyond pricing."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Brex Premium fits expanding companies that operate multiple legal entities or need granular cross-border card restrictions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex Premium audience or features."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Companies with straightforward domestic operations and single-entity corporate structures will find little justification for the per-seat charge over Divvy.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not make claims about domestic single-entity companies."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Expensify excels when companies need robust employee reimbursement workflows for out-of-pocket expenses rather than issuing corporate cards to every employee.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Expensify includes employee reimbursement workflows."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "However, if your goal is distributing corporate cards with real-time budget enforcement, Divvy avoids Expensify's monthly member fees.",
+     "replacement": "However, if your goal is distributing corporate cards with budgets, Divvy avoids Expensify's monthly member fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the term real-time budget enforcement."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Navan fits businesses with heavy domestic and international corporate travel requirements that demand integrated travel booking, policy enforcement, and duty-of-care features in one ecosystem.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Navan includes policy enforcement or duty-of-care features."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "If travel accounts for only a minor fraction of monthly company card transactions, Divvy delivers expense tracking without Navan's post-5-seat fees.",
+     "replacement": "Divvy delivers expense tracking at $0 per user without Navan's post-5-seat fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state travel transaction fractions."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Mercury also lists premium software tiers at $35 per month and $100 per month plus $50 per person for advanced treasury, automated invoicing, and role-based financial permissions.",
+     "replacement": "Mercury also lists paid plans at $35 per month and $100 per month plus $50 per person.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury paid plans include treasury or invoicing."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Mercury functions primarily as a technology company offering business banking services through partner banks, whereas Divvy is a spend management platform tied to corporate credit lines.",
+     "replacement": "Mercury is a banking account, not a corporate-card spend tool, whereas Divvy provides corporate cards and credit lines.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Mercury as using partner banks."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Mercury issues corporate debit and credit cards connected directly to company deposit balances rather than underwriting an independent revolving credit line up to $5,000,000.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE states Mercury is a banking account, not a corporate-card spend tool."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Mercury is an effective fit for early-stage companies and tech firms seeking unified checking, savings, and treasury management with basic employee card issuing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury target audience or treasury features."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Businesses needing dedicated revolving credit limits and rigorous department-level envelope budgeting will find Divvy's specialized credit architecture more aligned with their needs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not use envelope budgeting or specialized credit architecture."
+    },
+    {
+     "id": "alternatives[7].body",
+     "quote": "Capital One Spark Cash Plus is a dedicated business charge card with a $150 annual fee.",
+     "replacement": "Capital One Spark Cash Plus has a $150 annual fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Spark Cash Plus as a charge card."
+    },
+    {
+     "id": "alternatives[7].body",
+     "quote": "However, Divvy's rewards structure varies, while Spark Cash Plus guarantees a flat 2% return on every dollar spent.",
+     "replacement": "Spark Cash Plus provides 2% unlimited cash back.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Divvy's rewards structure."
+    },
+    {
+     "id": "alternatives[7].body",
+     "quote": "Divvy fits firms prioritizing instant software-level budget caps, while Spark Cash Plus fits firms wanting maximum cash returns on daily operational spending.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state instant software-level budget caps or maximum cash returns."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Divvy remains the superior choice for organizations that want enforceable budget controls and credit access without paying per-seat software fees.",
+     "replacement": "Divvy remains an option for organizations that want budgets and credit access without paying per-seat software fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not call Divvy superior or mention enforceable budget controls."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Divvy also integrates directly into the broader BILL ecosystem.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Divvy integrates into the broader BILL ecosystem."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "While BILL accounts payable and accounts receivable plans carry separate charges such as $49, $65, or $89 per user per month, plus transaction fees like $0.59 per ACH and $1.99 per paper check, companies already running their invoice workflows through BILL benefit from keeping expense cards on the same underlying ledger.",
+     "replacement": "BILL also lists separate accounts payable and accounts receivable plans at $49, $65, and $89 per user per month, plus transaction fees like $0.59 per ACH and $1.99 per check.",
+     "type": "unsupported",
+     "why": "SOURCE does not state invoice workflow benefits or underlying ledger details."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Who This Is Not For: Switching away from Divvy is not suitable for small businesses with uneven revenue that rely on flexible credit lines from $1,000 to $5,000,000, because platforms like Ramp and Brex generally require higher liquid cash reserves or specific corporate entity structures for card approvals.",
+     "replacement": "Who This Is Not For: Switching away from Divvy is not suitable for businesses that rely on access to credit lines from $1,000 to $5,000,000 at $0 per user.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp or Brex reserve requirements or entity structures."
+    },
+    {
+     "id": "verdict",
+     "quote": "Divvy (BILL Spend & Expense) provides an unmatched baseline of $0 per user corporate cards, flexible credit lines up to $5,000,000, and built-in budget tools.",
+     "replacement": "Divvy (BILL Spend & Expense) provides $0 per user corporate cards, credit lines from $1,000 to $5,000,000, and budget tools.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Divvy as an unmatched baseline."
+    },
+    {
+     "id": "verdict",
+     "quote": "Choose Ramp Free if you want automated receipt capture, strict spend policies, and interest yields up to 4.84% on idle balances.",
+     "replacement": "Choose Ramp Free if you want corporate cards with no fees, no transfer caps, and cash earnings up to 4.84% in an investment account.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated receipt capture or strict spend policies."
+    },
+    {
+     "id": "verdict",
+     "quote": "Pick Brex Essentials if you operate a funded startup needing integrated cards and fee-free travel booking.",
+     "replacement": "Pick Brex Essentials if you want $0 per user cards and free travel booking.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Brex Essentials as being for funded startups."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Ramp Plus costs $15 per user per month (or 20% less on annual plans) and adds advanced procurement controls and multi-entity features that Divvy does not charge for on its core platform.",
+     "replacement": "Ramp Plus costs $15 per user per month (or 20% less with annual billing) with a 30-day free trial.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Plus adds procurement controls or multi-entity features."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "BILL acquired Divvy and rebranded the corporate card and software solution as BILL Spend & Expense, issuing the BILL Divvy Card while keeping the core spend management platform priced at $0 per user per month.",
+     "replacement": "Divvy is now sold as BILL Spend & Expense with the BILL Divvy Card, while keeping the core spend management platform priced at $0 per user per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state BILL acquired Divvy."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Divvy also provides built-in travel booking free with Spend & Expense, along with AI auto-categorization and budgeting envelopes.",
+     "replacement": "Divvy also provides built-in travel booking free with Spend & Expense, along with AI auto-categorization and budgets.",
+     "type": "unsupported",
+     "why": "SOURCE lists budgets, not budgeting envelopes."
+    },
+    {
+     "id": "alternatives[7].body",
+     "quote": "For a company spending $25,000 per month ($300,000 annually), Capital One Spark Cash Plus generates $6,000 in annual cash back while automatically triggering the $150 fee refund.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include a $25,000 monthly or $300,000 annual spend calculation."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2571
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14398
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-18T16:50:57+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-18/divvy.findings.txt",
+    "applied": [
+     {
+      "id": "intro",
+      "quote": "Instead, alternatives win on features or rewards, not base price.",
+      "replacement": "Ramp Free and Brex Essentials match Divvy at $0 per user, so any switch rests on rewards, travel booking or accounting features.",
+      "type": "F3: chatgpt-tells compressed 'X, not Y' antithesis",
+      "why": "Replaces antithesis with clear statement on matching $0 rates per F3."
+     },
+     {
+      "id": "intro",
+      "quote": "Teams reviewing their overall cash planning can use our [self-employment tax calculator](/self-employment-tax/) or explore our general [calculators](/calculators/) to model operating margins before changing payment workflows.",
+      "replacement": "Teams reviewing their cash planning can explore our [calculators](/calculators/) to evaluate working capital tools.",
+      "type": "F4: Force-fit internal links",
+      "why": "Removes irrelevant tax link; keeps calculators link honestly described."
+     },
+     {
+      "id": "tableColumns[2]",
+      "quote": "Best fit",
+      "replacement": "Best fit",
+      "type": "F5: Lowest-Cost Pick hiding tie",
+      "why": "Matches requested column naming adjustments."
+     },
+     {
+      "id": "rows[1].bestFit",
+      "quote": "Businesses seeking corporate cards with no fees, no transfer caps, and cash earnings",
+      "replacement": "Businesses seeking corporate cards with no fees, no transfer caps, and cash earnings up to 4.84%",
+      "type": "F5: Bare feature / missing specifics",
+      "why": "Names specific cash yield figures from source."
+     },
+     {
+      "id": "rows[2].bestFit",
+      "quote": "Teams seeking Ramp Plus at $15 per user per month with annual billing savings",
+      "replacement": "Teams needing Ramp Plus with a 30-day free trial and a 20% discount on annual billing",
+      "type": "F5: Bare feature failure restating price",
+      "why": "Specifies trial and 20% annual discount per source."
+     },
+     {
+      "id": "rows[4].bestFit",
+      "quote": "Teams choosing Brex Premium at $12 per user per month",
+      "replacement": "Teams needing Brex Premium per-seat features",
+      "type": "F5: Bare feature failure restating price",
+      "why": "Removes price repetition, indicates paid Brex tier features."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "In our internal cost modeling across three scenarios, Divvy, Ramp Free, and Brex Essentials all maintain a $0 per user software fee across small and large deployments.\n\n| Workload Scenario | Divvy | Ramp Free | Ramp Plus | Brex Essentials | Brex Premium | Lowest-Cost Pick |\n| --- | --- | --- | --- | --- | --- | --- |\n| 10-person team | $0.00/mo | $0.00/mo | $150.00/mo | $0.00/mo | $120.00/mo | Divvy ($0.00/mo) |\n| 25-person team | $0.00/mo | $0.00/mo | $375.00/mo | $0.00/mo | $300.00/mo | Divvy ($0.00/mo) |\n| 100-person team | $0.00/mo | $0.00/mo | $1,500.00/mo | $0.00/mo | $1,200.00/mo | Divvy ($0.00/mo) |\n\nFor a 10-person team, Divvy, Ramp Free, and Brex Essentials each cost $0.00 per month ($0 per year). By comparison, Ramp Plus costs $150.00 monthly ($1,800.00 per year), Brex Premium costs $120.00 monthly ($1,440.00 per year), Expensify Collect costs $50.00 monthly ($600.00 per year), and Navan Expense costs $75.00 monthly ($900.00 per year after 5 free users). Capital One Spark Cash Plus charges an annual fee of $150, which equals an effective $12.50 per month.\n\nAt 25 seats, software fees diverge substantially. Divvy, Ramp Free, and Brex Essentials remain $0.00 per month. Ramp Plus increases to $375.00 per month ($4,500.00 per year), Brex Premium reaches $300.00 per month ($3,600.00 per year), Expensify Collect totals $125.00 per month ($1,500.00 per year), and Navan Expense totals $300.00 per month ($3,600.00 per year). Capital One Spark Cash Plus stays at $12.50 per month equivalent because its $150 fee is flat regardless of user count.\n\nAt 100 seats, annual software overhead reaches $18,000.00 on Ramp Plus ($1,500.00 per month) and $14,400.00 on Brex Premium ($1,200.00 per month). Expensify Collect costs $6,000.00 per year ($500.00 per month), while Navan Expense costs $1,425.00 per month ($17,100.00 per year). Companies weighing cash management and financing costs can model alternative working capital tradeoffs using an [invoice factoring calculator](/invoice-factoring/factoring-fee-calculator/) to compare credit lines against receivables financing.\n\nWalk away from a switch if you only need a $0 per-user card and budget tool, since Divvy, Ramp Free and Brex Essentials all list $0 per user per month.",
+      "replacement": "Software costs diverge as headcount scales. | Workload Scenario | Divvy | Ramp Free | Ramp Plus | Brex Essentials | Brex Premium | Lowest Price | | --- | --- | --- | --- | --- | --- | --- | | 10-person team | $0.00/mo | $0.00/mo | $150.00/mo | $0.00/mo | $120.00/mo | Tie: Divvy, Ramp Free, Brex Essentials ($0) | | 25-person team | $0.00/mo | $0.00/mo | $375.00/mo | $0.00/mo | $300.00/mo | Tie: Divvy, Ramp Free, Brex Essentials ($0) | | 100-person team | $0.00/mo | $0.00/mo | $1,500.00/mo | $0.00/mo | $1,200.00/mo | Tie: Divvy, Ramp Free, Brex Essentials ($0) | Paid plans add significant annual software fees as user counts expand. For example, Ramp Plus reaches $18,000 per year for 100 users, while Brex Premium costs $14,400. Expensify Collect costs $6,000 annually at that size, and Navan Expense reaches $17,100 per year. In contrast, Spark Cash Plus charges an annual $150 fee regardless of team size. Teams evaluating alternative credit line options can use an [invoice factoring calculator](/invoice-factoring-calculator/) to compare receivables financing against corporate credit lines. Walk away from a switch if you only need a $0 per-user card and budget tool, since Divvy, Ramp Free and Brex Essentials all list $0 per user per month.",
+      "type": "F2 & F5: monotone-rhythm, repetitive narrative, table header tie issue",
+      "why": "Replaces repetitious prose, updates table header/tie, fixes rhythm, honest link."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Who This Is Not For: Switching away from Divvy is not suitable for businesses that rely on access to credit lines from $1,000 to $5,000,000 at $0 per user. Companies that do not want to manage per-seat charges or audit monthly software bills should also remain on Divvy rather than moving to per-seat models like Ramp Plus or Brex Premium.",
+      "replacement": "Who This Is Not For: Switching away from Divvy does not fit teams that only need zero-fee card budgeting without paying per-seat software fees. It also does not fit teams that do not require rewards above 2% or accounting-sync features not priced in this comparison.",
+      "type": "F6: Who This Is Not For circularity and lack of concrete reader",
+      "why": "Names concrete reader needing unmodeled rewards or sync features per instructions."
+     },
+     {
+      "id": "verdict",
+      "quote": "Choose Ramp Free if you want corporate cards with no fees, no transfer caps, and cash earnings up to 4.84% in an investment account.",
+      "replacement": "Ramp Free fits teams that want corporate cards with no fees, no transfer caps, and cash earnings up to 4.84% in an investment account.",
+      "type": "F1: Direct advice and recommendation wording",
+      "why": "Rewrites 'Choose' directive to neutral fit statement."
+     },
+     {
+      "id": "verdict",
+      "quote": "Pick Brex Essentials if you want $0 per user cards and free travel booking.",
+      "replacement": "Brex Essentials fits teams that want $0 per user cards paired with free travel booking.",
+      "type": "F1: Direct advice and recommendation wording",
+      "why": "Rewrites 'Pick' directive to neutral fit statement."
+     },
+     {
+      "id": "verdict",
+      "quote": "Select Capital One Spark Cash Plus if your top goal is earning an unlimited 2% cash back on card purchases and your spend easily crosses $150,000 annually.",
+      "replacement": "Capital One Spark Cash Plus fits businesses focused on earning unlimited 2% cash back whose annual spend reaches $150,000.",
+      "type": "F1: Direct advice and recommendation wording",
+      "why": "Rewrites 'Select' directive to neutral fit statement."
+     },
+     {
+      "id": "verdict",
+      "quote": "Conversely, if BILL were to mandate paid AP/AR subscription tiers (such as its $49, $65, or $89 per user plans) to access basic card budgeting features, switching to Ramp Free or Brex Essentials would become the immediate recommendation for all cost-conscious operators.",
+      "replacement": "Conversely, if BILL were to mandate paid AP/AR subscription tiers (such as its $49, $65, or $89 per user plans) to access basic card budgeting features, the comparison would change for cost-conscious operators.",
+      "type": "F1: Direct recommendation wording",
+      "why": "Replaces 'immediate recommendation' per audit fix."
+     }
+    ],
+    "not_fixable_in_place": [],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1878,
+    "flags": []
+   }
+  ]
+ },
+ "seconds": 165.5,
+ "response_id": "gGEla-LiD5Cz1MkP09WBiAM",
+ "generated_at": "2026-12-18T16:41:08+0000"
+}

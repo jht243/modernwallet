@@ -1075,6 +1075,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 17, 2026",
     note: "Apple Cash is fine for friends in Messages, but the 1.7% instant fee, capped at $25, is worth knowing about. If you move big amounts often, a free standard transfer or a bank-to-bank option may fit better.",
   },
+  "/alternatives/trust-and-will/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 18, 2026",
+    note: "Most people compare estate plans on the price of a basic will, but the real question is whether you need a trust. Paying less for a will does not help if probate still applies later.",
+  },
+  "/alternatives/divvy/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 18, 2026",
+    note: "When the core card and expense tool already costs nothing per user, switching has to be justified by features. Compare rewards, accounting sync and travel before moving a finance team.",
+  },
+  "/alternatives/kikoff/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 18, 2026",
+    note: "Credit-building fees look small until they run for two years. Check what each plan reports and whether a deposit comes back before you pay.",
+  },
 
 };
 

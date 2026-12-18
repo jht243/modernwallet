@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Choose Ramp Free if you want corporate cards ... Pick Brex Essentials if you want $0 per user cards ... Select Capital One Spark Cash Plus if your top goal ... switching to Ramp Free or Brex Essentials would become the immediate recommendation for all cost-conscious operators ... should also remain on Divvy rather than moving",
+   "problem": "Direct advice and recommendation wording in the verdict, Who This Is Not For and counterexample ('Choose', 'Pick', 'Select', 'recommendation', 'should'). The site adapter allows only 'fits people who...'.",
+   "fix": "Rewrite as neutral fit statements: 'Ramp Free fits teams that want cash earning rates of up to 4.84%; Brex Essentials fits teams that want free travel booking...'. Replace 'immediate recommendation' with 'the comparison would change'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "At 25 seats, software fees diverge substantially. Divvy, Ramp Free, and Brex Essentials remain $0.00 per month. Ramp Plus increases to $375.00 per month ...",
+   "problem": "monotone-rhythm: sentences 13-25 of the body prose are 13 consecutive long (15+ word) sentences, lengths [38,21,22,19,25,30,17,30,30,29,31,20,24]; GATE sentence rhythm fails at 10+. 10 sentences exceed 30 words (up to 42).",
+   "fix": "Cut the per-scenario narrative that repeats the table, and vary the remaining sentences (add short ones, split the 30+ word ones).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Because Divvy costs $0 per seat on its core spend management product, alternatives do not beat Divvy on base software price alone. Instead, alternatives win on features or rewards, not base price.",
+   "problem": "chatgpt-tells: compressed 'X, not Y' antithesis ('features or rewards, not base price') and restatement of the previous sentence; also inaccurate framing since Ramp Free and Brex Essentials tie rather than lose on price.",
+   "fix": "Replace with one sentence: 'Ramp Free and Brex Essentials match Divvy at $0 per user, so any switch rests on rewards, travel booking or accounting features.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "use our [self-employment tax calculator](/self-employment-tax/) ... model operating margins ... [invoice factoring calculator] to compare credit lines against receivables financing",
+   "problem": "Force-fit internal links: neither tool relates to corporate card or expense software pricing, and the pool-receipt matchedCalculators list does not include them. Anchors are not honest about what the tools do.",
+   "fix": "Link a relevant tool (e.g. a business credit card or cash-back calculator on the site, or /calculators/ only) and make the anchor describe it.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Teams seeking Ramp Plus at $15 per user per month with annual billing savings | Teams choosing Brex Premium at $12 per user per month",
+   "problem": "Best-fit cells for Ramp Plus and Brex Premium only restate the price and name no feature, a bare-feature failure. Also 'Lowest-Cost Pick: Divvy' hides a three-way $0 tie.",
+   "fix": "State what each tier adds (e.g. Ramp Plus 30-day trial and 20% annual discount; Brex Premium advanced travel rules per brex.com) and show 'Tie: Divvy, Ramp Free, Brex Essentials ($0)'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "Who This Is Not For: Switching away from Divvy is not suitable for businesses that rely on access to credit lines from $1,000 to $5,000,000 at $0 per user.",
+   "problem": "Circular and presumes the reader already uses Divvy; names no concrete reader, and Ramp/Brex also offer credit/charge cards.",
+   "fix": "Name a concrete reader, e.g. teams that need rewards above 2% or accounting-sync features that were not priced here.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Ramp Plus increases to $375.00 per month ...",
+   "problem": "Math replays correctly for all scenarios (Ramp Plus 150/375/1,500; Brex Premium 120/300/1,200; Expensify Collect 50/125/500; Navan 75/300/1,425; Spark $12.50/mo) and all vendor facts check out against live pages (BILL $0 per user, credit lines $1,000-$5M, travel free, AP $49/$65/$89, ACH $0.59, check $1.99; Ramp, Brex, Expensify, Navan, Mercury, Capital One). No fact error found; the only table note is that the model excludes cash back and accounting sync.",
+   "fix": "No fix needed for numbers.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "(no file) reports/alternatives-daily/2026-12-18/<slug>-sources.json",
+   "problem": "Page rule 4 requires the per-page sources file with vendor source URLs and check date; it does not exist. Auditor verified against prompts/<slug>.facts.md and live fetch_page.py output instead.",
+   "fix": "Write <slug>-sources.json listing each vendor source URL fetched on 2026-12-18 (no links on the page).",
+   "hard_blocker": false
+  }
+ ]
+}

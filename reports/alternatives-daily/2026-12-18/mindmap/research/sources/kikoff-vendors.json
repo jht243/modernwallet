@@ -1,0 +1,79 @@
+{
+  "retrievedAt": "2026-12-18T00:00:00Z",
+  "subject": "Kikoff",
+  "officialUrl": "https://kikoff.com/",
+  "vendors": [
+    {
+      "name": "Kikoff",
+      "planName": "Basic",
+      "sourceUrl": "https://kikoff.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 5,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Self",
+      "planName": "Credit Builder $35 a month example",
+      "sourceUrl": "https://www.self.inc/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 35,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Chime Credit Builder",
+      "planName": "Secured card, no annual fee",
+      "sourceUrl": "https://www.chime.com/credit-builder/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Grow Credit",
+      "planName": "Build Starter, billed monthly",
+      "sourceUrl": "https://growcredit.com/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 3.99,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Credit Strong",
+      "planName": "Revolv",
+      "sourceUrl": "https://www.creditstrong.com/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 15,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "TomoCredit",
+      "planName": "$0 fees (no subscription price listed)",
+      "sourceUrl": "https://www.tomocredit.com/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Six months",
+      "seats": 1,
+      "monthlyVolume": 6
+    },
+    {
+      "name": "Twelve months",
+      "seats": 1,
+      "monthlyVolume": 12
+    },
+    {
+      "name": "Twenty-four months",
+      "seats": 1,
+      "monthlyVolume": 24
+    }
+  ],
+  "notes": []
+}
