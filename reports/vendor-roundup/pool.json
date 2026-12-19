@@ -1,5 +1,9 @@
 {
-  "generated": "2026-12-17T16:08:14.427Z",
+  "generated": "2026-12-19T16:07:43.640Z",
+  "unemailedRunway": {
+    "listedTotal": 293,
+    "withEmail": 165
+  },
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -23,31 +27,10 @@
       "vertical": "ai-trading-bots",
       "label": "AI trading bots",
       "roundupSlug": "best-ai-trading-bots",
-      "route": "ENRICH",
-      "qualified": 15,
-      "listed": 13,
-      "missing": [
-        {
-          "domain": "octobot.cloud",
-          "name": "5 Best AI Crypto Trading Bots",
-          "site_url": "https://octobot.cloud",
-          "one_liner": "Oct 7, 2026 — 1. OctoBot 2. CryptoHero 3. 3Commas 4. Cryptohopper 5. Pionex Conclusion … 5. Pionex pionex-logo",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        },
-        {
-          "domain": "avatrade.com",
-          "name": "avatrade.com",
-          "site_url": "https://avatrade.com",
-          "one_liner": "",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 8,
-          "primary_email": null
-        }
-      ]
+      "route": "ACCRUE",
+      "qualified": 14,
+      "listed": 14,
+      "missing": []
     },
     {
       "vertical": "ai-stock-pickers",
@@ -83,21 +66,10 @@
       "vertical": "robinhood-agentic-trading-alternatives",
       "label": "AI trading assistants",
       "roundupSlug": "robinhood-agentic-trading-alternatives",
-      "route": "ENRICH",
-      "qualified": 15,
+      "route": "ACCRUE",
+      "qualified": 14,
       "listed": 14,
-      "missing": [
-        {
-          "domain": "koinly.io",
-          "name": "10 Best AI Trading Apps (October 2026)",
-          "site_url": "https://koinly.io",
-          "one_liner": "AI trading apps use machine learning to analyze markets, generate trade signals, and automate investing across crypto, stocks, and more. Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 15,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "mortgage-lenders",
@@ -130,21 +102,10 @@
       "vertical": "money-market-accounts",
       "label": "money market accounts",
       "roundupSlug": "best-money-market-accounts",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 15,
-      "listed": 14,
-      "missing": [
-        {
-          "domain": "beaconbank.com",
-          "name": "Beacon One Money Market Account",
-          "site_url": "https://beaconbank.com",
-          "one_liner": "If your daily balance is $25,000.00 or more, the interest rate paid on the entire balance in your account will be 3.154% with an Annual Percentage Yield of 3.20 ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 1,
-          "primary_email": null
-        }
-      ]
+      "listed": 15,
+      "missing": []
     },
     {
       "vertical": "budgeting-apps-for-couples",
@@ -159,29 +120,18 @@
       "vertical": "401k-providers-for-small-business",
       "label": "401(k) providers",
       "roundupSlug": "best-401k-providers-for-small-business",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 20,
-      "listed": 19,
-      "missing": [
-        {
-          "domain": "simplyretirement.com",
-          "name": "The simple 401(k) plan for small businesses",
-          "site_url": "https://simplyretirement.com",
-          "one_liner": "Simply Retirement by Principal ® is a 401(k) plan solution that's designed specifically for small businesses with fewer than 100 employees. Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "listed": 20,
+      "missing": []
     },
     {
       "vertical": "net-worth-tracker",
       "label": "net worth trackers",
       "roundupSlug": "best-net-worth-tracker",
       "route": "ACCRUE",
-      "qualified": 27,
-      "listed": 27,
+      "qualified": 28,
+      "listed": 28,
       "missing": []
     },
     {
@@ -197,60 +147,19 @@
       "vertical": "online-will-makers",
       "label": "online will makers",
       "roundupSlug": "best-online-will-makers",
-      "route": "ENRICH",
-      "qualified": 14,
+      "route": "ACCRUE",
+      "qualified": 12,
       "listed": 12,
-      "missing": [
-        {
-          "domain": "help.trustandwill.com",
-          "name": "Comparing Online Estate Planning Options (Common ...",
-          "site_url": "https://help.trustandwill.com",
-          "one_liner": "Feb 5, 2026 — Quicken WillMaker & Trust (by Nolo). A long-standing estate planning software product that allows users to generate wills and trusts, often in a ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 10,
-          "primary_email": null
-        },
-        {
-          "domain": "justanswer.com",
-          "name": "Creating a Will Online: How to Choose the Best Service",
-          "site_url": "https://justanswer.com",
-          "one_liner": "Aug 11, 2022 — 1. Best Overall: Nolo's Quicken WillMaker & Trust · 2. Best Value: US Legal Wills · 3. Best for Ease of Use: Trust & Will · 4. Best Comprehensive ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 15,
-          "primary_email": "press@justanswer.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "living-trust-services",
       "label": "living trust services",
       "roundupSlug": "best-living-trust-services",
       "route": "ENRICH",
-      "qualified": 39,
-      "listed": 36,
+      "qualified": 38,
+      "listed": 37,
       "missing": [
-        {
-          "domain": "store.nolo.com",
-          "name": "Online Living Trust FAQ",
-          "site_url": "https://store.nolo.com",
-          "one_liner": "You have access to your Online Living Trust for a year from the purchase date. During that time, you can revise your trust (this is called amending and ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 1,
-          "primary_email": null
-        },
-        {
-          "domain": "simplytrust.com",
-          "name": "Revocable Living Trust",
-          "site_url": "https://simplytrust.com",
-          "one_liner": "A revocable living trust holds your assets during your lifetime. You remain in full control and can change or revoke it at any time. After death, assets pass to ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        },
         {
           "domain": "mycalilaw.com",
           "name": "Framingham Trusts Attorney",
@@ -267,21 +176,10 @@
       "vertical": "estate-planning-software",
       "label": "estate planning software",
       "roundupSlug": "best-estate-planning-software",
-      "route": "ENRICH",
-      "qualified": 11,
+      "route": "ACCRUE",
+      "qualified": 10,
       "listed": 10,
-      "missing": [
-        {
-          "domain": "clio.com",
-          "name": "Top-rated estate planning law software for wills, trusts & probate",
-          "site_url": "https://clio.com",
-          "one_liner": "Try Clio For Free Clio features. Work in Progress $5,650, Outstanding Balance $2,000 Standardize information collection Create custom fields",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 2,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "budgeting-apps",
@@ -305,21 +203,10 @@
       "vertical": "brokerage-accounts-for-interest-on-cash",
       "label": "brokerage accounts",
       "roundupSlug": "best-brokerage-accounts-for-interest-on-cash",
-      "route": "ENRICH",
-      "qualified": 6,
+      "route": "ACCRUE",
+      "qualified": 5,
       "listed": 5,
-      "missing": [
-        {
-          "domain": "trading212.com",
-          "name": "Earn high interest on your uninvested cash",
-          "site_url": "https://trading212.com",
-          "one_liner": "Earn interest on your uninvested cash with Trading 212. Earn 3.8% on your GBP cash Paid daily. No minimums or limits.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 2,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "high-yield-savings-accounts",
@@ -334,21 +221,10 @@
       "vertical": "robo-advisors",
       "label": "robo-advisors",
       "roundupSlug": "best-robo-advisors",
-      "route": "ENRICH",
-      "qualified": 3,
+      "route": "ACCRUE",
+      "qualified": 2,
       "listed": 2,
-      "missing": [
-        {
-          "domain": "revolut.com",
-          "name": "What is a robo-advisor? A beginner's guide",
-          "site_url": "https://revolut.com",
-          "one_liner": "Mar 25, 2026 — A robo-advisor is a digital platform that provides automated, algorithm-driven financial planning and investment services with minimal human ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "credit-cards-for-fair-credit",
@@ -364,29 +240,9 @@
       "label": "custodial Roth IRA providers",
       "roundupSlug": "best-custodial-roth-ira-providers",
       "route": "ENRICH",
-      "qualified": 6,
+      "qualified": 4,
       "listed": 3,
       "missing": [
-        {
-          "domain": "blog.preferredtrustcompany.com",
-          "name": "Best IRA Firms: How to Choose the Right Self-Directed ...",
-          "site_url": "https://blog.preferredtrustcompany.com",
-          "one_liner": "Jun 20, 2025 — Discover how to evaluate and choose the best IRA firms for self-directed retirement investing. Learn what to look for in a custodian, ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 6,
-          "primary_email": null
-        },
-        {
-          "domain": "advice.metrocu.org",
-          "name": "What Is a Custodial IRA?",
-          "site_url": "https://advice.metrocu.org",
-          "one_liner": "A Roth or Traditional custodial IRA is an excellent option for setting your child up for a successful retirement. However, remember the main differences between ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        },
         {
           "domain": "directedira.com",
           "name": "Roth IRA",
@@ -412,61 +268,28 @@
       "vertical": "personal-loan-rates-by-lender",
       "label": "personal loan lenders",
       "roundupSlug": "personal-loan-rates-by-lender",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 23,
-      "listed": 22,
-      "missing": [
-        {
-          "domain": "alliantcreditunion.org",
-          "name": "Personal Loans",
-          "site_url": "https://alliantcreditunion.org",
-          "one_liner": "With an Alliant personal loan, receive quick approval, often with same-day deposit in your account, amounts from $1000 up to $100000. Apply now!",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 11,
-          "primary_email": null
-        }
-      ]
+      "listed": 23,
+      "missing": []
     },
     {
       "vertical": "student-loans-bad-credit",
       "label": "student loan lenders",
       "roundupSlug": "best-student-loans-bad-credit",
-      "route": "ENRICH",
-      "qualified": 8,
+      "route": "ACCRUE",
+      "qualified": 7,
       "listed": 7,
-      "missing": [
-        {
-          "domain": "stilt.com",
-          "name": "THIS is how to get a bad credit student loan for grad school ...",
-          "site_url": "https://stilt.com",
-          "one_liner": "Jan 14, 2025 — Direct Unsubsidized Loan: A great option for those with bad credit The interest rates are fixed and tend to be lower than those of private  ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "student-loan-refinance",
       "label": "student loan refinance companies",
       "roundupSlug": "best-student-loan-refinance",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 9,
-      "listed": 8,
-      "missing": [
-        {
-          "domain": "universityfederalcu.studentchoice.org",
-          "name": "Guide to Refinance",
-          "site_url": "https://universityfederalcu.studentchoice.org",
-          "one_liner": "Jan 6, 2026 — Refinancing your student loans can help you simplify multiple loans, lower your rate and payment, or pay things off sooner.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "listed": 9,
+      "missing": []
     },
     {
       "vertical": "secured-credit-cards",
@@ -509,19 +332,9 @@
       "label": "portfolio analysis tools",
       "roundupSlug": "best-portfolio-backtesting-and-analysis-tools",
       "route": "ENRICH",
-      "qualified": 24,
-      "listed": 19,
+      "qualified": 23,
+      "listed": 21,
       "missing": [
-        {
-          "domain": "lazyportfolioetf.com",
-          "name": "Portfolio Backtest and Simulation",
-          "site_url": "https://lazyportfolioetf.com",
-          "one_liner": "With a Lazy Portfolio, you can set a rebalancing strategy and a trend filter. Rebalancing has no effect on single-asset portfolios. Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        },
         {
           "domain": "wisdomtree.com",
           "name": "PATH",
@@ -533,30 +346,10 @@
           "primary_email": null
         },
         {
-          "domain": "etfreplay.com",
-          "name": "ETFreplay",
-          "site_url": "https://etfreplay.com",
-          "one_liner": "ETFreplay provides charts and backtesting tools for investors in U.S. Exchange Traded Funds (ETFs). Backtests include portfolio allocations, moving average, ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        },
-        {
           "domain": "portfolioslab.com",
           "name": "Portfolio Analysis",
           "site_url": "https://portfolioslab.com",
           "one_liner": "Evaluate your investment portfolio with PortfoliosLab's online portfolio analysis tool. Backtest returns, assess risk metrics, and compare performance ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 12,
-          "primary_email": null
-        },
-        {
-          "domain": "tradewell.app",
-          "name": "https://www.tradewell.app/portfolio-backtesting",
-          "site_url": "https://tradewell.app",
-          "one_liner": "",
           "site_kind": "unknown",
           "has_pricing": null,
           "serp_rank": 12,
@@ -568,101 +361,19 @@
       "vertical": "merchant-cash-advance-companies",
       "label": "merchant cash advance companies",
       "roundupSlug": "best-merchant-cash-advance-companies",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 35,
-      "listed": 31,
-      "missing": [
-        {
-          "domain": "weareuncapped.com",
-          "name": "Merchant Cash Advance: The Right Choice For Your ...",
-          "site_url": "https://weareuncapped.com",
-          "one_liner": "Sep 14, 2021 — Merchant cash advances are commercial transactions where a lender purchases a percentage of your future sales. This is a popular financing ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 5,
-          "primary_email": null
-        },
-        {
-          "domain": "gofundshop.com",
-          "name": "Fundshop",
-          "site_url": "https://gofundshop.com",
-          "one_liner": "Merchant Cash Advance is an alternative financing to a standard small business loan. Fundshop will select the most profitable MCA option for your business.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 5,
-          "primary_email": "nataliya@gofundshop.com"
-        },
-        {
-          "domain": "svpfundinggroup.com",
-          "name": "10 Best Alternative Lenders for Small Businesses",
-          "site_url": "https://svpfundinggroup.com",
-          "one_liner": "Nov 18, 2024 — BlueVine is a well-known alternative lender that offers lines of credit and invoice factoring to small businesses. Whether you need capital for ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 2,
-          "primary_email": null
-        },
-        {
-          "domain": "bluerockoptions.com",
-          "name": "10 Non-SBA & Non-Bank Small Business Loan Alternatives ...",
-          "site_url": "https://bluerockoptions.com",
-          "one_liner": "Mar 11, 2021 — 1. Term loans · 2. Short term loans · 3. Business credit cards · 4. Business lines of credit · 5. Merchant cash advances · 6. Equipment or inventory ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "listed": 35,
+      "missing": []
     },
     {
       "vertical": "invoice-factoring-companies",
       "label": "invoice factoring companies",
       "roundupSlug": "best-invoice-factoring-companies",
-      "route": "ENRICH",
-      "qualified": 36,
-      "listed": 32,
-      "missing": [
-        {
-          "domain": "porterfreightfunding.com",
-          "name": "Porter Freight Funding",
-          "site_url": "https://porterfreightfunding.com",
-          "one_liner": "Porter Freight Funding helps trucking companies get paid faster with freight factoring, fuel card savings, and 24/7 support.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 1,
-          "primary_email": null
-        },
-        {
-          "domain": "fastarfunding.com",
-          "name": "Types Of Factoring To Improve Your Cash Flow",
-          "site_url": "https://fastarfunding.com",
-          "one_liner": "Dec 13, 2012 — These are 1) non recourse factoring vs. recourse factoring and 2) full notification factoring vs. non-notification factoring. Invoice Financing ...",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        },
-        {
-          "domain": "learn.tai-software.com",
-          "name": "Triumph Business Capital",
-          "site_url": "https://learn.tai-software.com",
-          "one_liner": "Fast invoice factoring lets you manage your cash flow and stay on track financially. With the Triumph Business Capital integration, users can transmit files ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 4,
-          "primary_email": null
-        },
-        {
-          "domain": "info.rivierafinance.com",
-          "name": "Riviera Finance Invoice Factoring",
-          "site_url": "https://info.rivierafinance.com",
-          "one_liner": "Riviera Finance is a nationwide invoice factoring company that helps SMB get the money they need to run their businesses. Learn more.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 7,
-          "primary_email": null
-        }
-      ]
+      "route": "ACCRUE",
+      "qualified": 33,
+      "listed": 33,
+      "missing": []
     },
     {
       "vertical": "business-line-of-credit-rates-by-lender",
@@ -697,21 +408,10 @@
       "vertical": "same-day-business-loans",
       "label": "business lenders",
       "roundupSlug": "best-same-day-business-loans",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 10,
-      "listed": 9,
-      "missing": [
-        {
-          "domain": "sbgfunding.com",
-          "name": "Emergency Business Loans",
-          "site_url": "https://sbgfunding.com",
-          "one_liner": "Emergency business loans from SBG Funding. Same-day decisions, funding in 24 hours. No collateral, no hard credit pull. FICO 500+ OK. Apply in 5 minutes.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 17,
-          "primary_email": null
-        }
-      ]
+      "listed": 10,
+      "missing": []
     },
     {
       "vertical": "business-bank-accounts",
@@ -747,21 +447,10 @@
       "vertical": "mileage-tracker-apps",
       "label": "mileage tracker apps",
       "roundupSlug": "best-mileage-tracker-apps",
-      "route": "ENRICH",
-      "qualified": 22,
+      "route": "ACCRUE",
+      "qualified": 21,
       "listed": 21,
-      "missing": [
-        {
-          "domain": "godaddy.com",
-          "name": "6 best mileage tracker apps for small businesses",
-          "site_url": "https://godaddy.com",
-          "one_liner": "May 14, 2019 — 6 best mileage tracker apps for small businesses · 1. MileIQ · 2. Hurdlr · 3. QuickBooks Self Employed · 4. SherpaShare · 5. TripLog · 6. Everlance. Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 5,
-          "primary_email": "affiliates@godaddy.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "accounting-software-for-freelancers",
@@ -778,18 +467,8 @@
       "roundupSlug": "best-invoicing-apps-for-freelancers",
       "route": "ENRICH",
       "qualified": 47,
-      "listed": 44,
+      "listed": 46,
       "missing": [
-        {
-          "domain": "zarmoney.com",
-          "name": "5 Best Freelancer Invoicing Software",
-          "site_url": "https://zarmoney.com",
-          "one_liner": "GetApp rates it 4.2 for pricing and functionality. G2 rates the freelancer invoicing software at 4. quickbooks average rating 1 quickbooks average rating 2 ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 1,
-          "primary_email": null
-        },
         {
           "domain": "invoicesimple.com",
           "name": "Best 8 Invoice2go Alternatives",
@@ -799,16 +478,6 @@
           "has_pricing": null,
           "serp_rank": 1,
           "primary_email": null
-        },
-        {
-          "domain": "solidinvoice.co",
-          "name": "Invoice Ninja Alternative: MIT License, Hosted from $9/mo",
-          "site_url": "https://solidinvoice.co",
-          "one_liner": "SolidInvoice's core is MIT licensed : no restrictions, ever. We host it for you from $9/month, less than Invoice Ninja's cheapest hosted tier, so there's no ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
         }
       ]
     },
@@ -816,101 +485,28 @@
       "vertical": "bookkeeping-services",
       "label": "bookkeeping services for small businesses",
       "roundupSlug": "best-bookkeeping-services-for-small-businesses",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 33,
-      "listed": 31,
-      "missing": [
-        {
-          "domain": "aenten.com",
-          "name": "Local Bookkeeping & Accounting Services For Baltimore, MD ...",
-          "site_url": "https://aenten.com",
-          "one_liner": "Our accounting and bookkeeping services in Baltimore, MD, help businesses maintain accurate books, improve cash flow, and stay prepared for tax season.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        },
-        {
-          "domain": "invedus.com",
-          "name": "Best Bookkeeping Services in Houston for Businesses",
-          "site_url": "https://invedus.com",
-          "one_liner": "Aug 8, 2026 — What are the Best Bookkeeping Services in Houston? · 1. Invedus Outsourcing · 2. Global Bookkeeping & Tax Solutions · 3. Paramount Bookkeeping ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 16,
-          "primary_email": null
-        }
-      ]
+      "listed": 33,
+      "missing": []
     },
     {
       "vertical": "freelancer-tax-preparers",
       "label": "tax preparation services for freelancers and gig workers",
       "roundupSlug": "best-tax-preparation-services-for-freelancers",
-      "route": "ENRICH",
-      "qualified": 19,
-      "listed": 17,
-      "missing": [
-        {
-          "domain": "freetaxusa.com",
-          "name": "File as a Paid Preparer Today",
-          "site_url": "https://freetaxusa.com",
-          "one_liner": "File client tax returns fast. Sign returns, import W-2s, IRS e-file, and more. Federal is always free & state tax returns are only $15.99 each.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 4,
-          "primary_email": null
-        },
-        {
-          "domain": "taxslayerpro.com",
-          "name": "How to Start A Tax Preparation Business From Home",
-          "site_url": "https://taxslayerpro.com",
-          "one_liner": "Mar 30, 2026 — We'll cover the logistics of becoming an at-home tax preparer, including licensing, registering your business, and meeting education or ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 4,
-          "primary_email": null
-        }
-      ]
+      "route": "ACCRUE",
+      "qualified": 18,
+      "listed": 18,
+      "missing": []
     },
     {
       "vertical": "cpa-tax-advisers",
       "label": "CPAs and tax advisers",
       "roundupSlug": "how-to-choose-a-cpa-or-tax-adviser",
-      "route": "ENRICH",
-      "qualified": 10,
+      "route": "ACCRUE",
+      "qualified": 7,
       "listed": 7,
-      "missing": [
-        {
-          "domain": "focuscpa.com",
-          "name": "Best CPA Firm in California: 7 Non-Negotiables ...",
-          "site_url": "https://focuscpa.com",
-          "one_liner": "May 18, 2026 — Learn how to choose the best CPA firm in California. Discover 7 must-have qualities every business owner should demand before hiring.",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 2,
-          "primary_email": null
-        },
-        {
-          "domain": "thervo.com",
-          "name": "The 10 Best Tax Accountants in Los Angeles, CA (2026)",
-          "site_url": "https://thervo.com",
-          "one_liner": "Top 10 tax accountants in Los Angeles, CA · Gerald Deutsch, CPA · BC TAX PREP LLC · Kirkwall Group · Best Tax & Audit, Inc. · JGTaxPro · Bancor Financial Group. Read more",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        },
-        {
-          "domain": "natptax.com",
-          "name": "natptax.com",
-          "site_url": "https://natptax.com",
-          "one_liner": "",
-          "site_kind": "unknown",
-          "has_pricing": null,
-          "serp_rank": 3,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "california-independent-insurance-agencies",

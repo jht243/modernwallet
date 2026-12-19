@@ -2,38 +2,25 @@
  "slug": "best-portfolio-backtesting-and-analysis-tools",
  "rows": [
   {
-   "name": "LazyPortfolioETF",
-   "domain": "lazyportfolioetf.com",
-   "url": "https://www.lazyportfolioetf.com/",
+   "name": "PortfoliosLab",
+   "domain": "portfolioslab.com",
+   "url": "https://portfolioslab.com/tools/portfolio-analysis",
    "values": [
-    "Yes, historical returns of popular passive ETF portfolios",
-    "Not published",
-    "Comparing lazy ETF portfolios; Monte Carlo and seasonality tools"
+    "Yes, dividend-adjusted daily price backtests against the S&P 500 or any benchmark",
+    "Free account: 10 analyses a month over 5 years; paid plans add full history",
+    "Checking return, drawdown and risk by holding"
    ]
   },
   {
-   "name": "ETFreplay",
-   "domain": "etfreplay.com",
-   "url": "https://www.etfreplay.com/",
+   "name": "WisdomTree PATH",
+   "domain": "wisdomtree.com",
+   "url": "https://www.wisdomtree.com/us/tools",
    "values": [
-    "Yes, ETF allocation, moving average and ratio backtests",
-    "Login or subscribe offered; plan terms not published",
-    "Testing ETF strategies and tracking trends"
+    "Stress tests portfolios against market scenarios; historical backtest not stated",
+    "Registration gate noted on WisdomTree pages; price not published",
+    "Financial advisors analyzing client portfolios"
    ]
   }
  ],
- "cut": [
-  {
-   "domain": "finmasters.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "bogleheads.org",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "tradewell.app",
-   "why": "category 2 \u2014 domain redirects to an unrelated news portal (simcast.com)"
-  }
- ]
+ "cut": []
 }

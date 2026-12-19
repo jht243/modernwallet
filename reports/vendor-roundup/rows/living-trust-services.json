@@ -2,23 +2,17 @@
  "slug": "best-living-trust-services",
  "rows": [
   {
-   "name": "SimplyTrust",
-   "domain": "simplytrust.com",
-   "url": "https://simplytrust.com/",
+   "name": "Cali Law",
+   "domain": "mycalilaw.com",
+   "url": "https://www.mycalilaw.com/",
    "values": [
-    "SimplyTrust",
-    "$12/month listed for revocable living trust",
-    "Separate pour-over will form; not stated as included",
-    "Links to funding articles; no funding service stated",
+    "Flat rates advertised; no figure published",
     "Not published",
-    "No; site says it is not a law firm"
+    "Not published",
+    "Not stated",
+    "Yes; Framingham, MA estate planning attorney firm"
    ]
   }
  ],
- "cut": [
-  {
-   "domain": "store.nolo.com",
-   "why": "category 1 \u2014 Nolo store subdomain; Nolo already listed at nolo.com"
-  }
- ]
+ "cut": []
 }

@@ -1100,6 +1100,27 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "2026-12-18",
     note: "Department of Education guidance, as reported, says servicers began sending SAVE notices on July 1, 2026 and that borrowers get 90 days from their own notice to pick a plan. Confirm your date on your servicer notice and at studentaid.gov.",
   },
+  "/roundup/best-living-trust-services/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "A living trust is a paperwork decision before it is a price decision, so compare who drafts it and what funding help you actually get. Ask a lawyer in your state whether a flat-fee service fits your estate before you pay.",
+  },
+  "/roundup/business-line-of-credit-rates-by-lender/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "A credit line is cheapest when you draw little and repay fast, so the fee structure matters more than the headline rate. Ask each lender for the full cost on your own draw pattern before you apply.",
+  },
+  "/roundup/best-business-bank-accounts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "Monthly fees on business checking are mostly avoidable if you can hold the required balance, so check that number against your real cash cushion first. Pick the account whose waiver you will meet in your slowest month.",
+  },
+  "/roundup/best-restaurant-hr-support-services-in-massachusetts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "Restaurant owners usually need payroll and compliance help before they need full HR, so start by deciding who should run payroll. Ask for written pricing at your headcount, since most of these providers quote by request.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

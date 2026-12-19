@@ -2616,6 +2616,19 @@
       "No; site says it is not a law firm"
      ],
      "added": "2026-12-18"
+    },
+    {
+     "name": "Cali Law",
+     "domain": "mycalilaw.com",
+     "url": "https://www.mycalilaw.com/",
+     "values": [
+      "Flat rates advertised; no figure published",
+      "Not published",
+      "Not published",
+      "Not stated",
+      "Yes; Framingham, MA estate planning attorney firm"
+     ],
+     "added": "2026-12-19"
     }
    ]
   },
@@ -4014,6 +4027,28 @@
       "Testing ETF strategies and tracking trends"
      ],
      "added": "2026-12-17"
+    },
+    {
+     "name": "PortfoliosLab",
+     "domain": "portfolioslab.com",
+     "url": "https://portfolioslab.com/tools/portfolio-analysis",
+     "values": [
+      "Yes, dividend-adjusted daily price backtests against the S&P 500 or any benchmark",
+      "Free account: 10 analyses a month over 5 years; paid plans add full history",
+      "Checking return, drawdown and risk by holding"
+     ],
+     "added": "2026-12-19"
+    },
+    {
+     "name": "WisdomTree PATH",
+     "domain": "wisdomtree.com",
+     "url": "https://www.wisdomtree.com/us/tools",
+     "values": [
+      "Stress tests portfolios against market scenarios; historical backtest not stated",
+      "Registration gate noted on WisdomTree pages; price not published",
+      "Financial advisors analyzing client portfolios"
+     ],
+     "added": "2026-12-19"
     }
    ]
   },
@@ -4815,6 +4850,18 @@
       "Business owners wanting local lending; call 877-992-8663 for rates"
      ],
      "added": "2026-12-03"
+    },
+    {
+     "name": "Flagstar Bank",
+     "domain": "flagstar.com",
+     "url": "https://www.flagstar.com/small-business/borrow/business-lines-of-credit.html",
+     "values": [
+      "Business line of credit; application starts at a branch",
+      "Not published",
+      "Fees may include application, origination, annual fee and out-of-pocket costs",
+      "Flagstar business customers who can apply in a branch"
+     ],
+     "added": "2026-12-19"
     }
    ]
   },
@@ -6285,6 +6332,18 @@
       "Freelancers who want a free plan or a self-hosted option"
      ],
      "added": "2026-12-17"
+    },
+    {
+     "name": "Invoice Simple",
+     "domain": "invoicesimple.com",
+     "url": "https://www.invoicesimple.com/pricing",
+     "values": [
+      "Plans from $6.99/month (3 invoices); $14.99 (10); $21.99 unlimited",
+      "Payment reminders on Plus plan and up",
+      "Not published",
+      "Freelancers sending a few invoices a month from a phone"
+     ],
+     "added": "2026-12-19"
     }
    ]
   },
@@ -7460,6 +7519,42 @@
       "Not published"
      ],
      "added": "2026-11-02"
+    },
+    {
+     "name": "Gusto",
+     "domain": "gusto.com",
+     "url": "https://gusto.com/product/pricing",
+     "values": [
+      "Payroll and HR software with benefits and compliance tools",
+      "Simple plan $49/month + $6 per person; Plus $80 + $12 (as of Dec 2026)",
+      "Gusto processes payroll and files payroll taxes",
+      "Not stated"
+     ],
+     "added": "2026-12-19"
+    },
+    {
+     "name": "Toast Payroll",
+     "domain": "pos.toasttab.com",
+     "url": "https://pos.toasttab.com/products/payroll",
+     "values": [
+      "Payroll and team management software; requires Toast POS",
+      "Not published; quote-based outside promotional bundles",
+      "Payroll runs inside the Toast POS system",
+      "Not stated"
+     ],
+     "added": "2026-12-19"
+    },
+    {
+     "name": "SynergySuite",
+     "domain": "synergysuite.com",
+     "url": "https://synergysuite.com/pricing",
+     "values": [
+      "Restaurant management software with an HR & Staffing module",
+      "Not published; plans say call for pricing",
+      "Payroll module not named; integrates with payroll providers",
+      "Not stated"
+     ],
+     "added": "2026-12-19"
     }
    ]
   },

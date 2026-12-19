@@ -2,14 +2,14 @@
  "slug": "business-line-of-credit-rates-by-lender",
  "rows": [
   {
-   "name": "Haven Credit Union",
-   "domain": "amucu.org",
-   "url": "https://www.amucu.org/",
+   "name": "Flagstar Bank",
+   "domain": "flagstar.com",
+   "url": "https://www.flagstar.com/small-business/borrow/business-lines-of-credit.html",
    "values": [
-    "Revolving line; secured or unsecured; can be secured by accounts receivable",
-    "Rates depend on credit and term; no figure published on page",
+    "Business line of credit; application starts at a branch",
     "Not published",
-    "Business owners wanting local lending; call 877-992-8663 for rates"
+    "Fees may include application, origination, annual fee and out-of-pocket costs",
+    "Flagstar business customers who can apply in a branch"
    ]
   }
  ],

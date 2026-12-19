@@ -1,26 +1,39 @@
 {
  "slug": "best-restaurant-hr-support-services-in-massachusetts",
- "rows": [],
- "cut": [
+ "rows": [
   {
-   "domain": "themanifest.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "Gusto",
+   "domain": "gusto.com",
+   "url": "https://gusto.com/product/pricing",
+   "values": [
+    "Payroll and HR software with benefits and compliance tools",
+    "Simple plan $49/month + $6 per person; Plus $80 + $12 (as of Dec 2026)",
+    "Gusto processes payroll and files payroll taxes",
+    "Not stated"
+   ]
   },
   {
-   "domain": "vendordirectory.shrm.org",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "Toast Payroll",
+   "domain": "pos.toasttab.com",
+   "url": "https://pos.toasttab.com/products/payroll",
+   "values": [
+    "Payroll and team management software; requires Toast POS",
+    "Not published; quote-based outside promotional bundles",
+    "Payroll runs inside the Toast POS system",
+    "Not stated"
+   ]
   },
   {
-   "domain": "hiringcafe.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "designrush.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
-  },
-  {
-   "domain": "krowdbase.com",
-   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+   "name": "SynergySuite",
+   "domain": "synergysuite.com",
+   "url": "https://synergysuite.com/pricing",
+   "values": [
+    "Restaurant management software with an HR & Staffing module",
+    "Not published; plans say call for pricing",
+    "Payroll module not named; integrates with payroll providers",
+    "Not stated"
+   ]
   }
- ]
+ ],
+ "cut": []
 }
