@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "query": "What should I verify before filing my 2026 return so my refund is not delayed?",
+  "searchQuery": "What should I verify before filing my 2026 return so my refund is not delayed?",
+  "contextQueries": [],
+  "publisher": "www.themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "group-smb-founders",
+        "publicDescription": "Over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech",
+        "relationship": "Unnamed client groups",
+        "topic": "Small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns",
+        "workSummary": "Owner-supplied experience (2026-11-25): direct operational, automation, and advisory work with over 50 small business founders and operators across independent doctor's offices, law firms, finance and lending firms, hospitality, construction/HOA boards, wellness/retail, multi-business executives, and tech/gaming companies.",
+        "possibleUses": "Wide-and-deep personal-finance, investing, dividend stocks vs S&P 500 index fund, ETF, tax-drag, retirement, cash-flow, and tool-selection commentary comparing how different business types (such as time-poor high-bracket doctors and lawyers vs. seasonal/lumpy-cash-flow owners vs. multi-business executives) and career/age stages (accumulation-phase founders vs. exit-minded or near-retiree owners) weigh simplicity, cash yield, concentration risk, and total return.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all clients and founders strictly anonymous (never invent client names, fake survey percentages, or unstated portfolio returns). Frame patterns as qualitative operator observations paired with transparent educational math, never individualized investment, tax, or legal advice.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 50 small business founders across industries) and grounded qualitative/operational patterns; never invent survey percentages, client identities, or personal investment advice."
+      },
+      "topicMatches": [
+        "2026",
+        "return"
+      ],
+      "matchSources": {
+        "question": [
+          "2026",
+          "return"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-050",
+        "publicDescription": "A private-equity firm evaluating its portfolio companies’ websites",
+        "relationship": "Client projects",
+        "topic": "Private-equity portfolio research",
+        "workSummary": "SEO snapshots, meeting notes and supporting growth case-study material. The inspected notes discuss evaluation and planning; a wider implementation contract was not verified.",
+        "possibleUses": "Portfolio-company search audits, translating findings into business opportunities and evaluating a site-growth program.",
+        "evidenceStatus": "Research delivered; implementation not established",
+        "limits": "Research and sales/discovery work is documented. Do not describe a portfolio-wide implementation as completed.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-052",
+        "publicDescription": "A media and entertainment company",
+        "relationship": "Client projects",
+        "topic": "Media",
+        "workSummary": "Approved record identifies a media engagement; its detailed work and outcomes are not specified.",
+        "possibleUses": "Media project experience, limited to the approved engagement description.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-057",
+        "publicDescription": "A gaming platform with a recorded history of 60,000 daily players",
+        "relationship": "Client projects",
+        "topic": "Gaming operations",
+        "workSummary": "Existing records describe a gaming platform supporting 60,000 daily players and seven custom games. This is a historical figure, not a current operating claim.",
+        "possibleUses": "Game-platform operation, player onboarding, rewards and engagement.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-063",
+        "publicDescription": "A fractional-loan investment business",
+        "relationship": "Client projects",
+        "topic": "Financial services",
+        "workSummary": "Approved record identifies a finance-sector engagement; detailed deliverables are not specified.",
+        "possibleUses": "Finance-sector implementation experience, only at the supported level of detail.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-067",
+        "publicDescription": "A wellness retailer exploring sales and operations automation",
+        "relationship": "Discovery & proposals",
+        "topic": "Wellness business operations",
+        "workSummary": "An August 2026 discovery record discusses lead qualification and integration between Shopify, warehouse systems, accounting and Monday.com.",
+        "possibleUses": "A discovery/planning example for prioritizing automation; no delivered-implementation result established.",
+        "evidenceStatus": "Meeting record; delivery not established",
+        "limits": "Exclude personal/family mail. Do not claim an integration was deployed from the meeting alone.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "2026"
+      ],
+      "matchSources": {
+        "question": [
+          "2026"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-068",
+        "publicDescription": "A financial-services firm exploring an AI and technology audit",
+        "relationship": "Discovery & proposals",
+        "topic": "Financial-firm operations",
+        "workSummary": "Discovery notes, correspondence and a private lead-qualification survey discuss integration, intake, data access and a proposed technology audit.",
+        "possibleUses": "A needs-discovery or audit-planning example, not an implemented-system success story.",
+        "evidenceStatus": "Discovery and proposal records",
+        "limits": "The different spellings refer to the same local lead. A qualification survey is not an audience-research dataset.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-hoa",
+        "publicDescription": "HOA & condo boards across the USA",
+        "relationship": "Unnamed client groups",
+        "topic": "Community operations",
+        "workSummary": "Existing approved experience covers governance and operations for multiple boards. Individual boards are not named in the inspected public-fact list.",
+        "possibleUses": "Governance and operations lessons, grounded in the relevant underlying record.",
+        "evidenceStatus": "Approved anonymous group",
+        "limits": "Do not invent board names, a sample size or a claim that all boards had the same result.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "not"
+      ],
+      "matchSources": {
+        "question": [
+          "not"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-medical-practices",
+        "publicDescription": "Over 7 small medical practices (independent doctor's offices, with over 10 years of experience working with doctors)",
+        "relationship": "Unnamed client groups",
+        "topic": "Medical practice operations, office optimization, patient intake, billing & healthcare policy impact",
+        "workSummary": "Owner-supplied experience (2026-11-25): over 10 years working with doctors and over 7 small medical practices on internal office optimizations, front-desk and patient-intake workflows, eligibility and documentation bottlenecks, scheduling, billing coordination, and small-practice operations.",
+        "possibleUses": "Operational, financial, and administrative commentary on how Medicaid/Medicare rules, work requirements, insurance verification, prior authorization, coverage churn, patient intake, and healthcare-finance policy changes affect small doctor's offices, staff workload, cash flow, and patients, plus practical preparation steps for both practices and patients.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all medical practices and doctors strictly anonymous (never invent clinic names, patient outcomes, or unstated dollar or percentage figures). Restrict commentary to operational, administrative, financial, and workflow impacts; never give clinical or medical advice or claim to have tested medical treatments, clinics, or drugs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 7 small medical practices; over 10 years working with doctors) and grounded operational observations; never invent practice names, client measurements, or clinical claims."
+      },
+      "topicMatches": [
+        "2026"
+      ],
+      "matchSources": {
+        "question": [
+          "2026"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

@@ -1,0 +1,21 @@
+-xtrends-run/blobs/7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6/cases-preview.json",
+      "sha256": "7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6",
+      "checkedAt": "2026-12-19T16:54:46.897126+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/cases-preview.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/handoff-write.json",
+    "sha256": "40aabc8d61a1cc25a72ce91095684ea1addf5fd701461b8321cd67ad67dfb4a2"
+  }
+}
+

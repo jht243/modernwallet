@@ -1,0 +1,88 @@
+ retrievable without being loaded into every new worker.
+
+An AUDIT handoff retains a distinct producer and reviewer. PUBLISH additionally requires actual snapshot and review references, validated by the site's existing rendered-review and native release gates. Preserve qualifying paid-client/upsell exceptions and all their real evidence. Use workflow-handoff.py reconcile-findings only with an actual independent preparation PASS explicitly resolving those finding IDs. Never infer that a generic PASS resolves unrelated findings. No extra planned human gate is introduced.
+
+Canonical identity: the chart manifest and its actual independently authored preparation review must carry the same stable jobId as the canonical handoff. Retain that identity across retries; do not create a date-based replacement job or edit another reviewer’s findings/verdict to fill a missing field.
+
+Owner preparation/continuation correction 2026-11-09: Every preflight prepare needs the worker's actual context-id and context-epoch, including its first reading. Keep those identities across ordinary handoff or artifact revisions; change epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-12-19-xtrends-run/preflight-audit/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-19-modernwallet",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/common-tax-filing-mistakes/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/f6538ad52e19a5ec0dc1ad7d37342c388e3b50976e734f69c0331493e60d211c/approval-manifest.json",
+      "sha256": "f6538ad52e19a5ec0dc1ad7d37342c388e3b50976e734f69c0331493e60d211c",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/083b18f8608ce294a20e2b781aa896dc77cb43c8eef68b5d0d21ec86b8c39c73/2026-12-19-xtrends.md",
+      "sha256": "083b18f8608ce294a20e2b781aa896dc77cb43c8eef68b5d0d21ec86b8c39c73",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/bc401dd2917d0bebc0c05daf815e324a2e3e19d65eaef76cfc0c059b6a6705b5/preview-snapshot.json",
+      "sha256": "bc401dd2917d0bebc0c05daf815e324a2e3e19d65eaef76cfc0c059b6a6705b5",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/preview-snapshot.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b/readiness.md",
+      "sha256": "1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e/chart-review.json",
+      "sha256": "e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a/request-brief.txt",
+      "sha256": "51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/request-brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088/coverage-lookup.txt",
+      "sha256": "b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a/irs-reminder-get-ready-now-for-2027-filing-season.txt",
+      "sha256": "eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-reminder-get-ready-now-for-2027-filing-season.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec/working-families-tax-cuts-individuals-and-work

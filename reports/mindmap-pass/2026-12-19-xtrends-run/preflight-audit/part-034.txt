@@ -1,0 +1,74 @@
+ers.txt",
+      "sha256": "d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/working-families-tax-cuts-individuals-and-workers.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221/irs-tax-withholding-estimator.txt",
+      "sha256": "30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-tax-withholding-estimator.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91/irs-estimated-taxes.txt",
+      "sha256": "0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-estimated-taxes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520/keyword-volumes.json",
+      "sha256": "93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c/autocomplete-refund-delay.csv",
+      "sha256": "7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-refund-delay.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef/autocomplete-get-ready.csv",
+      "sha256": "5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-get-ready.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6/cases-preview.json",
+      "sha256": "7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6",
+      "checkedAt": "2026-12-19T17:04:31.171260+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/cases-preview.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/bc401dd2917d0bebc0c05daf815e324a2e3e19d65eaef76cfc0c059b6a6705b5/preview-snapshot.json",
+    "sha256": "bc401dd2917d0bebc0c05daf815e324a2e3e19d65eaef76cfc0c059b6a6705b5",
+    "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/preview-snapshot.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/handoff-audit.json",
+    "sha256": "412875881082c42f4837bcd03272a4f4d5e63a31b4a56849f9289d9b6fc9877c"
+  }
+}
+

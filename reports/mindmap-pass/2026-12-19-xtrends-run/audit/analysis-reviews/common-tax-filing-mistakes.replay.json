@@ -1,0 +1,50 @@
+{
+ "units": "USD, federal income tax, tax year 2026",
+ "scenarios": [
+  {
+   "id": "tips",
+   "label": "Single filer, tipped worker",
+   "status": "single",
+   "agi": 52000,
+   "deduction": 8000,
+   "deduction_name": "qualified tips",
+   "cap": 25000,
+   "phaseout_start": 150000,
+   "taxable_without": 35900,
+   "taxable_with": 27900,
+   "tax_without": 4060.0,
+   "tax_with": 3100.0,
+   "tax_at_stake": 960.0
+  },
+  {
+   "id": "overtime",
+   "label": "Married couple filing jointly, overtime premium",
+   "status": "mfj",
+   "agi": 140000,
+   "deduction": 10000,
+   "deduction_name": "overtime premium",
+   "cap": 25000,
+   "phaseout_start": 300000,
+   "taxable_without": 107800,
+   "taxable_with": 97800,
+   "tax_without": 13140.0,
+   "tax_with": 11240.0,
+   "tax_at_stake": 1900.0
+  },
+  {
+   "id": "carloan",
+   "label": "Single filer, new-car loan",
+   "status": "single",
+   "agi": 85000,
+   "deduction": 2400,
+   "deduction_name": "car loan interest",
+   "cap": 10000,
+   "phaseout_start": 100000,
+   "taxable_without": 68900,
+   "taxable_with": 66500,
+   "tax_without": 9870.0,
+   "tax_with": 9342.0,
+   "tax_at_stake": 528.0
+  }
+ ]
+}

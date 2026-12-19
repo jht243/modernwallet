@@ -1,0 +1,118 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/common-tax-filing-mistakes/",
+  "readerQuestion": "What should I verify before filing my 2026 return so my refund is not delayed? [PAA unavailable (no DataForSEO key); ac 38/43 question completions on 'tax refund delay' ask why/whether a refund is delayed]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/approval-manifest.json",
+      "sha256": "f6538ad52e19a5ec0dc1ad7d37342c388e3b50976e734f69c0331493e60d211c"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/chart-review.json",
+      "sha256": "e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Existing article, new section 1 ahead of the existing 'Why Common Tax Mistakes Cost More Than You Think' section; table within the top 40 percent of the page",
+    "reason": "The reader's job is a checklist plus a sense of the dollars at stake for their own filer type; three modeled filer profiles in a finite table answer it, and the matched paycheck calculator covers the variable-input withholding check.",
+    "readerInputs": [
+      "Filer type (single/joint)",
+      "Which new deduction applies (overtime, tips, car loan interest)",
+      "Marginal bracket"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "A finite three-scenario table answers the checklist question statically; the reader-adjustable withholding and car-loan inputs already live in the existing /paycheck-calculator/ and /car-loan-interest-deduction-calculator/, which the section links instead of rebuilding."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "A static table answers faster; no changing values to explain."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who search for what to check before filing a 2026 return get generic refund-delay explainers. The page lists mistakes but does not say which new 2026 deductions are worth the paperwork, what an IRS Online Account or direct deposit check involves, or when the new deductions do not apply.",
+  "finding": "Entering one new 2026 deduction correctly is worth roughly $528 to $1,900 of federal income tax across three modeled filer profiles below the phaseout thresholds (single tipped worker, $960; married couple with overtime premium, $1,900; single filer with new-car loan interest, $528). The pre-filing checks that protect it are IRS Individual Online Account access, direct deposit details confirmed before filing, correct SSNs and records (VIN for car loan interest), and a withholding check for W-2 or pension income.",
+  "conditions": "Modeled filers are below the IRS phaseout starts (MAGI $150,000 single / $300,000 joint for tips and overtime; $100,000 / $200,000 for car loan interest), take the standard deduction, have wage income only, and fall in the 10 to 22 percent brackets. Tips need a listed customarily-tipped occupation and no SSTB employment or self-employment; overtime counts only the premium portion above the regular rate, reported on a W-2, 1099 or statement; car loan interest needs a post-2024 loan, US final assembly, a personal-use vehicle and the VIN on the return.",
+  "whatWouldChange": "MAGI above the phaseout start, no qualifying expense, straight-time pay instead of an overtime premium, a lease or pre-2025 loan, SSTB work, or an occupation not on the IRS tipped list removes the benefit. New IRS guidance on the deductions or a change to the 2026 brackets would change the dollar figures.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/evidence/common-tax-filing-mistakes/cases.json",
+    "sha256": "855a30e78061b79f15af69d4362c455ebcaf03ef103fdedbc8a4b111b781ef62"
+  },
+  "caseDecisions": "None of the retrieved approved cases (cases.json; medical-practice operations and small-business operator records) fits an IRS refund-preparation checklist without implying individualized tax advice. Selected: none. Rejected: all, for lack of topical overlap.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/request-brief.txt",
+      "sha256": "51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-reminder-get-ready-now-for-2027-filing-season.txt",
+      "sha256": "eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/working-families-tax-cuts-individuals-and-workers.txt",
+      "sha256": "d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-tax-withholding-estimator.txt",
+      "sha256": "30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-estimated-taxes.txt",
+      "sha256": "0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/keyword-volumes.json",
+      "sha256": "93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-refund-delay.csv",
+      "sha256": "7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-get-ready.csv",
+      "sha256": "5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/research/cases-preview.json",
+      "sha256": "7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6"
+    }
+  ],
+  "method": "For each scenario, taxable income = AGI minus the 2026 standard deduction; federal tax is computed with the IRS 2026 10, 12 and 22 percent brackets (single and married filing jointly) with and without the new deduction. Tax at stake = tax without minus tax with. Script: model.py, output: output.json.",
+  "units": "USD of federal income tax, tax year 2026",
+  "limitations": "Ordinary wage income only; standard deduction; no credits, QBI deduction, state tax or payroll tax; phaseout reduction rates are not modeled because filers are below the thresholds; figures are illustrations of order of magnitude, not a return.",
+  "counterexample": "A single filer with MAGI above $150,000, a joint filer above $300,000, an SSTB worker, or someone whose overtime is straight-time pay has no deduction to protect, so the dollar figures do not apply and the checklist reduces to Online Account, direct deposit and withholding checks.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-19-xtrends-run/evidence/common-tax-filing-mistakes/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/evidence/common-tax-filing-mistakes/model.py",
+      "sha256": "442ee1c5b5c5b45269bfde084e2ff3efb5fcaf5ab545a60aaca00be677bc4c56"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-19-xtrends-run/request-brief.txt",
+        "sha256": "51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/evidence/common-tax-filing-mistakes/output.json",
+      "sha256": "0ba76fd655b4b57f215ad91fb77259538dd05fc3068415a73044ff0b79721f32"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Illustrative three-scenario model from IRS 2026 brackets and deduction caps; not a product test and not individualized tax advice.",
+    "publicMethod": "Assumptions and formula stated beside the table on the page; inputs are the IRS Working Families Tax Cuts page.",
+    "placement": "Top-half section 1 of the page, beside the three-scenario table"
+  }
+}

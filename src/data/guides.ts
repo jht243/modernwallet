@@ -16757,18 +16757,24 @@ export const GUIDES: Guide[] = [
 
   {
     slug: "common-tax-filing-mistakes",
+    updated: "2026-12-19",
     title: "9 Common Tax Mistakes and How to Avoid Them This Filing Season",
     metaDescription:
       "Learn the 9 most common tax mistakes, from missing 1099 income to missed deadlines, and simple ways to avoid IRS penalties, interest, and audit risk.",
     h1: "9 Common Tax Mistakes and How to Avoid Them",
     cardBlurb: "Nine tax filing errors that trigger IRS penalties and audits, plus the habits that keep your return accurate and on time.",
     introText:
-      "Common tax mistakes cost taxpayers real money every year through penalties, interest, and delayed refunds. The [IRS](https://www.irs.gov/) processes more than 160 million individual returns each year, and even a small error triggers the same automated penalty and interest calculations as a large one. Most of these mistakes are avoidable if you know what to check before filing. This guide covers nine common tax mistakes, the real dollar cost of one of them, and the specific steps you can take to keep your return accurate.",
+      "A correctly entered new 2026 deduction was worth $528 to $1,900 of federal income tax in our three modeled filer cases, so verify the items below before filing your return. Common tax mistakes cost taxpayers real money every year through penalties, interest, and delayed refunds. The [IRS](https://www.irs.gov/) processes more than 160 million individual returns each year, and even a small error triggers the same automated penalty and interest calculations as a large one. Most of these mistakes are avoidable if you know what to check before filing. This guide covers nine common tax mistakes, the real dollar cost of one of them, and the specific steps you can take to keep your return accurate.",
     sections: [
+      {
+        heading: "Get Ready for the 2027 Filing Season: What to Verify Before You File",
+        body:
+          "In our three modeled filer cases, claiming a new 2026 deduction correctly saved $528 to $1,900 in federal income tax, but unverified details can trigger processing delays. Before filing a 2026 return in 2027, confirm four core items across your accounts, deductions, and withholding. The [Internal Revenue Service (IRS) reminder](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season) urges filers to prepare early to avoid filing errors and delayed refunds.\n\n1. **IRS Individual Online Account access.** An [IRS Individual Online Account](https://www.irs.gov/account) lets you review tax records, view digital notices, and track return status.\n2. **Direct deposit details.** Under Executive Order 14247, the IRS generally stopped issuing paper refund checks after Sept. 30, 2025, with limited exceptions. Confirm banking routing numbers before filing, entering them only on IRS.gov or your tax software, as the agency will never call, text, or email for bank details.\n3. **Social Security numbers and deduction records.** Claiming the American Opportunity Tax Credit or Lifetime Learning Credit for 2026 requires valid Social Security numbers for you, your spouse if filing jointly, and the student if the student is your dependent. Claiming car loan interest also requires reporting the vehicle identification number (VIN) on your return and verifying final assembly records.\n4. **Withholding and estimated tax payments.** Filers with W-2 wages or pensions should use the [Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator), updating it in late December only if withholding changed during the year. Gig-only filers cannot use the tool and should consult the [IRS estimated tax page](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes).\n\nIn our internal tax modeling, we computed 2026 federal income tax with and without each deduction for three filers below the phaseout thresholds, finding tax savings of $528 to $1,900. Baseline assumptions sit beside the table.\n\n| Filer | Deduction entered | Tax without it | Tax with it | Tax at stake |\n| :--- | :--- | :--- | :--- | :--- |\n| Single tipped worker | $8,000 qualified tips | $4,060 | $3,100 | $960 |\n| Married filing jointly | $10,000 overtime premium | $13,140 | $11,240 | $1,900 |\n| Single filer | $2,400 car loan interest | $9,870 | $9,342 | $528 |\n\nAssumptions: standard deduction ($16,100 single, $32,200 joint), wage income only, 10 to 22 percent brackets, and zero state taxes or credits.\n\nWalk away from this model if your modified adjusted gross income exceeds the phaseout start of $100,000 for single filers ($200,000 joint) for car loan interest, or $150,000 ($300,000 joint) for tips and overtime, as our calculations cover only filers below the thresholds. Skip the deduction hunt if tips come from a specified service trade or business or an occupation not on the IRS customarily-tipped list. You must also skip these claims if your overtime lacks the premium portion above regular pay (the half in time-and-a-half) on a Form W-2, Form 1099, or payer statement, or if your car loan represents a lease, began before 2025, or finances a vehicle assembled outside the United States without a reported VIN.\n\nCheck your current withholding and take-home pay with our [paycheck calculator](/paycheck-calculator/). If you bought an eligible vehicle, review potential deductions with our [car loan interest deduction calculator](/car-loan-interest-deduction-calculator/). You can also plan ahead with our [tax filing deadline 2027](/guides/tax-filing-deadline-2027/) guide for upcoming filing and extension dates.\n\nOur modeling shows what is at stake, and the IRS says early preparation can help avoid filing errors and refund delays. This process protects W-2 and gig filers below phaseout thresholds who claim supported expenses, but income above the phaseout thresholds shrinks these deductions, and missing paperwork can disqualify them. Review your withholding records and IRS online profile this week to verify every figure before you submit your return.",
+      },
       {
         heading: "Why Common Tax Mistakes Cost More Than You Think",
         body:
-          "A single tax return error can trigger penalties, interest, and a slower refund, even when the mistake was honest. The IRS runs every return through automated matching against the W-2s and 1099s it already has on file. A mismatch flags your return for review before a human ever looks at it.\n\nErrors also raise your audit risk. A return with a math error, an unreported 1099, or a questionable deduction stands out more than a clean one. Even without a full audit, the IRS usually just adjusts your return and mails a bill for the difference, plus interest.\n\nDelayed refunds are the most common consequence, even for honest mistakes. The IRS pulls any return with a mismatch, a missing form, or an identity-verification flag out of the normal processing queue for manual review. A refund that should take two to three weeks can stretch past two months while an examiner sorts it out.\n\nThe penalties themselves add up fast. Failure-to-file penalties run 5% of the unpaid tax per month, capped at 25%. Failure-to-pay penalties add another 0.5% per month, and both come with interest that compounds daily until the balance is paid in full.",
+          "A single tax return error can trigger penalties, interest, and a slower refund, even when the mistake was honest. The IRS runs every return through automated matching against the W-2s and 1099s it already has on file. A mismatch flags your return for review before a human ever looks at it.\n\nErrors also raise your audit risk. A return with a math error, an unreported 1099, or a questionable deduction stands out more than a clean one. Even without a full audit, the IRS usually just adjusts your return and mails a bill for the difference, plus interest.\n\nDelayed refunds are the most common consequence, even for honest mistakes. The IRS pulls any return with a mismatch, a missing form, or an identity-verification flag out of the normal processing queue for manual review.\n\nThe penalties themselves add up fast. Failure-to-file penalties run 5% of the unpaid tax per month, capped at 25%. Failure-to-pay penalties add another 0.5% per month, and both come with interest that compounds daily until the balance is paid in full.",
       },
       {
         heading: "9 Common Tax Filing Mistakes That Cost Real Money",
@@ -16797,6 +16803,8 @@ export const GUIDES: Guide[] = [
       },
     ],
     tools: [
+      { href: "/paycheck-calculator/", label: "Paycheck calculator" },
+      { href: "/car-loan-interest-deduction-calculator/", label: "Car loan interest deduction calculator" },
       { href: "/tax-resolution/", label: "Tax resolution calculator" },
       { href: "/guides/tax-tips/", label: "Tax tips" },
       { href: "/guides/back-taxes-guide/", label: "Back taxes guide" },
@@ -16804,9 +16812,19 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       {
+        question: "What should I check before filing my 2026 tax return?",
+        answer:
+          "Before filing your 2026 tax return, check four core items highlighted in an [Internal Revenue Service (IRS) reminder](https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season): your IRS Online Account, direct deposit details, Social Security numbers (SSNs) and records for new deductions and credits, and tax withholding. The IRS generally stopped issuing paper refund checks, and getting ready early can help avoid refund delays. You also need complete documentation and required SSNs for education tax credits, qualified tips, and overtime pay, while car loan interest requires a VIN.",
+      },
+      {
+        question: "Can I use the IRS Tax Withholding Estimator if I only have gig income?",
+        answer:
+          "No, the [Internal Revenue Service (IRS) Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) can only be used by people with a W-2 job or a pension or annuity with federal income tax withholding. People with self-employment or gig income and no W-2 or pension withholding cannot use the Estimator. Instead, you should see the [IRS estimated tax page](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes), which states that individuals generally must make estimated payments if they expect to owe $1,000 or more when they file.",
+      },
+      {
         question: "What is the most common tax filing mistake?",
         answer:
-          "Math errors and missing income are the two most common tax filing mistakes, according to IRS return-adjustment data. Math errors get caught automatically by e-file software, but missing income, like a 1099 from gig work or a side job, causes system mismatches and triggers notices months after you file. Reconciling every 1099 and W-2 against your own records before you submit fixes both.",
+          "Math errors and missing income are among the most common tax filing mistakes. Math errors get caught automatically by e-file software, but missing income, like a 1099 from gig work or a side job, causes system mismatches and triggers notices months after you file. Reconciling every 1099 and W-2 against your own records before you submit fixes both.",
       },
       {
         question: "What happens if I make a mistake on my tax return?",
@@ -16839,6 +16857,9 @@ export const GUIDES: Guide[] = [
       { label: "IRS — Failure to Pay Penalty", url: "https://www.irs.gov/payments/failure-to-pay-penalty" },
       { label: "IRS — About Form 1040-X, Amended U.S. Individual Income Tax Return", url: "https://www.irs.gov/forms-pubs/about-form-1040x" },
       { label: "IRS — Digital Assets", url: "https://www.irs.gov/filing/digital-assets" },
+      { label: "IRS — Get Ready for the 2027 Filing Season (IR-2026-149)", url: "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season" },
+      { label: "IRS — Working Families Tax Cuts: Individuals and Workers", url: "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers" },
+      { label: "IRS — Tax Withholding Estimator", url: "https://www.irs.gov/individuals/tax-withholding-estimator" },
     ],
   },
 

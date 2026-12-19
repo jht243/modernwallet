@@ -1,0 +1,35 @@
+ve as advisory."
+    },
+    {
+      "id": "A1-F8",
+      "status": "open",
+      "evidence": "FIX: \"avoid avoidable errors\" -> \"avoid filing errors\"."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "IR-2026-149, WFTC and Estimator texts support every factual bullet, but Publisher's Take 'prevents costly IRS processing delays' and 'freeze a substantial refund' exceed the IRS wording, and 'extra earnings above caps ... eliminate these benefits' misstates caps and gradual phaseouts."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Two consequential tax wordings exceed the sources: Publisher's Take 'prevents costly IRS processing delays' and the generalized '$528 to $1,900' range for any new deduction; see findings A1-F1 and A1-F4, both fixable by wording edits."
+    },
+    {
+      "id": "R1-1-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "AOTC/LLC bullet says SSNs for 'the student, filer, and spouse' but IR-2026-149 requires the student's SSN only when the student is a dependent and the spouse's only if filing jointly; inherited '160 million returns' and 'most common consequence' remain unsourced on page."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Closing takeaway says modeling and IRS guidance 'show' verification helps avoid errors, but the model only computes tax savings and IRS guidance says 'can help'; 'eliminate these benefits' contradicts the walk-away's phaseout framing."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/handoff-write-r2.json",
+    "sha256": "cbb65283fd036201a500affa65736504ecd48c11db0fa24a9107752d2a38a854"
+  }
+}
+

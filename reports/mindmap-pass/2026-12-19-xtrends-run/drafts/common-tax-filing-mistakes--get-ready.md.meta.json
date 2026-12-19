@@ -1,0 +1,66 @@
+{
+ "slug": "common-tax-filing-mistakes--get-ready",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 601,
+ "floor": 400,
+ "input_tokens": 20580,
+ "output_tokens": 1033,
+ "thinking_tokens": 6778,
+ "cached_tokens": 17074,
+ "est_cost_usd": 0.0332,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 601,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 1047,
+   "floor": 400,
+   "ratio": 2.62,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L5",
+     "quote": "An [IRS Individual Online Account](https://www.irs.gov/account) lets you review tax records, view digital notices, and track return status without waiting for physical letters.",
+     "replacement": "An [IRS Individual Online Account](https://www.irs.gov/account) lets you review tax records, view digital notices, and track return status.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention physical letters or waiting for them."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 606
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 5598
+  }
+ },
+ "seconds": 111.6,
+ "response_id": "A7gma923G_PDxdIP6-654Ao",
+ "generated_at": "2026-12-19T17:01:38+0000"
+}

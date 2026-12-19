@@ -1125,6 +1125,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 19, 2026",
     note: "Software fees are only part of a restaurant POS bill, because hardware, processing and contract length decide the real monthly cost. Pricing a flat plan and a per-station plan side by side is the cleanest way to see where each one breaks even.",
   },
+  "/guides/common-tax-filing-mistakes/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "Missing basic details on your deductions can slow your return and delay your refund. If you plan to claim car loan interest, confirm your vehicle assembly location and VIN before you submit. Taking five minutes to verify these records upfront can help you avoid costly IRS processing delays.",
+  },
+  "/common-tax-filing-mistakes/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "Missing basic details on your deductions can slow your return and delay your refund. If you plan to claim car loan interest, confirm your vehicle assembly location and VIN before you submit. Taking five minutes to verify these records upfront can help you avoid costly IRS processing delays.",
+  },
 
 };
 

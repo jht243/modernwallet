@@ -1,0 +1,1 @@
+A correctly entered new 2026 deduction is worth $528 to $1,900 of federal income tax in our internal modeling, so verify the items below before filing your return.

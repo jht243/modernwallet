@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-19-modernwallet",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/common-tax-filing-mistakes/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/f6538ad52e19a5ec0dc1ad7d37342c388e3b50976e734f69c0331493e60d211c/approval-manifest.json",
+      "sha256": "f6538ad52e19a5ec0dc1ad7d37342c388e3b50976e734f69c0331493e60d211c",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/083b18f8608ce294a20e2b781aa896dc77cb43c8eef68b5d0d21ec86b8c39c73/2026-12-19-xtrends.md",
+      "sha256": "083b18f8608ce294a20e2b781aa896dc77cb43c8eef68b5d0d21ec86b8c39c73",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/574c4209217f9f00b494950e2aa0c1196cfec4686e893152d113b2b329702b02/preview-snapshot-r2.json",
+      "sha256": "574c4209217f9f00b494950e2aa0c1196cfec4686e893152d113b2b329702b02",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b/readiness.md",
+      "sha256": "1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e/chart-review.json",
+      "sha256": "e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a/request-brief.txt",
+      "sha256": "51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/request-brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088/coverage-lookup.txt",
+      "sha256": "b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a/irs-reminder-get-ready-now-for-2027-filing-season.txt",
+      "sha256": "eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-reminder-get-ready-now-for-2027-filing-season.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec/working-families-tax-cuts-individuals-and-workers.txt",
+      "sha256": "d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/working-families-tax-cuts-individuals-and-workers.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221/irs-tax-withholding-estimator.txt",
+      "sha256": "30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-tax-withholding-estimator.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91/irs-estimated-taxes.txt",
+      "sha256": "0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-estimated-taxes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520/keyword-volumes.json",
+      "sha256": "93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c/autocomplete-refund-delay.csv",
+      "sha256": "7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-refund-delay.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef/autocomplete-get-ready.csv",
+      "sha256": "5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-get-ready.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6/cases-preview.json",
+      "sha256": "7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/cases-preview.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/af3d116305b9b7eeac82246ea65ae9e53a984c41f04a48f4fcb79706e37fc533/review.json",
+      "sha256": "af3d116305b9b7eeac82246ea65ae9e53a984c41f04a48f4fcb79706e37fc533",
+      "checkedAt": "2026-12-19T17:06:51.724800+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b/readiness.md",
+      "sha256": "1ff829c8247a90931ce606b7936a5514072baaf6717e800460996d2f771fd23b",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e/chart-review.json",
+      "sha256": "e9c18830b6581db28afb9a2dfc0944e1a5abf400ddbd56fdf734f5681b88e80e",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a/request-brief.txt",
+      "sha256": "51c5420a38bbac7babab746e4ed48d0c56c434a187fb3992c0c47599d25ada6a",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/request-brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088/coverage-lookup.txt",
+      "sha256": "b4832af4ffd73f6f9d4efad0384ec52521b9df766ce3101d36c25ee533189088",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a/irs-reminder-get-ready-now-for-2027-filing-season.txt",
+      "sha256": "eda0d59e62c0eada57f94d75e5174b2b45eafc0c8c2330f2b149bb8f0330e73a",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-reminder-get-ready-now-for-2027-filing-season.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec/working-families-tax-cuts-individuals-and-workers.txt",
+      "sha256": "d02676bbacb78cc8ff807b84a99b3a068cef92c8f49781ee5ec2696e18776fec",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/working-families-tax-cuts-individuals-and-workers.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221/irs-tax-withholding-estimator.txt",
+      "sha256": "30f7e02de38679260da93865383bfaf260c7a15479d5e3cc7c9ae738678b3221",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-tax-withholding-estimator.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91/irs-estimated-taxes.txt",
+      "sha256": "0084d9675aa8d67965f2f8e442c39dfabcefc215cf965946420a8ac924982c91",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/sources/irs-estimated-taxes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520/keyword-volumes.json",
+      "sha256": "93e34210ca073a785f3a908c399695b47328794cca4038964bfd7807dcf29520",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c/autocomplete-refund-delay.csv",
+      "sha256": "7b98c516b971a6253549cedd0ddb0e93bfc371ca3d64d137ac8dd0b4963e015c",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-refund-delay.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef/autocomplete-get-ready.csv",
+      "sha256": "5d535ea94eabb061e7c0c7f99195b48a5ea1a583680eb7413adf7aea1c9ff6ef",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/autocomplete-get-ready.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6/cases-preview.json",
+      "sha256": "7b7886a3aeb4f242c23e80f867a2e67ec29b733d0653a764afd2d7b1c1464bc6",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/research/cases-preview.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/af3d116305b9b7eeac82246ea65ae9e53a984c41f04a48f4fcb79706e37fc533/review.json",
+      "sha256": "af3d116305b9b7eeac82246ea65ae9e53a984c41f04a48f4fcb79706e37fc533",
+      "checkedAt": "2026-12-19T17:08:52.235528+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/blobs/574c4209217f9f00b494950e2aa0c1196cfec4686e893152d113b2b329702b02/preview-snapshot-r2.json",
+    "sha256": "574c4209217f9f00b494950e2aa0c1196cfec4686e893152d113b2b329702b02",
+    "originPath": "reports/mindmap-pass/2026-12-19-xtrends-run/audit/preview-snapshot-r2.json"
+  },
+  "findings": [
+    {
+      "id": "A1-F1",
+      "status": "open",
+      "evidence": "FIX /common-tax-filing-mistakes/ reviewer-notes (both keys): \"prevents costly IRS processing delays\" -> \"can help you avoid costly IRS processing delays\"; and \"can quickly stall your return and freeze a substantial refund\" -> \"can slow your return and delay your refund\"."
+    },
+    {
+      "id": "A1-F2",
+      "status": "open",
+      "evidence": "FIX guides.ts Get Ready body: \"extra earnings above caps or missing paperwork eliminate these benefits\" -> \"income above the phaseout thresholds shrinks these deductions, and missing paperwork can disqualify them\"."
+    },
+    {
+      "id": "A1-F3",
+      "status": "open",
+      "evidence": "FIX guides.ts: \"Our modeling and reported IRS guidance show that verifying ... helps avoid common filing errors.\" -> \"Our modeling shows what is at stake, and the IRS says early preparation can help avoid filing errors and refund delays.\""
+    },
+    {
+      "id": "A1-F4",
+      "status": "open",
+      "evidence": "FIX guides.ts introText: \"is worth $528 to $1,900 of federal income tax in our internal modeling\" -> \"was worth $528 to $1,900 of federal income tax in our three modeled filer cases\"; Section 1 opener \"Claiming the new 2026 deductions correctly saves $528 to $1,900 in federal income tax in our model\" -> \"In our three modeled filer cases, claiming a new 2026 deduction correctly saved $528 to $1,900 in federal income tax\"."
+    },
+    {
+      "id": "A1-F5",
+      "status": "open",
+      "evidence": "FIX guides.ts: \"for the student, filer, and spouse\" -> \"for you, your spouse if filing jointly, and the student if the student is your dependent\"."
+    },
+    {
+      "id": "A1-F6",
+      "status": "open",
+      "evidence": "Cite the IRS Data Book for the return count or soften to 'The IRS processes well over 100 million individual returns'; soften the two 'most common' claims to 'common'. Advisory unless cheaply fixed."
+    },
+    {
+      "id": "A1-F7",
+      "status": "open",
+      "evidence": "Add a published field with the page's true first-publish date if known; otherwise leave as advisory."
+    },
+    {
+      "id": "A1-F8",
+      "status": "open",
+      "evidence": "FIX: \"avoid avoidable errors\" -> \"avoid filing errors\"."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "IR-2026-149, WFTC and Estimator texts support every factual bullet, but Publisher's Take 'prevents costly IRS processing delays' and 'freeze a substantial refund' exceed the IRS wording, and 'extra earnings above caps ... eliminate these benefits' misstates caps and gradual phaseouts."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Two consequential tax wordings exceed the sources: Publisher's Take 'prevents costly IRS processing delays' and the generalized '$528 to $1,900' range for any new deduction; see findings A1-F1 and A1-F4, both fixable by wording edits."
+    },
+    {
+      "id": "R1-1-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "AOTC/LLC bullet says SSNs for 'the student, filer, and spouse' but IR-2026-149 requires the student's SSN only when the student is a dependent and the spouse's only if filing jointly; inherited '160 million returns' and 'most common consequence' remain unsourced on page."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Closing takeaway says modeling and IRS guidance 'show' verification helps avoid errors, but the model only computes tax savings and IRS guidance says 'can help'; 'eliminate these benefits' contradicts the walk-away's phaseout framing."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-19-xtrends-run/handoff-audit-r2.json",
+    "sha256": "da4be1b41070296e3ccde868675111f6a86376980f5e2d9fa50554045643c277"
+  }
+}

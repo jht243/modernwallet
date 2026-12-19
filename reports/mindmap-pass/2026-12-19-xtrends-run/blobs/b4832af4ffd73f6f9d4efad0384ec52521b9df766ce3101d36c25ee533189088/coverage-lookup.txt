@@ -1,0 +1,20 @@
+coverage_lookup: 1 candidate(s) vs 1014 repo pages / 1069 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1653 past-chart lines
+
+### /guides/irs-get-ready-2027-filing-season  — row - · create new content
+keyword: irs get ready 2027 filing season checklist; working families tax cuts refund changes
+reader question (new page intent): What should I verify before Dec 31 so my 2027 filing-season refund isn't delayed?
+lookup terms: irs ready 2027 filing season working familie tax cut refund change   format cues: template
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-10-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments/ - reader wants the effect of the Fed hike on borrowing and saving costs (same reader goal; exact existing home). Guide updated Dec 6 is pre-decision: still says Fed 'e
+- 2026-12-16-autocomplete.md [table] | Lens 1 direct intent. 'student loan calculator' 27,100/mo KD 82, 'student loan repayment calculator' 12,100 KD 81, 'student loan payoff calculator' 4,400 KD 19 (SEMRUSH, 2026-12-16); 129 US payment/payoff/extra-payment
+- 2026-12-16-tool-usage.md [table] | mortgage (6 people, 6 uses, 62 views; 69 days tracked). Persona 2026-12-16, first-time buyer, $425,000 price, $60,000 down (14%), 6.75%, $200 extra, phone: 'Taxes, insurance + PMI $699' lumps PMI with no basis (tax $4,
+- 2026-12-16-tool-usage.md [table] | tax-resolution (2 people, 5 uses, 50 views, 10% use rate; lane low-use). Persona 2026-12-16, 45-year-old with an unpaid $27,000 IRS balance, phone, late at night: calculator starts 953px down after a long intro, no ski
+- 2026-12-16-tool-usage.md [table] | stock-capital-gains-tax-calculator (60 people, 61 uses, 142 views, monetize catch-up lane). Persona 2026-12-16, 40-year-old selling shares for a down payment: federal tax $5,100 on $34,000 gain at 15% (hand-checked). S
+- 2026-12-16-tool-usage.md [table] | Seed real-estate capital gains (21 people, 29 uses, 67 views; persona landlord, $450,000 sale, $60,000 depreciation, 8 years rented, MFJ): after 'up to $36,825 owed' the next job is 'how much of that would a 1031 excha
+Commits naming the topic: none
+Same run overlap: none
+

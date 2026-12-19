@@ -1,0 +1,36 @@
+Canonical URL: https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season
+Retrieved UTC: 2026-12-19T16:50:10.250368Z
+Source: curl full-page fetch, main content text
+
+Key updates, secure IRS tools can help taxpayers prepare
+IR-2026-149, Dec. 7, 2026
+WASHINGTON — The Internal Revenue Service today urged taxpayers to familiarize themselves with enhanced IRS tools as they prepare now to file 2026 federal income tax returns. This is the second IRS Get Ready reminder for the 2027 filing season. Taxpayers can visit Get Ready on IRS.gov for checklists, updates and no-cost filing options.
+Getting ready early can help taxpayers avoid filing errors, refund delays and last-minute stress. Taxpayers can also use secure IRS tools to view account information, gather tax records, make payments and choose the service option that works for them.
+“This filing season taxpayers should take advantage of the new IRS app and other enhanced tools that enable taxpayers to do business with the agency online at their convenience,” said IRS Chief Executive Officer Frank J. Bisignano. “Our digital-first approach is about making their experience simpler and easier. Taxpayers can interact with the IRS online with confidence, knowing the IRS systems are safe and secure.”
+Use secure IRS tools to get ready
+Taxpayers can use the IRS app to securely access select services from a mobile device. With the app, taxpayers can check refund and amended return status, access free filing options and make certain payments without signing in. Taxpayers who sign in can access available account information and select self-service options. The IRS app expands mobile access to selected IRS services but does not replace IRS.gov or IRS Individual Online Account.
+One of the most important steps taxpayers can take is to access their IRS Individual Online Account. Through their IRS Individual Online Accounts taxpayers can securely view account information, review payment history, check refund or amended return status, access certain tax records, manage communication preferences, view digital notices and take other available actions.
+Prepare for direct deposit
+Under Executive Order 14247, Modernizing Payments To and From America’s Bank Account, the IRS generally stopped issuing paper tax refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions. The IRS encourages taxpayers who do not have a bank account to open one so they can receive refunds by direct deposit. Taxpayers may also be able to use certain prepaid debit cards, mobile apps or other electronic options if they have routing and account numbers.
+Taxpayers should confirm direct deposit information before filing. The IRS will not call, text, email or send a pop-up message asking taxpayers to provide bank account information. Taxpayers should use IRS.gov or official IRS correspondence to respond to any requests for direct deposit information.
+Review tax law changes for 2026 returns
+The Working Families Tax Cuts Act include changes that may affect 2026 federal income tax returns filed in 2027. Taxpayers should review eligibility rules and gather records now for new deductions and credits and other tax benefits that may apply to their situation.
+Taxpayers should also review taxpayer identification number requirements for credits they plan to claim. For example, beginning with tax year 2026, taxpayers claiming the American Opportunity Tax Credit or Lifetime Learning Credit must meet new Social Security number requirements for themselves, their spouse if filing jointly, and the student if the student is their dependent.
+Enroll children in Trump Accounts
+Families with eligible children can also review Trump Account rules. Trump Accounts are a new type of traditional individual retirement account for eligible children. Children who are U.S. citizens, have a valid Social Security number and were born between Jan. 1, 2025, and Dec. 31, 2028, may be eligible for a one-time $1,000 pilot program contribution from the federal government. Taxpayers can use the Trump Accounts app to claim a child’s account and, if eligible, make an election for the $1000 contribution.
+Report income from payment apps and online sales
+All income from part-time work, gig activities or sales of goods and services is taxable. Form 1099-K, Payment Card and Third Party Network Transactions, is issued by payment card companies for any amount. Payment apps and online marketplaces generally issue Form 1099-K when payments for goods and services exceed $20,000 and more than 200 transactions occur for the year.
+Taxpayers should keep records that show income, expenses and whether payments were for goods or services, personal transfers or other nontaxable transactions.
+Report digital asset transactions
+Taxpayers must report digital asset income, gains and losses, even if they do not receive Form 1099-DA, Digital Asset Proceeds From Broker Transactions. Everyone filing Form 1040 must also answer the digital asset question. Visit Digital Assets on IRS.gov for more information.
+Get ready now
+Taxpayers can take a few steps now to make filing easier in 2027: review tax law changes, gather income and deduction records, confirm direct deposit information, check withholding or estimated tax payments and use secure IRS tools to access account information.
+Additional information
+Get Ready
+IRS Individual Online Account
+IRS App
+Publication 5533, Access Your IRS Online Account PDF
+Publication 5533-A, How to Submit Authorizations Using Tax Pro Account and Online Account PDF
+Publication 5136, IRS Services Guide PDF: Shows where to find help on IRS.gov
+Publication 5348-A, Get Ready To File Taxes PDF: Take steps now to prepare to file your federal income tax return with these tips
+Publication 5349-A, Year-Round Planning for Taxes PDF: Use these tips to help prepare for filing federal income tax returns
