@@ -1,0 +1,146 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/toast/",
+  "readerQuestion": "What should I use instead of Toast for a restaurant point-of-sale system?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/approval-manifest.json",
+      "sha256": "410aa593b576afa7b7b876e05fe63d8f788e1840a17caa23a88f320d58d5724d"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/chart-review.json",
+      "sha256": "a6f960b55673be1b7524a79f6ed0f7727d8de7b0f8af3ff3ffef0dd35d5b8859"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Toast options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Toast, SpotOn, TouchBistro.",
+  "finding": "SpotOn, TouchBistro, Clover, Lightspeed and Shopify POS are the readable alternatives; Toast Point of Sale lists from $69 per month, TouchBistro also lists $69 per month, and SpotOn POS Essentials lists $55 per station per month.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-19.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Toast, SpotOn, TouchBistro shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Walk away from a switch if you run one or two terminals and want Toast's $0 per month Starter Kit, since no readable alternative lists a $0 per month software and hardware kit with a comparable term.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/cases.json",
+    "sha256": "f62ae3d46426c2d02de5cb2a6aa9aaaaf62636ed873664d3121c73e92e1fcdac"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 4 of 6 compared options on 2026-12-19.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/public-comparison-plan.json",
+        "sha256": "cd75e49379fd5eeb22c7723c8aff6eea8865f1fb9d10b8a319eddf572bb625d2"
+      },
+      "coveredItems": [
+        "Toast",
+        "SpotOn",
+        "TouchBistro",
+        "Shopify"
+      ],
+      "excludedItems": {
+        "Clover": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Lightspeed": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Toast",
+          "url": "https://pos.toasttab.com/pricing",
+          "checkedAt": "2026-12-19T16:35:34Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-19/mindmap/research/sources/toast-benchmark-vendors.json",
+            "sha256": "c094ade9b54c8987e4718bf89d15d4fb5b1791078631a835c8b08eeb75a0a41f"
+          },
+          "extractedFacts": "Toast (Point of Sale): base=$69/mo, perSeat=$0/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "SpotOn",
+          "url": "https://www.spoton.com/pricing/",
+          "checkedAt": "2026-12-19T16:35:34Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-19/mindmap/research/sources/toast-benchmark-vendors.json",
+            "sha256": "c094ade9b54c8987e4718bf89d15d4fb5b1791078631a835c8b08eeb75a0a41f"
+          },
+          "extractedFacts": "SpotOn (POS Essentials): base=$0/mo, perSeat=$55/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "TouchBistro",
+          "url": "https://www.touchbistro.com/pricing/",
+          "checkedAt": "2026-12-19T16:35:34Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-19/mindmap/research/sources/toast-benchmark-vendors.json",
+            "sha256": "c094ade9b54c8987e4718bf89d15d4fb5b1791078631a835c8b08eeb75a0a41f"
+          },
+          "extractedFacts": "TouchBistro (Point of Sale): base=$69/mo, perSeat=$0/mo, includedVolume=unlimited."
+        },
+        {
+          "item": "Shopify",
+          "url": "https://www.shopify.com/pricing",
+          "checkedAt": "2026-12-19T16:35:34Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-19/mindmap/research/sources/toast-benchmark-vendors.json",
+            "sha256": "c094ade9b54c8987e4718bf89d15d4fb5b1791078631a835c8b08eeb75a0a41f"
+          },
+          "extractedFacts": "Shopify (Basic (annual billing)): base=$29/mo, perSeat=$0/mo, includedVolume=unlimited."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/research/sources/toast-benchmark-vendors.json",
+      "sha256": "c094ade9b54c8987e4718bf89d15d4fb5b1791078631a835c8b08eeb75a0a41f"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/benchmark-inputs.json",
+      "sha256": "9283f730913fabb4559283fbc98f592583b4a197849f8197b4de5c1e6d75c6ee"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/public-comparison-plan.json",
+      "sha256": "cd75e49379fd5eeb22c7723c8aff6eea8865f1fb9d10b8a319eddf572bb625d2"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/model.py",
+      "sha256": "b2b843a9a24352efa3b3449637947bee55c0610bd4655458092b816955f78ffb"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/benchmark-inputs.json",
+        "sha256": "9283f730913fabb4559283fbc98f592583b4a197849f8197b4de5c1e6d75c6ee"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-19/mindmap/evidence/toast/output.json",
+      "sha256": "b43701dcde305f3db58107f550b6cefe64b766c395818ddfbbe18e6a3e5f9dca"
+    }
+  }
+}

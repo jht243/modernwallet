@@ -1120,6 +1120,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 19, 2026",
     note: "Restaurant owners usually need payroll and compliance help before they need full HR, so start by deciding who should run payroll. Ask for written pricing at your headcount, since most of these providers quote by request.",
   },
+  "/alternatives/toast/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 19, 2026",
+    note: "Software fees are only part of a restaurant POS bill, because hardware, processing and contract length decide the real monthly cost. Pricing a flat plan and a per-station plan side by side is the cleanest way to see where each one breaks even.",
+  },
 
 };
 

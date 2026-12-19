@@ -1,0 +1,93 @@
+{
+ "track": "alternatives",
+ "jobId": "alternatives-daily-2026-12-19",
+ "candidates": [
+  {
+   "target": "/alternatives/toast/",
+   "subject": "Toast",
+   "officialUrl": "https://pos.toasttab.com/pricing",
+   "officialHosts": [
+    "pos.toasttab.com",
+    "www.toasttab.com",
+    "toasttab.com"
+   ],
+   "readerQuestion": "What should I use instead of Toast for a restaurant point-of-sale system?",
+   "workingAnswer": "SpotOn, TouchBistro, Clover, Lightspeed and Shopify POS are the readable alternatives; Toast Point of Sale lists from $69 per month, TouchBistro also lists $69 per month, and SpotOn POS Essentials lists $55 per station per month.",
+   "counterexample": "Walk away from a switch if you run one or two terminals and want Toast's $0 per month Starter Kit, since no readable alternative lists a $0 per month software and hardware kit with a comparable term.",
+   "title": "Toast Alternatives",
+   "scenarios": [
+    {
+     "name": "One terminal",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "Two terminals",
+     "seats": 2,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "Four terminals",
+     "seats": 4,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Toast",
+     "planName": "Point of Sale",
+     "sourceUrl": "https://pos.toasttab.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 69,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "SpotOn",
+     "planName": "POS Essentials",
+     "sourceUrl": "https://www.spoton.com/pricing/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 55,
+     "modeled": true
+    },
+    {
+     "name": "TouchBistro",
+     "planName": "Point of Sale",
+     "sourceUrl": "https://www.touchbistro.com/pricing/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 69,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    },
+    {
+     "name": "Clover",
+     "planName": "Processing from 2.3% + 10 cents",
+     "sourceUrl": "https://www.clover.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    },
+    {
+     "name": "Lightspeed",
+     "planName": "Quote-based",
+     "sourceUrl": "https://www.lightspeedhq.com/pos/restaurant/pricing/",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "modeled": false
+    },
+    {
+     "name": "Shopify",
+     "planName": "Basic (annual billing)",
+     "sourceUrl": "https://www.shopify.com/pricing",
+     "oneTimeUsd": 0,
+     "baseMonthlyUsd": 29,
+     "perSeatMonthlyUsd": 0,
+     "modeled": true
+    }
+   ]
+  }
+ ]
+}

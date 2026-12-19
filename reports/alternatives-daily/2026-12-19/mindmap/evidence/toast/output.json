@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Toast",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Shopify"
+  ],
+  "scenarios": [
+    {
+      "scenario": "One terminal",
+      "lowestCostVendor": "Shopify",
+      "lowestMonthlyUsd": 29.0,
+      "quotes": {
+        "Toast": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "SpotOn": {
+          "monthlyUsd": 55.0,
+          "annualUsd": 660.0,
+          "plan": "POS Essentials",
+          "savingsVsSubjectMonthlyUsd": 14.0,
+          "savingsVsSubjectAnnualUsd": 168.0
+        },
+        "TouchBistro": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Shopify": {
+          "monthlyUsd": 29.0,
+          "annualUsd": 348.0,
+          "plan": "Basic (annual billing)",
+          "savingsVsSubjectMonthlyUsd": 40.0,
+          "savingsVsSubjectAnnualUsd": 480.0
+        }
+      }
+    },
+    {
+      "scenario": "Two terminals",
+      "lowestCostVendor": "Shopify",
+      "lowestMonthlyUsd": 29.0,
+      "quotes": {
+        "Toast": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "SpotOn": {
+          "monthlyUsd": 110.0,
+          "annualUsd": 1320.0,
+          "plan": "POS Essentials",
+          "savingsVsSubjectMonthlyUsd": -41.0,
+          "savingsVsSubjectAnnualUsd": -492.0
+        },
+        "TouchBistro": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Shopify": {
+          "monthlyUsd": 29.0,
+          "annualUsd": 348.0,
+          "plan": "Basic (annual billing)",
+          "savingsVsSubjectMonthlyUsd": 40.0,
+          "savingsVsSubjectAnnualUsd": 480.0
+        }
+      }
+    },
+    {
+      "scenario": "Four terminals",
+      "lowestCostVendor": "Shopify",
+      "lowestMonthlyUsd": 29.0,
+      "quotes": {
+        "Toast": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "SpotOn": {
+          "monthlyUsd": 220.0,
+          "annualUsd": 2640.0,
+          "plan": "POS Essentials",
+          "savingsVsSubjectMonthlyUsd": -151.0,
+          "savingsVsSubjectAnnualUsd": -1812.0
+        },
+        "TouchBistro": {
+          "monthlyUsd": 69.0,
+          "annualUsd": 828.0,
+          "plan": "Point of Sale",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Shopify": {
+          "monthlyUsd": 29.0,
+          "annualUsd": 348.0,
+          "plan": "Basic (annual billing)",
+          "savingsVsSubjectMonthlyUsd": 40.0,
+          "savingsVsSubjectAnnualUsd": 480.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Toast",
+      "SpotOn",
+      "TouchBistro",
+      "Shopify",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "One terminal",
+        "$69.00/mo",
+        "$55.00/mo",
+        "$69.00/mo",
+        "$29.00/mo",
+        "Shopify ($29.00/mo)"
+      ],
+      [
+        "Two terminals",
+        "$69.00/mo",
+        "$110.00/mo",
+        "$69.00/mo",
+        "$29.00/mo",
+        "Shopify ($29.00/mo)"
+      ],
+      [
+        "Four terminals",
+        "$69.00/mo",
+        "$220.00/mo",
+        "$69.00/mo",
+        "$29.00/mo",
+        "Shopify ($29.00/mo)"
+      ]
+    ]
+  }
+}

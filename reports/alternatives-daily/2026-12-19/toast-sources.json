@@ -1,0 +1,12 @@
+{
+ "checked": "2026-12-19",
+ "toast": "https://pos.toasttab.com/pricing",
+ "spoton": "https://www.spoton.com/pricing/",
+ "touchbistro": "https://www.touchbistro.com/pricing/",
+ "clover": "https://www.clover.com/pricing",
+ "lightspeed": "https://www.lightspeedhq.com/pos/restaurant/pricing/",
+ "shopify": "https://www.shopify.com/pricing",
+ "notes": "Square pricing pages returned HTTP 429; excluded rather than carried from memory.",
+ "lightspeed_note": "Page lists Starter 69, Essential 189, Premium 399, Enterprise quote; no billing period printed; KDS $30/screen/month (corrected after audit)",
+ "shopify_note": "In-person card rates 2.6% + 10c, manual 3.5% + 10c; online 2.9% + 30c (Basic)"
+}

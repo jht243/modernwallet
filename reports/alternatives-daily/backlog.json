@@ -9219,10 +9219,107 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-19T16:33:46+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://pos.toasttab.com/pricing)"
+        },
+        {
+          "at": "2026-12-19T16:42:46+00:00",
+          "status": "eligible",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-19T16:45:49+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T16:45:49+00:00",
+          "status": "in_progress",
+          "note": "drafted; audit F1-F4 fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-19T16:45:49+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-19T16:34:34+00:00",
+        "checkedUrl": "https://pos.toasttab.com/pricing",
+        "chars": 5705
+      },
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Quote-based; no public price for the restaurant plans; Kitchen Display System $30 per screen per month (table row); 'Lightspeed's restaurant pricing page presents plan tiers ... but it lists no monthly price for the restaurant plans' (Lightspeed section); 'Clover and Lightspeed are left out of the math because they do not publish a comparable monthly price' (chooseSection); 'Quote-based vendors, Clover and Lightspeed, do not publish a single monthly number' (verdict); FAQ 'Does Lightspeed publish restaurant POS pricing?' answer 'lists plan tiers without a monthly price'; FAQ 1 'Clover and Lightspeed do not publish a single monthly plan price'; stillBetterFit/Lightspeed section 'Toast publishes starting prices ... while Lightspeed requires a conversation before any plan number appears'",
+            "problem": "fetch_page.py on https://www.lightspeedhq.com/pos/restaurant/pricing/ (cached and --no-cache, HTTP 200, plain) shows published plan prices: Starter '69 USD', Essential '189 USD', Premium '399 USD' (each with a Get started button), plus Enterprise as Get a quote. The page states a quote-only status for plans that Lightspeed prices publicly, so the table cell, section, 3-scenario model scope, verdict, both FAQs and the Lightspeed price-transparency comparison are factually wrong. The sources file and evidence.json (Lightspeed marked modeled:false, 'Quote-based') inherited the same error. Note the vendor text gives no billing period beside 69/189/399 USD (only 'per month' for the KDS), so the period must be stated as the page shows it or read from the rendered page.",
+            "fix": "Replace the Lightspeed cell with the published Starter 69 USD, Essential 189 USD, Premium 399 USD tiers (state 'Enterprise: Get a quote' and the KDS $30 per screen per month), rewrite the Lightspeed section, the chooseSection exclusion sentence, verdict group sentence ('Quote-based vendors' becomes Clover only), FAQ 1 and the Lightspeed FAQ, and delete the 'requires a conversation before any plan number appears' sentence. Add Lightspeed Starter (69 USD, same as Toast) to the 3-scenario model if its period is confirmed monthly, update evidence.json/scout-spec vendor entry (modeled:true, baseMonthlyUsd 69) and re-run the scenario build.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "The 30-cent fixed fee per card transaction is higher than the 10 to 20 cents listed by Clover and SpotOn, which matters for small-ticket counter sales.",
+            "problem": "Shopify's pricing page lists 'In-person card rates 2.6% + 10¢' and 'In-person manual rates 3.5% + 10¢'; the '2.9% + 30¢' figure is the online standard rate. The sentence compares the online fixed fee to restaurant counter processing, which the vendor page contradicts for in-person sales.",
+            "fix": "State both facts as published: Basic card rates from 2.9% + 30 cents (online) and in-person card rates 2.6% + 10 cents; delete the counter-sales conclusion or restate it using the in-person rate.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "reports/standards-ledger.jsonl (last entry 2026-12-18T16:55:35Z, mindmap-pass)",
+            "problem": "GATE Load receipt: no 'via: load-script' entry for this routine and date (2026-12-19) exists in reports/standards-ledger.jsonl; grep for 2026-12-19 returns 0 lines and the file is unmodified in git status. Page drafted by content_gen (Gemini fallback) with no staged load receipt, so stale-standard/no-load-receipt cannot be cleared.",
+            "fix": "Run the standards load script for this routine so a dated load-script receipt is written and staged in the run commit, then recompute the three hashes (cs/aa/exp) against the current files.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Nothing here is a recommendation for any one business.",
+            "problem": "GATE Disclaimer placement: a 'not advice/recommendation' disclaimer sits in the intro (second paragraph), which the standard fails as disclaimer-at-top. ",
+            "fix": "Delete the sentence from the intro and, if wanted, put a not-advice line in the page's final element (end of the verdict or a footer note).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Walk away from a switch if you run one or two terminals and want Toast's $0 per month Starter Kit, since no readable alternative lists a $0 per month software and hardware kit with a comparable term. (evidence.json / scout-spec counterexample)",
+            "problem": "Evidence counterexample says no alternative lists a $0 software-and-hardware kit, but SpotOn's All-In Plan lists '$0 POS software & hardware' ($0 per station per month, 2yr minimum term). The rendered page words it correctly; the evidence record contradicts it. Evidence also scopes the model to '4 of 6' with Lightspeed excluded (see F1).",
+            "fix": "Correct the counterexample string in scout-spec/evidence.json to match the page and rebuild evidence after the Lightspeed fix.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "SpotOn lists $55 per station per month on POS Essentials ... A restaurant point-of-sale (POS) system bundles ...",
+            "problem": "Acronym POS is used in paragraph 1 before it is defined in paragraph 2; AI, API and QR appear undefined in the Toast, Lightspeed and SpotOn passages (Toast IQ 'AI-powered insights', 'raw API access', 'QR code ordering').",
+            "fix": "Define POS on first use in paragraph 1 (or spell out 'Point of Sale' there) and expand AI, API and QR at first use.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "related: Self-Employment Tax Calculator (/self-employment-tax/); calculators hub link in intro",
+            "problem": "The only contextual body link is the generic calculators hub; the Self-Employment Tax Calculator related card does not match a restaurant POS decision, and pool-receipt matchedCalculators (cap rate, retirement, day rate) are not relevant. check_built.py passes on this page, so this is advisory.",
+            "fix": "Link a relevant calculator or guide (for example an operating cash flow or business-loan page) in the chooseSection near the scenario table and replace the unrelated related card.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Next action: request a written quote from two vendors using the same terminal count, then compare the monthly software fee and processing rate together.",
+            "problem": "Standard requires the primary keyword in the final next-action sentence; it lacks 'Toast alternatives'.",
+            "fix": "Rephrase as 'Next action: when comparing Toast alternatives, request a written quote from two vendors ...'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-19T16:42:46+00:00"
+      },
+      "claimedOn": "2026-12-19",
+      "attempts": 1,
+      "lastNextAt": "2026-12-19T16:45:49+00:00",
+      "writer": "in_context_fallback",
+      "slug": "toast"
     },
     {
       "vendor": "E.Trade",
@@ -9244,10 +9341,26 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-19T16:33:46+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://us.etrade.com/pricing)"
+        },
+        {
+          "at": "2026-12-19T16:34:34+00:00",
+          "status": "held",
+          "note": "official site unreadable (pricing URLs 404/503, soft-404 stub)",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-19T16:34:34+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-19T16:33:46+00:00",
+        "checkedUrl": "https://us.etrade.com/pricing",
+        "chars": 320
+      }
     },
     {
       "vendor": "Kikoff",

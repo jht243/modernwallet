@@ -732,6 +732,13 @@
         "kikoff.com",
         "www.kikoff.com"
       ]
+    },
+    {
+      "route": "/alternatives/toast/",
+      "vendorHost": "toasttab.com",
+      "officialHosts": [
+        "pos.toasttab.com"
+      ]
     }
   ]
 }

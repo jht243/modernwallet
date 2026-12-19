@@ -1,0 +1,77 @@
+{
+  "mode": "saas-tco",
+  "subject": "Toast",
+  "items": [
+    {
+      "name": "Toast",
+      "planName": "Point of Sale",
+      "sourceUrl": "https://pos.toasttab.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 69,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "SpotOn",
+      "planName": "POS Essentials",
+      "sourceUrl": "https://www.spoton.com/pricing/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 55,
+      "modeled": true
+    },
+    {
+      "name": "TouchBistro",
+      "planName": "Point of Sale",
+      "sourceUrl": "https://www.touchbistro.com/pricing/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 69,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    },
+    {
+      "name": "Clover",
+      "planName": "Processing from 2.3% + 10 cents",
+      "sourceUrl": "https://www.clover.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    },
+    {
+      "name": "Lightspeed",
+      "planName": "Quote-based",
+      "sourceUrl": "https://www.lightspeedhq.com/pos/restaurant/pricing/",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "modeled": false
+    },
+    {
+      "name": "Shopify",
+      "planName": "Basic (annual billing)",
+      "sourceUrl": "https://www.shopify.com/pricing",
+      "oneTimeUsd": 0,
+      "baseMonthlyUsd": 29,
+      "perSeatMonthlyUsd": 0,
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "One terminal",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Two terminals",
+      "seats": 2,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Four terminals",
+      "seats": 4,
+      "monthlyVolume": 0
+    }
+  ]
+}

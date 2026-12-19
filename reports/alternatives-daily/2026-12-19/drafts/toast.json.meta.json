@@ -1,0 +1,262 @@
+{
+ "slug": "toast",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1091,
+ "floor": 1500,
+ "input_tokens": 28744,
+ "output_tokens": 3009,
+ "thinking_tokens": null,
+ "cached_tokens": 17561,
+ "est_cost_usd": 0.021,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1091 words < depth floor 1500",
+   "claim check: 1 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: '| Workload Scenario | Toast | SpotOn | TouchBistro | Shopify | Lowest-Cost Pick '",
+   "1091 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1091,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    28,
+    0
+   ],
+   "applied": [
+    {
+     "id": "rows[0].bestFit",
+     "quote": "High-volume food and beverage operations needing an integrated restaurant platform",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize Toast's best fit or mention high-volume foodservice operations."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "Single-terminal locations wanting lower software overhead with unlimited volume",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state SpotOn is for single-terminal locations wanting lower software overhead."
+    },
+    {
+     "id": "rows[2].bestFit",
+     "quote": "Foodservice businesses seeking dedicated restaurant point-of-sale features at a flat monthly cost",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state TouchBistro's best fit or mention dedicated restaurant point-of-sale features."
+    },
+    {
+     "id": "rows[3].bestFit",
+     "quote": "Operations wanting varied hardware choices and custom processing configurations",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Clover offers varied hardware choices or custom configurations."
+    },
+    {
+     "id": "rows[4].bestFit",
+     "quote": "Hospitality teams requiring custom enterprise configurations and custom workflows",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lightspeed's best fit or custom workflows."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Hybrid food, merchandise, and retail setups requiring lower fixed platform fees",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Shopify is for hybrid food, merchandise, and retail setups."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "This pricing structure makes SpotOn a direct cost competitor for single-station setups.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe SpotOn as a direct cost competitor for single-station setups."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "If your layout requires multiple order-entry screens, SpotOn becomes significantly more expensive each month than Toast's flat base pricing.",
+     "replacement": "At multiple terminals, SpotOn costs more each month than Toast's flat base pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention layout, order-entry screens, or use degree word 'significantly'."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Because the base software rates are identical at $69 per month ($828 per year), the choice between TouchBistro and Toast comes down to operational workflow and hardware preferences rather than software savings.",
+     "replacement": "Both TouchBistro and Toast list identical base software rates of $69 per month ($828 per year).",
+     "type": "unsupported",
+     "why": "SOURCE does not state the choice comes down to workflow and hardware preferences."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Both platforms support multi-terminal restaurant operations without per-seat software surcharges in this plan tier.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state both support multi-terminal operations without surcharges in this tier."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Foodservice operators moving between them should evaluate contract commitments and specialized hardware bundles.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state operators should evaluate contract commitments and specialized hardware bundles."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Clover allows merchants to choose from several dedicated hardware setups and processing agreements.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Clover allows merchants to choose several hardware setups."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Transaction fee models like Clover's 2.3% plus 10 cents mean total cost depends heavily on average ticket sizes and transaction counts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state total cost depends heavily on ticket sizes or transaction counts."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Operations with smaller average order values must track fixed per-transaction pennies, while high-ticket businesses focus on percentage cuts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tracking fixed per-transaction pennies or percentage cuts."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Because Lightspeed does not publish standard entry rates, comparing direct software costs against Toast's $69 per month requires requesting custom sales quotes based on your exact store locations and module requirements.",
+     "replacement": "Lightspeed does not publish standard entry rates for comparison against Toast's $69 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention store locations or module requirements."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Lightspeed targets hospitality environments needing tailored multi-unit configurations, customized enterprise reporting, and specialized inventory tracking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lightspeed targets multi-unit configurations, custom reporting, or inventory tracking."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, teams wanting upfront transparent plan costs will find Toast's published tiers easier to budget without an enterprise sales cycle.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Toast's published tiers are easier to budget without sales cycles."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Shopify provides lower software overhead and excels at merchandise sales, it is fundamentally built around retail and ecommerce rather than dedicated commercial restaurant kitchen workflows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Shopify excels at merchandise sales or lacks kitchen workflows."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It fits establishments like coffee counters, bakeries, or bottle shops selling packaged goods alongside quick food items.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention coffee counters, bakeries, bottle shops, or packaged goods."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Toast remains the stronger fit for high-volume foodservice venues requiring built-in kitchen display integration, table management, and specialized restaurant ordering flows on dedicated hardware.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention kitchen display integration, table management, or specialized ordering flows."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For operations that want hardware, software, and payment processing unified under a dedicated food-and-beverage provider, Toast provides an established ecosystem.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Toast provides an established ecosystem."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Who This Is Not For:\nThis comparison is not for retail-only shops, service businesses without food and beverage sales, or businesses that already have fixed merchant contracts with third-party payment processors who do not integrate with Toast or its primary competitors.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state these audience exclusions or third-party processor integration rules."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Operators who only sell packaged retail goods without table service or kitchen ticketing should consider dedicated retail point-of-sale platforms instead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention packaged retail goods, table service, or kitchen ticketing."
+    },
+    {
+     "id": "verdict",
+     "quote": "Toast Point of Sale at $69 per month sets a stable benchmark for foodservice venues, but alternatives offer distinct financial advantages depending on terminal counts and business models.",
+     "replacement": "Toast Point of Sale lists at $69 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Toast as setting a stable benchmark."
+    },
+    {
+     "id": "verdict",
+     "quote": "SpotOn POS Essentials provides a lower entry cost of $55 per month for single-terminal shops, while Shopify Basic offers the lowest modeled software rate at $29 per month for hybrid retail-food concepts.",
+     "replacement": "SpotOn POS Essentials provides a lower rate of $55 per month for single-terminal setups, while Shopify Basic lists at $29 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Shopify as being for hybrid retail-food concepts."
+    },
+    {
+     "id": "verdict",
+     "quote": "TouchBistro matches Toast at $69 per month for operators wanting dedicated restaurant features, while Clover and Lightspeed provide quote-based solutions for customized enterprise configurations.",
+     "replacement": "TouchBistro matches Toast at $69 per month, while Clover and Lightspeed provide quote-based pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state operators want dedicated restaurant features or customized enterprise configurations."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "For dedicated restaurant software, SpotOn POS Essentials is cheaper for a single terminal at $55 per month.",
+     "replacement": "SpotOn POS Essentials is cheaper for a single terminal at $55 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not classify SpotOn specifically as dedicated restaurant software."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [
+    {
+     "quote": "| Workload Scenario | Toast | SpotOn | TouchBistro | Shopify | Lowest-Cost Pick | | --- | --- | --- | --- | --- | --- | | One terminal | $69.00/mo | $55.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) | | Two terminals | $69.00/mo | $110.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) | | Four terminals | $69.00/mo | $220.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) |",
+     "type": "unsupported",
+     "why": "SOURCE forbids raw markdown pipe tables inside JSON paragraph strings.",
+     "replacement": "",
+     "id": "chooseSection.body",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "chooseSection.body",
+     "quote": "| Workload Scenario | Toast | SpotOn | TouchBistro | Shopify | Lowest-Cost Pick | | --- | --- | --- | --- | --- | --- | | One terminal | $69.00/mo | $55.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) | | Two terminals | $69.00/mo | $110.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) | | Four terminals | $69.00/mo | $220.00/mo | $69.00/mo | $29.00/mo | Shopify ($29.00/mo) |",
+     "type": "unsupported",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1507
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11462
+  }
+ },
+ "seconds": 68.1,
+ "response_id": "YrIma_mgD_6xjMcPkfC5wQY",
+ "generated_at": "2026-12-19T16:36:53+0000"
+}

@@ -13296,5 +13296,128 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "toast",
+    "product": "Toast",
+    "officialUrl": "https://pos.toasttab.com/pricing",
+    "title": "Toast Alternatives 2026: Pricing and Plans Compared",
+    "h1": "Toast Alternatives 2026: Pricing and Plans Compared",
+    "metaDescription": "Toast alternatives compared: SpotOn, TouchBistro, Clover, Lightspeed and Shopify, with published monthly software prices, processing rates and contract terms.",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "intro": "SpotOn, TouchBistro, Clover, Lightspeed and Shopify are the main point-of-sale (POS) alternatives to [Toast](https://pos.toasttab.com/pricing), whose Point of Sale plan lists from $69 per month. SpotOn lists $55 per station per month on POS Essentials, TouchBistro also lists $69 per month, and Clover lists card processing from 2.3% + 10 cents per transaction.\n\nA restaurant system bundles software, hardware and card processing, so the sticker price rarely tells the whole story. This page lists what each provider publishes today, which items are quote-based, and where the listed prices change with the number of terminals. Owners who want to see how a recurring software fee fits a wider budget can use the [financial calculators hub](/calculators/) to run their own figures.",
+    "tableTitle": "Toast vs. Alternatives Comparison",
+    "tableNote": "Fees and prices from each provider's own website, checked December 19, 2026. Hardware, implementation and processing fees are extra unless stated.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Toast",
+        "pricing": "Starter Kit from $0 per month; Point of Sale from $69 per month; Build Your Own is custom-priced",
+        "bestFit": "Restaurants that want one vendor for POS, payments and hardware, with a $0 per month starter kit for 1-2 terminals",
+        "subject": true
+      },
+      {
+        "product": "SpotOn",
+        "pricing": "All-In Plan $0 per station per month with 2.79% + $0.20 card-present; POS Essentials $55 per station per month with 2.45% + $0.15 card-present",
+        "bestFit": "Restaurants comparing a $0 hardware-included plan against a month-to-month per-station plan",
+        "subject": false
+      },
+      {
+        "product": "TouchBistro",
+        "pricing": "Point of Sale from $69 per month (hardware required); Essentials Bundle from $119 per month; custom setup by quote",
+        "bestFit": "Full-service restaurants that want tableside ordering and floor-plan tools in the base price",
+        "subject": false
+      },
+      {
+        "product": "Clover",
+        "pricing": "Card processing from 2.3% + 10 cents per transaction; monthly plan prices vary by business type and device",
+        "bestFit": "Businesses that want to compare per-transaction rates and a device promotion first",
+        "subject": false
+      },
+      {
+        "product": "Lightspeed",
+        "pricing": "Starter 69, Essential 189 and Premium 399 (the page prints no billing period); Enterprise by quote; Kitchen Display System $30 per screen per month",
+        "bestFit": "Restaurants that want tiered plans plus add-ons such as a kitchen display system",
+        "subject": false
+      },
+      {
+        "product": "Shopify",
+        "pricing": "Basic $29 per month on annual billing ($39 monthly); Grow $79 per month on annual billing ($105 monthly)",
+        "bestFit": "Retail-style or online-plus-counter sellers rather than table-service restaurants",
+        "subject": false
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Toast Alternative",
+      "body": "In our internal cost modeling across three scenarios, the published monthly software fee diverges sharply once a restaurant runs more than one terminal. The model uses only the listed software prices: Toast Point of Sale at $69 per month, TouchBistro Point of Sale at $69 per month, SpotOn POS Essentials at $55 per station per month and Shopify Basic at $29 per month on annual billing. Clover is left out of the math because it does not publish a comparable monthly price, and Lightspeed is left out because its page prints no billing period beside its plan figures, and hardware, implementation and card processing are excluded for every provider.\n\n| Scenario | Toast | SpotOn POS Essentials | TouchBistro | Shopify Basic | Lowest listed fee |\n| --- | --- | --- | --- | --- | --- |\n| One terminal | $69/mo | $55/mo | $69/mo | $29/mo | Shopify ($29/mo) |\n| Two terminals | $69/mo | $110/mo | $69/mo | $29/mo | Shopify ($29/mo) |\n| Four terminals | $69/mo | $220/mo | $69/mo | $29/mo | Shopify ($29/mo) |\n\nAt one terminal SpotOn POS Essentials costs $14 per month less than Toast, or $168 a year. At two terminals it costs $41 per month more ($492 a year), and at four terminals $151 per month more ($1,812 a year). Toast and TouchBistro do not state a per-terminal software charge on their pricing pages, so the model holds each flat; the true total depends on the hardware configuration a quote returns.\n\nWalk away from a switch if you run one location with one or two terminals and want to start on Toast's Starter Kit at $0 per month. SpotOn's All-In Plan also lists $0 per station per month with hardware included, but it carries a 2-year minimum term and a higher 2.79% + $0.20 card-present rate than the 2.45% + $0.15 on POS Essentials, so the cheaper entry price is paid back through processing."
+    },
+    "alternatives": [
+      {
+        "heading": "SpotOn: Pricing, Features, and Tradeoffs vs. Toast",
+        "body": "SpotOn publishes two restaurant plans. The All-In Plan lists $0 per station per month with POS software and hardware included, card-present processing at 2.79% + $0.20 and keyed processing at 3.79% + $0.20. SpotOn notes that processing minimums apply and that the plan has a 2-year minimum term.\n\nPOS Essentials lists $55 per station per month on a month-to-month basis, with card-present processing at 2.45% + $0.15 and keyed processing at 3.45% + $0.15. Hardware is bought separately: SpotOn lists the Station 14 at $750 each (down from $995) and the Handheld at $297 each (down from $495), plus implementation costs. Financing options are available.\n\nThe per-station pricing is the main difference from Toast. One station costs $55 per month, two cost $110 and four cost $220. Against Toast's listed $69 per month, SpotOn is cheaper at one terminal and more expensive from two terminals up, before processing rates are compared. Both plans list 24/7 support, table layouts, menu management and reporting. Where SpotOn falls short versus Toast is the contract: the All-In Plan's 2-year minimum term and processing minimums are a longer commitment than a month-to-month software fee."
+      },
+      {
+        "heading": "TouchBistro: Pricing, Features, and Tradeoffs vs. Toast",
+        "body": "TouchBistro lists its Point of Sale software from $69 per month, the same starting figure Toast lists for its Point of Sale plan. The software price includes Tableside Ordering, Floor Plan and Table Management, Menu Management, Staff Management, and Reporting and Analytics, with 24/7 support and POS integrations. TouchBistro states that no features in the POS software are locked, though hardware is required and bought separately.\n\nFor a bundled price, the Essentials Bundle lists from $119 per month and adds integrated payments and restaurant-grade hardware to the software. A Custom Setup is available by quote.\n\nOn a flat monthly basis the two vendors line up at $69 per month, so the choice turns on what each includes: Toast's plan list mentions AI-powered insights with Toast IQ and a Build Your Own tier with online ordering, payroll and guest marketing, while TouchBistro leads with table-service tools. TouchBistro's pricing page does not publish card processing rates, so a restaurant would need a quote to compare per-transaction costs. That gap is where it falls short of a like-for-like fee comparison with Toast."
+      },
+      {
+        "heading": "Clover: Pricing, Features, and Tradeoffs vs. Toast",
+        "body": "Clover leads its pricing page with a per-transaction figure: pay as little as 2.3% + 10 cents per transaction, with prices shown available only on Clover.com. It then splits pricing by business type, including full-service dining, quick-service restaurants, retail shops and service businesses, so the monthly fee depends on the category and the devices chosen.\n\nThe page also lists an online-only offer of a $450 statement credit when buying a Station, Mini or Flex. The fine print attaches conditions: a 3-year contract, credit approval by January 31, 2027, a first batch of $25 or more within 30 days, and $10,000 or more in card transactions within the first four billing cycles. The offer expires December 31, 2026.\n\nClover's strength against Toast is a published low processing rate. Its weakness for a side-by-side is that the monthly software price is not a single number on the page, so the three-scenario model above leaves it out. A restaurant weighing Clover would need to price its own device mix and read the contract terms before treating the headline rate as its all-in cost."
+      },
+      {
+        "heading": "Lightspeed: Pricing, Features, and Tradeoffs vs. Toast",
+        "body": "Lightspeed's restaurant pricing page lists three plan tiers, Starter at 69, Essential at 189 and Premium at 399, each with a Get started action, plus a custom Enterprise option by quote. The page prints no billing period beside those three figures, so this comparison states them as the vendor shows them and does not convert them into a monthly cost. The page also states that prices may vary depending on the nature of the business and the industry.\n\nThe one figure with a stated period is the Kitchen Display System (KDS) add-on at $30 per screen per month. The page also lists reservations integrations, order and pay at table with quick response (QR) code ordering, a mobile app, multi-location management, advanced inventory management and raw application programming interface (API) access, with several marked as add-ons on lower tiers.\n\nAgainst Toast, Lightspeed fits restaurants that want tiered plans built around add-ons and multiple locations. It falls short on price clarity: Toast prints starting prices of $0 and $69 per month, while Lightspeed's three tier figures carry no stated billing period. A KDS at one screen adds $360 a year on top of the plan fee."
+      },
+      {
+        "heading": "Shopify: Pricing, Features, and Tradeoffs vs. Toast",
+        "body": "Shopify is a commerce platform rather than a restaurant-specific system, so it is the outlier on this list. Its pricing page lists Basic at $29 per month on annual billing ($39 billed monthly) with online card rates from 2.9% + 30 cents, Grow at $79 per month on annual billing ($105 monthly) with rates from 2.7% + 30 cents, and Advanced at $299 per month on annual billing ($399 monthly) with rates from 2.5% + 30 cents. Plus starts from $2,300 per month.\n\nThe page describes selling online, in person and in artificial intelligence (AI) chats, and Grow allows up to 5 staff accounts while Advanced allows up to 15. Its pricing page lists separate in-person card rates of 2.6% + 10 cents and in-person manual rates of 3.5% + 10 cents, so counter sales carry a 10-cent fixed fee, the same as Clover's 10 cents and below SpotOn's 15 to 20 cents.\n\nShopify fits retail-style businesses, such as a bakery selling packaged goods or a shop with an online store, more than a table-service restaurant. Toast's own page lists retail plans from $90 per month for convenience, grocery and liquor stores, which is the closer comparison there. Shopify's weakness for restaurants is that the plan list on its pricing page centers on online and in-person selling, with staff-account limits rather than table-service tools."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Toast Is Still the Better Fit",
+      "body": "Toast remains the stronger match on the facts above in a few cases. Its Starter Kit lists from $0 per month with a hardware kit that has no upfront cost on Pay-As-You-Go plans, aimed at single-location restaurants with 1-2 terminals. Its Point of Sale plan at $69 per month stays flat as the terminal count in this model rises, where SpotOn's per-station fee climbs to $220 per month at four terminals. Toast also lists offline mode, 24/7 support and a New Restaurant Offer that bundles payroll and scheduling at $69 per month plus $9 per employee, details that several alternatives do not publish.\n\nWho This Is Not For: this page is not for a restaurant that needs a final all-in monthly cost. Hardware, implementation, processing and add-ons are quoted separately, and a vendor's published starting price is not a binding offer. It is also not for retailers or service businesses that only need card acceptance, who should read each provider's own retail or payments pages."
+    },
+    "verdict": "The published numbers split the field into three groups. Flat-fee software vendors, Toast and TouchBistro, both list from $69 per month. Per-station vendors, such as SpotOn at $55 per station per month, win at one terminal and lose from two. Clover publishes a processing rate but no single monthly plan number, and Lightspeed prints tier figures of 69, 189 and 399 without a billing period, so their monthly cost is confirmed only through each vendor. Shopify is lowest on paper at $29 per month but is built for commerce rather than table service.\n\nWhat Would Change Our Answer: a change to Toast's $69 per month starting price, SpotOn moving to flat pricing, or Lightspeed or Clover publishing a standard monthly plan would shift the comparison. Next action: for any shortlist of Toast alternatives, request a written quote from two vendors using the same terminal count, then compare the monthly software fee and processing rate together.",
+    "faqs": [
+      {
+        "question": "What should I use instead of Toast?",
+        "answer": "SpotOn, TouchBistro, Clover, Lightspeed and Shopify are the alternatives compared on this page. Toast Point of Sale lists from $69 per month, TouchBistro lists from $69 per month and SpotOn POS Essentials lists $55 per station per month. Clover publishes a processing rate but no single monthly plan price, and Lightspeed prints tier figures without a billing period."
+      },
+      {
+        "question": "What is the cheapest Toast alternative?",
+        "answer": "On listed software fees alone, Shopify Basic is lowest at $29 per month on annual billing, but it is a commerce platform rather than a restaurant system. Among restaurant-focused options, SpotOn POS Essentials at $55 per station per month is lower than Toast at one terminal. SpotOn's All-In Plan lists $0 per station per month with a 2-year minimum term."
+      },
+      {
+        "question": "Does Toast charge per terminal?",
+        "answer": "Toast's pricing page lists Point of Sale from $69 per month and a Starter Kit from $0 per month for 1-2 terminals, and does not state a separate per-terminal software fee. Hardware configuration and add-ons are customized, with additional fees possibly applying."
+      },
+      {
+        "question": "What are Clover's card processing rates?",
+        "answer": "Clover's pricing page says to pay as little as 2.3% + 10 cents per transaction. Prices shown are only available on Clover.com, and monthly fees depend on business type and devices."
+      },
+      {
+        "question": "Does Lightspeed publish restaurant POS pricing?",
+        "answer": "Lightspeed's restaurant pricing page lists Starter at 69, Essential at 189 and Premium at 399, with Enterprise by quote. The page prints no billing period beside those figures. Kitchen Display System is listed at $30 per screen per month."
+      }
+    ],
+    "related": [
+      {
+        "label": "Financial Calculators Hub",
+        "href": "/calculators/"
+      },
+      {
+        "label": "Invoice Factoring Fee Calculator",
+        "href": "/invoice-factoring/factoring-fee-calculator/"
+      },
+      {
+        "label": "Compare Hub",
+        "href": "/compare/"
+      }
+    ]
   }
 ]
